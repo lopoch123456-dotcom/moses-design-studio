@@ -1,23 +1,14 @@
 import type { MotionEntry } from './interaction-components';
-import data from './react-bits.json' with { type: 'json' };
+import data from './react-bits-catalog.json' with { type: 'json' };
 
-/** React Bits (https://reactbits.dev) by David Haz, MIT + Commons Clause. Sources live in src/lib/react-bits. */
-export const REACT_BITS_LICENSE_URL = 'https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md';
-export const REACT_BITS_AUTHOR = 'React Bits · David Haz';
-
-export const REACT_BITS_CATEGORIES = [
-  { id: 'rb-text', source: 'TextAnimations', label: 'React Bits · Text Animations', zh: 'React Bits · 文字动画' },
-  { id: 'rb-animations', source: 'Animations', label: 'React Bits · Animations', zh: 'React Bits · 动画' },
-  { id: 'rb-components', source: 'Components', label: 'React Bits · Components', zh: 'React Bits · 组件' },
-  { id: 'rb-micro', source: 'Micro', label: 'React Bits · Micro Interactions', zh: 'React Bits · 微交互' },
-  { id: 'rb-backgrounds', source: 'Backgrounds', label: 'React Bits · Backgrounds', zh: 'React Bits · 背景' },
-] as const;
+/** React Bits (https://reactbits.dev) by David Haz. Sources live in src/lib/react-bits; the build keeps the full record in react-bits.json. */
+import { REACT_BITS_AUTHOR, REACT_BITS_CATEGORIES } from './react-bits-meta.ts';
+export * from './react-bits-meta.ts';
 
 type ReactBitsComponent = (typeof data.components)[number] & { zhTitle?: string; zhDescription?: string };
 const components = data.components as ReactBitsComponent[];
 const categoryOf = (source: string) => REACT_BITS_CATEGORIES.find(c => c.source === source)!;
 
-export const isReactBits = (slug: string) => slug.startsWith('react-bits-');
 export const reactBitsSlugs = (source: string) => components.filter(c => c.category === source).map(c => c.slug);
 
 export const REACT_BITS_ENTRIES: MotionEntry[] = components.map(c => ({

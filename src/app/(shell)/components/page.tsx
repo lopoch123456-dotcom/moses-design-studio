@@ -5,9 +5,10 @@ import { ComponentCatalogView } from "@/components/docs/component-catalog-view";
 import { Footer } from "@/components/landing/footer";
 import { INTERACTION_COMPONENTS } from "@/data/interaction-components";
 import { motionDocLayout } from "@/lib/motion-doc-layout";
+import { isReactBits } from "@/data/react-bits-meta";
 
 const motionLayouts = Object.fromEntries(INTERACTION_COMPONENTS
-  .filter(entry => entry.href.startsWith("/docs/animations/"))
+  .filter(entry => entry.href.startsWith("/docs/animations/") && !isReactBits(entry.slug))
   .map(entry => [entry.slug, JSON.stringify(motionDocLayout(entry))]));
 
 export const metadata: Metadata = {

@@ -1,6 +1,6 @@
 import { INTERACTION_PREVIEWS } from './interaction-previews';
 import { LIQUID_GLASS_IDS } from './liquid-glass-ids';
-import { REACT_BITS_CATEGORIES, reactBitsSlugs } from './react-bits';
+import { REACT_BITS_CATEGORIES } from './react-bits-meta.ts';
 
 const navigationSlugs = INTERACTION_PREVIEWS.filter(entry => entry.slug.startsWith('nav-')).map(entry => entry.slug);
 
@@ -46,7 +46,7 @@ export const COMPONENT_CATEGORIES = [
     id: "backgrounds", label: "Backgrounds and Objects",
     components: ["aurora-christmas-tree", "ascii-sharks", "particle-texture-trio", "matcha-powder-reveal", "dot-matrix-trio", "blue-fluted-glass", "cosmic-panels", "ascii-object", "glass-object", "glyph-rain", "particle-object", "particle-scroll", "liquid-object"],
   },
-  ...REACT_BITS_CATEGORIES.map(({ id, label, source }) => ({ id, label, components: reactBitsSlugs(source) })),
+  ...REACT_BITS_CATEGORIES.map(({ id, label }) => ({ id, label, components: INTERACTION_PREVIEWS.filter(entry => entry.category === label).map(entry => entry.slug) })),
   { id: "other", label: "Other Components", components: [] },
 ] as const;
 

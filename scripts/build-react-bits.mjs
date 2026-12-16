@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import postcss from 'postcss';
 import tailwind from '@tailwindcss/postcss';
+import { writeReactBitsCatalog } from './lib/react-bits-catalog.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => fs.readFile(path.join(root, file), 'utf8');
@@ -88,6 +89,7 @@ async function previewCss(slug, usage) {
 }
 
 export async function buildReactBits() {
+  await writeReactBitsCatalog(root);
   const { components } = JSON.parse(await read('src/data/react-bits.json'));
   const license = await read(`${LIB}/LICENSE.md`);
   const font = (await fs.readFile(path.join(root, 'node_modules/geist/dist/fonts/geist-sans/Geist-Variable.woff2'))).toString('base64');

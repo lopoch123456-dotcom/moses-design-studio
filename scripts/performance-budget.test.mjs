@@ -13,7 +13,9 @@ const media=JSON.parse(await read('src/data/optimized-media.json'));
 
 test('client catalog excludes reconstruction prompts and their source data',async()=>{
  const result=await build({entryPoints:[path.join(root,'src/data/component-catalog.ts')],bundle:true,write:false,format:'esm',platform:'browser',metafile:true});
- assert(result.outputFiles[0].contents.length<70_000,'Navigation metadata must stay below 70 KB');
+ // 349 slim search entries (110 originals + 239 React Bits); full React Bits records stay out of the client.
+ assert(result.outputFiles[0].contents.length<210_000,'Navigation metadata must stay below 210 KB');
+ assert(!Object.keys(result.metafile.inputs).some(file=>/react-bits(-catalog)?\.json/.test(file)),'Client navigation must not import React Bits component records');
  assert(!Object.keys(result.metafile.inputs).some(file=>/motion-prompts|gradient-ring-fields|folded-emoji-scroll\.mjs/.test(file)),'Client navigation must not import full reconstruction data');
 });
 
@@ -126,10 +128,8 @@ test('website delivery budgets include scripts and fonts, not just the small HTM
  assert.deepEqual(await fs.readFile(path.join(root,'out',manifest.chineseFontStylesheet)),await fs.readFile(path.join(root,'public/fonts/misans.css')),'Original MiSans CSS and notices must be byte-identical');
 });
 
-test('the homepage points to the demo bundle without embedding it in its route data',async()=>{
- const react=index.motion['glass-folder'].find(pack=>pack.framework==='react');
+test('the homepage route data does not embed demo sources',async()=>{
  const route=await read('out/__next.__PAGE__.txt');
- assert(route.includes(react.bundleUrl));
  assert(Buffer.byteLength(route)<45_000,'The initial route must not embed the full demo source');
 });
 

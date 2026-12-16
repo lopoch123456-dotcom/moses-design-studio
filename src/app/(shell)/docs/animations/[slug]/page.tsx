@@ -22,7 +22,7 @@ import { navigationApi, navigationSlugs } from "@/data/navigation-ideas";
 import { GLASS_BADGE_UPGRADE_API } from "@/data/glass-badge-upgrade";
 import { BELIEF_CARD_DECK_API } from "@/data/belief-card-deck.mjs";
 import { liquidGlassApi } from "@/lib/liquid-glass/docs";
-import { isReactBits, REACT_BITS_LICENSE_URL } from "@/data/react-bits";
+import { isReactBits, REACT_BITS_LICENSE_URL } from "@/data/react-bits-meta";
 
 type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() { return INTERACTION_COMPONENTS.filter(entry=>entry.sourceFile&&entry.href.startsWith("/docs/animations/")).map(({slug})=>({slug})); }

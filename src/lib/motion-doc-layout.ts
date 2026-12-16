@@ -1,6 +1,6 @@
 import type { MotionEntry } from "@/data/interaction-components";
 import { isLiquidGlass } from "@/data/liquid-glass";
-import { isReactBits } from "@/data/react-bits";
+import { isReactBits } from "@/data/react-bits-meta";
 
 export type MotionDocLayout = {
   width: number;

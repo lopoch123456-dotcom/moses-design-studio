@@ -5,6 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { writeReactBitsCatalog } from './lib/react-bits-catalog.mjs';
 
 const [clone, ...wanted] = process.argv.slice(2);
 if (!clone || !wanted.length) throw new Error('usage: sync-react-bits.mjs <clone> <Name ...|all>');
@@ -90,4 +91,5 @@ const order = Object.keys(componentMetadata).map(key => key.split('/')[1]);
 data.upstream = { repository: 'https://github.com/DavidHDev/react-bits', commit, author: 'David Haz', license: 'MIT + Commons Clause' };
 data.components = [...existing.values()].sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name));
 await fs.writeFile(DATA, JSON.stringify(data, null, 1) + '\n');
+await writeReactBitsCatalog(process.cwd());
 console.log(`${data.components.length} React Bits components recorded (upstream ${commit.slice(0, 7)}).`);

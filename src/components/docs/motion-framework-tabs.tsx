@@ -10,7 +10,7 @@ import { usePreference } from "@/hooks/use-preference";
 import { DeferredCode } from "./deferred-code";
 import type { MotionPackageRef as MotionPackage } from "@/lib/doc-asset-types";
 import { isLiquidGlass } from "@/data/liquid-glass-ids";
-import { isReactBits } from "@/data/react-bits";
+import { isReactBits } from "@/data/react-bits-meta";
 
 function usePackage(packages: MotionPackage[]) {
   const [framework, setFramework] = usePreference("framework", "react", packages.map(pack => pack.framework));

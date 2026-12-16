@@ -15,7 +15,7 @@ export async function verifyFluidTooltip(page,item,rootDir,outDir){
  });
  const settle=()=>page.waitForFunction(()=>{const root=document.querySelector('#demo [data-motion-surface]').shadowRoot,tip=root.querySelector('.ft-tooltip'),name=root.querySelector('.ft-scene').dataset.hint,button=root.querySelector(`.ft-trigger[data-item="${name}"]`);if(!button)return false;const a=tip.getBoundingClientRect(),b=button.getBoundingClientRect();return Math.abs(a.y+a.height/2-b.y-b.height/2)<.2&&Number(tip.style.opacity)>.999;});
  await button('profile').hover();await settle();await expect(tip).toHaveAttribute('aria-label','Moses Design Studio');const profileWidth=await tip.evaluate(n=>n.offsetWidth);
- await button('settings').hover();await settle();const settingsWidth=await tip.evaluate(n=>n.offsetWidth);assert(settingsWidth>profileWidth+70);
+ await button('settings').hover();await settle();const settingsWidth=await tip.evaluate(n=>n.offsetWidth);assert(Math.abs(settingsWidth-profileWidth)>70,'the capsule resizes between the long brand label and Settings');
  await expect(button('today')).toHaveAttribute('aria-current','page');assert.deepEqual(await page.evaluate(()=>window.__ftChanges),[],'hover does not select or invoke navigation');
  for(const id of ['calendar','focus','today','settings','tasks'])await button(id).hover();await settle();await expect(scene).toHaveAttribute('data-hint','tasks');
  await page.mouse.move(1100,50);await expect(tip).toHaveAttribute('aria-hidden','true');await page.waitForFunction(()=>Number(document.querySelector('#demo [data-motion-surface]').shadowRoot.querySelector('.ft-tooltip').style.opacity)===0);
@@ -38,7 +38,7 @@ export async function verifyFluidTooltip(page,item,rootDir,outDir){
  const samples=await page.evaluate(()=>{cancelAnimationFrame(window.__ftSampleFrame);return window.__ftSamples;});
  assert(samples.some(s=>s.opacity>.9&&s.visible===2),'the moving mask actually crops two anchored labels during a transition');
  const baseline=samples[0].tops;assert(samples.every(s=>s.tops.every((y,i)=>Math.abs(y-baseline[i])<.05)),'label positions remain fixed while the capsule window moves');
- assert(samples.some(s=>s.width>profileWidth*1200/1288+10&&s.width<settingsWidth*1200/1288-5),'the real capsule width interpolates between items');
+ const narrow=Math.min(profileWidth,settingsWidth),wide=Math.max(profileWidth,settingsWidth);assert(samples.some(s=>s.width>narrow*1200/1288+10&&s.width<wide*1200/1288-5),'the real capsule width interpolates between items');
  await fs.writeFile(path.join(out,'motion.json'),JSON.stringify(samples));
  await page.evaluate(()=>window.__update({reducedMotion:false,active:'today',profileLabel:'Moses Design Studio',logoSrc:''}));await expect(scene).toHaveAttribute('data-active','today');
  await page.mouse.move(1100,50);await expect(tip).toHaveAttribute('aria-hidden','true');

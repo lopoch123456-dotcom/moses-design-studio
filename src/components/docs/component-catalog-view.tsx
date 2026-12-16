@@ -6,6 +6,7 @@ import { T } from "@/components/common/language-provider";
 import { PreviewVideo } from "@/components/common/preview-video";
 import { COMPONENT_CATALOG } from "@/data/component-catalog";
 import { COMPONENT_CATEGORY_LABELS, componentCategories } from "@/data/component-categories";
+import { isReactBits, reactBitsDocLayout } from "@/data/react-bits-meta";
 import { useComponentCategory } from "@/hooks/use-component-category";
 import { usesViewportMotionPlayback } from "@/lib/site-motion";
 
@@ -37,7 +38,7 @@ export function ComponentCatalogView({ motionLayouts }: { motionLayouts: Record<
           const { href, name, description, primary } = component;
           const whitePreview = component.kind === "interaction" && usesViewportMotionPlayback(component.slug);
           return (
-            <li key={href} data-preview-card data-component-card={href} data-component-doc-layout={component.kind === "interaction" ? motionLayouts[component.slug] : undefined} className="group relative flex h-full flex-col gap-4">
+            <li key={href} data-preview-card data-component-card={href} data-component-doc-layout={component.kind === "interaction" ? motionLayouts[component.slug] ?? (isReactBits(component.slug) ? reactBitsDocLayout(component.category) : undefined) : undefined} className="group relative flex h-full flex-col gap-4">
               <div className={`relative flex aspect-4/3 shrink-0 items-center justify-center overflow-hidden rounded-xl ${whitePreview ? "bg-white" : "bg-[#f4f4f4]"}`}>
                 {component.kind === "interaction" ? (
                   <InteractionPreview
