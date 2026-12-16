@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-scanner",
+  "name": {
+    "en": "Scanner",
+    "zh": "扫描仪"
+  },
+  "description": {
+    "en": "Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings.",
+    "zh": "扫描光束扫过发光干涉线，带 CRT 质感、指针透镜和点击回波。"
+  },
+  "keywords": "React Bits David Haz Scanner Scanner 扫描仪 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-scanner",
+  "detailPath": "/ai/components/react-bits-scanner.json",
+  "markdownPath": "/ai/components/react-bits-scanner.md",
+  "previewPath": "/assets/components/react-bits-scanner.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "扫描仪",
+      "扫描光束扫过发光干涉线，带 CRT 质感、指针透镜和点击回波。",
+      "Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scanner",
+      "扫描仪",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/scanner",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Scanner",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scanner/react.json",
+      "component": "Scanner",
+      "dependencies": [],
+      "usage": "import Scanner from './Scanner';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Scanner\n    color1=\"#5227FF\"\n    color2=\"#FF9FFC\"\n    color3=\"#FFFFFF\"\n    speed={0.5}\n    sweepSpeed={0.25}\n    sweepWidth={1.6}\n    trail={0.5}\n    ripple={0.22}\n    bandDensity={11}\n    glow={0.6}\n    scanDirection=\"vertical\"\n    colorSpread={0.7}\n    scanline\n    scanlineIntensity={0.5}\n    mouseInteraction\n    clickEffect=\"ping\"\n  />\n</div>",
+      "files": [
+        "Scanner.jsx",
+        "Scanner.css",
+        "typescript/Scanner.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

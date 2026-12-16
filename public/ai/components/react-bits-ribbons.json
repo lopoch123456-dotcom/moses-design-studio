@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-ribbons",
+  "name": {
+    "en": "Ribbons",
+    "zh": "丝带拖尾"
+  },
+  "description": {
+    "en": "Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave.",
+    "zh": "跟随指针的弹性丝带，可选透镜、彗星等形状和波动。"
+  },
+  "keywords": "React Bits David Haz Ribbons Ribbons 丝带拖尾 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-ribbons",
+  "detailPath": "/ai/components/react-bits-ribbons.json",
+  "markdownPath": "/ai/components/react-bits-ribbons.md",
+  "previewPath": "/assets/components/react-bits-ribbons.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "丝带拖尾",
+      "跟随指针的弹性丝带，可选透镜、彗星等形状和波动。",
+      "Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Ribbons",
+      "丝带拖尾",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/ribbons",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/Ribbons",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-ribbons/react.json",
+      "component": "Ribbons",
+      "dependencies": [],
+      "usage": "import Ribbons from './Ribbons';\n\n<div style={{ height: '500px', position: 'relative', overflow: 'hidden' }}>\n  <Ribbons\n    colors={['#3847ff', '#7c84ff', '#c7cbff']}\n    thickness={30}\n    length={1.4}\n  />\n</div>",
+      "files": [
+        "Ribbons.jsx",
+        "Ribbons.css",
+        "typescript/Ribbons.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

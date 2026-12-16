@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-sliced-waves",
+  "name": {
+    "en": "Sliced Waves",
+    "zh": "切片光波"
+  },
+  "description": {
+    "en": "Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor.",
+    "zh": "彩色光波被切成发光光条，焦点在纵深中跟随指针。"
+  },
+  "keywords": "React Bits David Haz Sliced Waves SlicedWaves 切片光波 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-sliced-waves",
+  "detailPath": "/ai/components/react-bits-sliced-waves.json",
+  "markdownPath": "/ai/components/react-bits-sliced-waves.md",
+  "previewPath": "/assets/components/react-bits-sliced-waves.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "切片光波",
+      "彩色光波被切成发光光条，焦点在纵深中跟随指针。",
+      "Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Sliced",
+      "Waves",
+      "SlicedWaves",
+      "切片光波",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/sliced-waves",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/SlicedWaves",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-sliced-waves/react.json",
+      "component": "SlicedWaves",
+      "dependencies": [],
+      "usage": "import SlicedWaves from './SlicedWaves';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <SlicedWaves\n    color1=\"#ffd9a8\"\n    color2=\"#ff5fa2\"\n    color3=\"#5b8cff\"\n    ribbons={3}\n    spacing={28}\n    perspective={0.45}\n    blur={0.6}\n    glow={1}\n    position={0.78}\n    mouseInteraction={true}\n  />\n</div>",
+      "files": [
+        "SlicedWaves.jsx",
+        "SlicedWaves.css",
+        "typescript/SlicedWaves.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-shredder",
+  "name": {
+    "en": "Shredder",
+    "zh": "碎纸机"
+  },
+  "description": {
+    "en": "A list with a paper shredder at the bottom that cuts dragged rows into curling strips.",
+    "zh": "底部带碎纸机的列表，拖入的行被切成卷曲纸条。"
+  },
+  "keywords": "React Bits David Haz Shredder Shredder 碎纸机 React Bits · 微交互",
+  "docsPath": "/docs/animations/react-bits-shredder",
+  "detailPath": "/ai/components/react-bits-shredder.json",
+  "markdownPath": "/ai/components/react-bits-shredder.md",
+  "previewPath": "/assets/components/react-bits-shredder.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "碎纸机",
+      "底部带碎纸机的列表，拖入的行被切成卷曲纸条。",
+      "A list with a paper shredder at the bottom that cuts dragged rows into curling strips."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Shredder",
+      "碎纸机",
+      "·",
+      "微交互"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/shredder",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/Shredder",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-shredder/react.json",
+      "component": "Shredder",
+      "dependencies": [],
+      "usage": "import { useState } from 'react';\nimport Shredder from './Shredder';\n\nconst [files, setFiles] = useState([\n  { id: 1, name: 'Harbour at dusk', size: '4.1 MB' },\n  { id: 2, name: 'Studio, take two', size: '2.8 MB' },\n  { id: 3, name: 'Fog over the bay', size: '6.3 MB' }\n]);\n\n<Shredder\n  items={files}\n  renderItem={file => (\n    <div className=\"row\">\n      <span>{file.name}</span>\n      <span>{file.size}</span>\n    </div>\n  )}\n  onShred={file => setFiles(prev => prev.filter(f => f.id !== file.id))}\n  onReorder={next => setFiles(next)}\n  width={340}\n  height={460}\n  feedSpeed={180}\n  bite={18}\n  stripWidth={10}\n  curl={1}\n  autoAnimate={false}\n  loop={false}\n  loopAfterDelete={false}\n  fallHeight={140}\n/>",
+      "files": [
+        "Shredder.jsx",
+        "Shredder.css",
+        "typescript/Shredder.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

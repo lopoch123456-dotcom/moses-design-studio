@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-gradient-ascii",
+  "name": {
+    "en": "Gradient ASCII",
+    "zh": "渐变 ASCII"
+  },
+  "description": {
+    "en": "Soft gradient glows drawn in ASCII characters that scramble under the cursor.",
+    "zh": "用 ASCII 字符绘制的柔和渐变光晕，在指针下打乱。"
+  },
+  "keywords": "React Bits David Haz Gradient ASCII GradientASCII 渐变 ASCII React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-gradient-ascii",
+  "detailPath": "/ai/components/react-bits-gradient-ascii.json",
+  "markdownPath": "/ai/components/react-bits-gradient-ascii.md",
+  "previewPath": "/assets/components/react-bits-gradient-ascii.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "渐变 ASCII",
+      "用 ASCII 字符绘制的柔和渐变光晕，在指针下打乱。",
+      "Soft gradient glows drawn in ASCII characters that scramble under the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Gradient",
+      "ASCII",
+      "GradientASCII",
+      "渐变",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/gradient-ascii",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/GradientASCII",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-gradient-ascii/react.json",
+      "component": "GradientASCII",
+      "dependencies": [],
+      "usage": "import GradientASCII from './GradientASCII';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <GradientASCII\n    colors={['#1e3fd8', '#f6f8ff', '#a5d8ff', '#38bdf8']}\n    shape=\"horizon\"\n    characters=\" =+xX0S8#@\"\n    cellSize={18}\n    density={0.8}\n  />\n</div>",
+      "files": [
+        "GradientASCII.jsx",
+        "GradientASCII.css",
+        "typescript/GradientASCII.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

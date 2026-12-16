@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-evil-eye",
+  "name": {
+    "en": "Evil Eye",
+    "zh": "邪眼"
+  },
+  "description": {
+    "en": "Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow.",
+    "zh": "程序化邪眼着色器，带动态虹膜、狭长瞳孔和火焰外光。"
+  },
+  "keywords": "React Bits David Haz Evil Eye EvilEye 邪眼 React Bits · 背景 ogl",
+  "docsPath": "/docs/animations/react-bits-evil-eye",
+  "detailPath": "/ai/components/react-bits-evil-eye.json",
+  "markdownPath": "/ai/components/react-bits-evil-eye.md",
+  "previewPath": "/assets/components/react-bits-evil-eye.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "邪眼",
+      "程序化邪眼着色器，带动态虹膜、狭长瞳孔和火焰外光。",
+      "Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Evil",
+      "Eye",
+      "EvilEye",
+      "邪眼",
+      "·",
+      "背景",
+      "ogl"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/evil-eye",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/EvilEye",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-evil-eye/react.json",
+      "component": "EvilEye",
+      "dependencies": [
+        "ogl"
+      ],
+      "usage": "import EvilEye from './EvilEye';\n\n<EvilEye\n  eyeColor=\"#FF6F37\"\n  intensity={1.5}\n  pupilSize={0.6}\n  irisWidth={0.25}\n  glowIntensity={0.35}\n  scale={0.8}\n  noiseScale={1.0}\n  pupilFollow={1.0}\n  flameSpeed={1.0}\n  backgroundColor=\"#000000\"\n/>",
+      "files": [
+        "EvilEye.jsx",
+        "EvilEye.css",
+        "typescript/EvilEye.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

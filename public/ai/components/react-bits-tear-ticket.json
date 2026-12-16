@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-tear-ticket",
+  "name": {
+    "en": "Tear Ticket",
+    "zh": "撕票"
+  },
+  "description": {
+    "en": "Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away.",
+    "zh": "可以用手撕下打孔票根的票，纤维逐丝断开后落下。"
+  },
+  "keywords": "React Bits David Haz Tear Ticket TearTicket 撕票 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-tear-ticket",
+  "detailPath": "/ai/components/react-bits-tear-ticket.json",
+  "markdownPath": "/ai/components/react-bits-tear-ticket.md",
+  "previewPath": "/assets/components/react-bits-tear-ticket.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "撕票",
+      "可以用手撕下打孔票根的票，纤维逐丝断开后落下。",
+      "Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Tear",
+      "Ticket",
+      "TearTicket",
+      "撕票",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/tear-ticket",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/TearTicket",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-tear-ticket/react.json",
+      "component": "TearTicket",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import TearTicket from './TearTicket';\n\n<TearTicket\n  image=\"/spectrum.jpg\"\n  imageAlt=\"Visitors in a walkway of coloured glass\"\n  stub={\n    <div>\n      <h3>Admit one</h3>\n      <p>Rooftop gallery · Until 30 Nov</p>\n      <span>No. 284619</span>\n    </div>\n  }\n  orientation=\"horizontal\"\n  scrim\n  imageRadius={8}\n  onTear={() => markAsUsed(ticket.id)}\n  width={460}\n  height={250}\n  stubSize={150}\n  radius={16}\n  holes={12}\n  holeSize={6}\n  notch={3}\n  roughness={0}\n  tearAngle={30}\n  stretch={30}\n  resistance={0.45}\n  rotate={4}\n  tilt\n  tiltMax={9}\n  tiltReach={260}\n  parallax={6}\n  perspective={1000}\n  background=\"#1c1c1e\"\n  color=\"#f5f5f5\"\n  border\n  borderWidth={1}\n  recenter\n>\n  <span>Spectrum</span>\n</TearTicket>",
+      "files": [
+        "TearTicket.jsx",
+        "TearTicket.css",
+        "typescript/TearTicket.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-bell-toggle",
+  "name": {
+    "en": "Bell Toggle",
+    "zh": "铃铛开关"
+  },
+  "description": {
+    "en": "Pill toggle where a press rings the bell, crossfades the label and unfurls the pill.",
+    "zh": "胶囊开关，按下时铃铛摇响、文字淡入切换、胶囊展开。"
+  },
+  "keywords": "React Bits David Haz Bell Toggle BellToggle 铃铛开关 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-bell-toggle",
+  "detailPath": "/ai/components/react-bits-bell-toggle.json",
+  "markdownPath": "/ai/components/react-bits-bell-toggle.md",
+  "previewPath": "/assets/components/react-bits-bell-toggle.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "铃铛开关",
+      "胶囊开关，按下时铃铛摇响、文字淡入切换、胶囊展开。",
+      "Pill toggle where a press rings the bell, crossfades the label and unfurls the pill."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Bell",
+      "Toggle",
+      "BellToggle",
+      "铃铛开关",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/bell-toggle",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/BellToggle",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-bell-toggle/react.json",
+      "component": "BellToggle",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import BellToggle from './BellToggle';\n\n<BellToggle\n  offLabel=\"Notify me\"\n  onLabel=\"You'll be notified\"\n  color=\"#f5f5f5\"\n  background=\"#1c1c1f\"\n  onColor=\"#18181b\"\n  onBackground=\"#f5f5f5\"\n  size=\"md\"\n  radius={22}\n  ringAmplitude={17}\n  ringPasses={5}\n  ringDecay={1}\n  ringDuration={820}\n  ringPivot={16}\n  crossfadeMs={200}\n  revealBounce={0}\n  count={unread}\n  badge\n  badgeColor=\"#ef4444\"\n  waves\n  clapper={false}\n  defaultPressed={false}\n  onChange={pressed => console.log(pressed)}\n/>",
+      "files": [
+        "BellToggle.jsx",
+        "BellToggle.css",
+        "typescript/BellToggle.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

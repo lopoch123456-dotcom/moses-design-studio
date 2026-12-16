@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-pixel-trail",
+  "name": {
+    "en": "Pixel Trail",
+    "zh": "像素黏液拖尾"
+  },
+  "description": {
+    "en": "Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips.",
+    "zh": "光泽像素在指针后融成流体黏液拖尾，带颜色变化和滴落。"
+  },
+  "keywords": "React Bits David Haz Pixel Trail PixelTrail 像素黏液拖尾 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-pixel-trail",
+  "detailPath": "/ai/components/react-bits-pixel-trail.json",
+  "markdownPath": "/ai/components/react-bits-pixel-trail.md",
+  "previewPath": "/assets/components/react-bits-pixel-trail.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "像素黏液拖尾",
+      "光泽像素在指针后融成流体黏液拖尾，带颜色变化和滴落。",
+      "Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Pixel",
+      "Trail",
+      "PixelTrail",
+      "像素黏液拖尾",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/pixel-trail",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/PixelTrail",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-pixel-trail/react.json",
+      "component": "PixelTrail",
+      "dependencies": [],
+      "usage": "import PixelTrail from './PixelTrail';\n\n<div style={{ height: '500px', position: 'relative', overflow: 'hidden' }}>\n  <PixelTrail\n    gridSize={50}\n    trailSize={0.1}\n    maxAge={500}\n    interpolate={5}\n    color=\"#A855F7\"\n  />\n</div>",
+      "files": [
+        "PixelTrail.jsx",
+        "PixelTrail.css",
+        "typescript/PixelTrail.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-paper-crumple",
+  "name": {
+    "en": "Paper Crumple",
+    "zh": "揉纸"
+  },
+  "description": {
+    "en": "An image that crumples into a textured 3D sheet while you hold and drag it.",
+    "zh": "按住拖动时图片被揉成有纹理的三维纸团。"
+  },
+  "keywords": "React Bits David Haz Paper Crumple PaperCrumple 揉纸 React Bits · 微交互 three",
+  "docsPath": "/docs/animations/react-bits-paper-crumple",
+  "detailPath": "/ai/components/react-bits-paper-crumple.json",
+  "markdownPath": "/ai/components/react-bits-paper-crumple.md",
+  "previewPath": "/assets/components/react-bits-paper-crumple.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "揉纸",
+      "按住拖动时图片被揉成有纹理的三维纸团。",
+      "An image that crumples into a textured 3D sheet while you hold and drag it."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Paper",
+      "Crumple",
+      "PaperCrumple",
+      "揉纸",
+      "·",
+      "微交互",
+      "three"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/paper-crumple",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/PaperCrumple",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-paper-crumple/react.json",
+      "component": "PaperCrumple",
+      "dependencies": [
+        "three"
+      ],
+      "usage": "import PaperCrumple from './PaperCrumple';\n\n<PaperCrumple\n  src=\"/your-image.png\"\n  alt=\"A print to crumple\"\n  width={320}\n  height={400}\n  sceneHeight={560}\n  releaseBehavior=\"restore\"\n  crumpleAmount={0.85}\n  crumpleDuration={0.55}\n  releaseDuration={0.4}\n  foldCount={6}\n  foldSharpness={0.6}\n  wrinkleDepth={0.65}\n  creaseStrength={0.18}\n  paperColor=\"#f4f0e8\"\n  paperTexture={0.08}\n  draggable\n  returnToOrigin\n/>",
+      "files": [
+        "PaperCrumple.jsx",
+        "PaperCrumple.css",
+        "typescript/PaperCrumple.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-halftone-reveal",
+  "name": {
+    "en": "Halftone Reveal",
+    "zh": "半调网点显现"
+  },
+  "description": {
+    "en": "A halftone print of an image whose dots swell into the real photo under the cursor.",
+    "zh": "图片的半调网点在指针下膨胀，显出真实照片。"
+  },
+  "keywords": "React Bits David Haz Halftone Reveal HalftoneReveal 半调网点显现 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-halftone-reveal",
+  "detailPath": "/ai/components/react-bits-halftone-reveal.json",
+  "markdownPath": "/ai/components/react-bits-halftone-reveal.md",
+  "previewPath": "/assets/components/react-bits-halftone-reveal.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "半调网点显现",
+      "图片的半调网点在指针下膨胀，显出真实照片。",
+      "A halftone print of an image whose dots swell into the real photo under the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Halftone",
+      "Reveal",
+      "HalftoneReveal",
+      "半调网点显现",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/halftone-reveal",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/HalftoneReveal",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-halftone-reveal/react.json",
+      "component": "HalftoneReveal",
+      "dependencies": [],
+      "usage": "import HalftoneReveal from './HalftoneReveal';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <HalftoneReveal\n    src=\"https://images.unsplash.com/photo-1693250707557-a846a014b321?q=80&w=1400&auto=format&fit=crop\"\n    mode=\"mono\"\n    shape=\"dot\"\n    cellSize={6}\n    angle={45}\n    inkColor=\"#120f17\"\n    paperColor=\"#ffffff\"\n    revealRadius={160}\n  />\n</div>",
+      "files": [
+        "HalftoneReveal.jsx",
+        "HalftoneReveal.css",
+        "typescript/HalftoneReveal.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

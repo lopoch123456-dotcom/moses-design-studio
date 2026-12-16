@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-spotlight-card",
+  "name": {
+    "en": "Spotlight Card",
+    "zh": "聚光卡片"
+  },
+  "description": {
+    "en": "Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards.",
+    "zh": "柔和聚光跟随指针照亮卡片，映亮边缘并延伸到相邻卡片。"
+  },
+  "keywords": "React Bits David Haz Spotlight Card SpotlightCard 聚光卡片 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-spotlight-card",
+  "detailPath": "/ai/components/react-bits-spotlight-card.json",
+  "markdownPath": "/ai/components/react-bits-spotlight-card.md",
+  "previewPath": "/assets/components/react-bits-spotlight-card.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "聚光卡片",
+      "柔和聚光跟随指针照亮卡片，映亮边缘并延伸到相邻卡片。",
+      "Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Spotlight",
+      "Card",
+      "SpotlightCard",
+      "聚光卡片",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/spotlight-card",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/SpotlightCard",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-spotlight-card/react.json",
+      "component": "SpotlightCard",
+      "dependencies": [],
+      "usage": "import SpotlightCard from './SpotlightCard';\n\n<SpotlightCard\n  theme=\"dark\"\n  spotlightColor=\"#ffffff\"\n  intensity={0.15}\n  spotlightSize={240}\n  softness={0.7}\n  shape=\"circle\"\n  borderGlow={0.6}\n  proximity={80}\n  smoothing={0.3}\n  grain={0}\n  ambient={false}\n  flare\n>\n  <h3>Ethan Harrison</h3>\n  <p>Product designer</p>\n  <button>Get in touch</button>\n</SpotlightCard>",
+      "files": [
+        "SpotlightCard.jsx",
+        "SpotlightCard.css",
+        "typescript/SpotlightCard.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

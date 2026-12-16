@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-scroll-reveal",
+  "name": {
+    "en": "Scroll Reveal",
+    "zh": "滚动显现文字"
+  },
+  "description": {
+    "en": "Text gently unblurs and reveals on scroll.",
+    "zh": "滚动时文字由模糊逐渐清晰显现。"
+  },
+  "keywords": "React Bits David Haz Scroll Reveal ScrollReveal 滚动显现文字 React Bits · 文字动画 gsap",
+  "docsPath": "/docs/animations/react-bits-scroll-reveal",
+  "detailPath": "/ai/components/react-bits-scroll-reveal.json",
+  "markdownPath": "/ai/components/react-bits-scroll-reveal.md",
+  "previewPath": "/assets/components/react-bits-scroll-reveal.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "滚动显现文字",
+      "滚动时文字由模糊逐渐清晰显现。",
+      "Text gently unblurs and reveals on scroll."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scroll",
+      "Reveal",
+      "ScrollReveal",
+      "滚动显现文字",
+      "·",
+      "文字动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/scroll-reveal",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ScrollReveal",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scroll-reveal/react.json",
+      "component": "ScrollReveal",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import ScrollReveal from './ScrollReveal';\n\n<ScrollReveal\n  highlightColor=\"\"\n  mode=\"scrub\"\n  splitBy=\"words\"\n  effect=\"fade\"\n  stagger={0.05}\n  duration={0.8}\n  smoothing={0}\n  baseOpacity={0.1}\n  baseRotation={3}\n  baseOffset={0}\n  enableBlur={true}\n  blurStrength={4}\n>\n  When does a man die? When he is hit by a bullet? No! When he suffers a disease?\n  No! When he ate a soup made out of a poisonous mushroom?\n  No! A man dies when he is forgotten!\n</ScrollReveal>",
+      "files": [
+        "ScrollReveal.jsx",
+        "ScrollReveal.css",
+        "typescript/ScrollReveal.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

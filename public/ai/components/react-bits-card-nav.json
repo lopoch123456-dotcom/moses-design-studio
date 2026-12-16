@@ -1,0 +1,91 @@
+{
+  "slug": "react-bits-card-nav",
+  "name": {
+    "en": "Card Nav",
+    "zh": "卡片导航"
+  },
+  "description": {
+    "en": "A navigation bar that springs open into a row of cards, each with its own links.",
+    "zh": "导航栏弹性展开为一排卡片，每张卡片带各自的链接。"
+  },
+  "keywords": "React Bits David Haz Card Nav CardNav 卡片导航 React Bits · 组件 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-card-nav",
+  "detailPath": "/ai/components/react-bits-card-nav.json",
+  "markdownPath": "/ai/components/react-bits-card-nav.md",
+  "previewPath": "/assets/components/react-bits-card-nav.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "卡片导航",
+      "导航栏弹性展开为一排卡片，每张卡片带各自的链接。",
+      "A navigation bar that springs open into a row of cards, each with its own links."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Card",
+      "Nav",
+      "CardNav",
+      "卡片导航",
+      "·",
+      "组件",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/card-nav",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/CardNav",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-card-nav/react.json",
+      "component": "CardNav",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import CardNav from './CardNav';\nimport logo from './logo.svg';\n\nconst items = [\n  {\n    label: 'About',\n    description: 'The people and the story behind the studio.',\n    links: [\n      { label: 'Company', href: '/company' },\n      { label: 'Careers', href: '/careers' }\n    ]\n  },\n  {\n    label: 'Projects',\n    description: 'Selected work from the last few years.',\n    links: [\n      { label: 'Featured', href: '/featured' },\n      { label: 'Case studies', href: '/case-studies' }\n    ]\n  },\n  {\n    label: 'Contact',\n    description: 'Say hello, we read everything.',\n    links: [\n      { label: 'Email', href: 'mailto:hello@example.com' },\n      { label: 'LinkedIn', href: 'https://linkedin.com' }\n    ]\n  }\n];\n\n<CardNav\n  logo={logo}\n  logoAlt=\"Company\"\n  items={items}\n  cta={{ label: 'Get started', href: '/signup' }}\n  cardEffect=\"rise\"\n  openOn=\"click\"\n/>",
+      "files": [
+        "CardNav.jsx",
+        "CardNav.css",
+        "typescript/CardNav.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

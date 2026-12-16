@@ -1,0 +1,87 @@
+{
+  "slug": "react-bits-stack",
+  "name": {
+    "en": "Stack",
+    "zh": "卡片堆"
+  },
+  "description": {
+    "en": "Pile of cards you can drag, flick or click through, with thrown cards tucking underneath.",
+    "zh": "可拖动、轻弹或点击翻阅的卡片堆，甩出的卡片塞回底部。"
+  },
+  "keywords": "React Bits David Haz Stack Stack 卡片堆 React Bits · 组件 motion",
+  "docsPath": "/docs/animations/react-bits-stack",
+  "detailPath": "/ai/components/react-bits-stack.json",
+  "markdownPath": "/ai/components/react-bits-stack.md",
+  "previewPath": "/assets/components/react-bits-stack.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "卡片堆",
+      "可拖动、轻弹或点击翻阅的卡片堆，甩出的卡片塞回底部。",
+      "Pile of cards you can drag, flick or click through, with thrown cards tucking underneath."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Stack",
+      "卡片堆",
+      "·",
+      "组件",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/stack",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/Stack",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-stack/react.json",
+      "component": "Stack",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import Stack from './Stack';\n\nconst images = [\n  'https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?q=80&w=500&auto=format',\n  'https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=500&auto=format',\n  'https://images.unsplash.com/photo-1452626212852-811d58933cae?q=80&w=500&auto=format',\n  'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?q=80&w=500&auto=format'\n];\n\n<div style={{ width: 230, height: 230 }}>\n  <Stack\n    layout=\"fan\"\n    sendToBackOnClick\n    cards={images.map((src, i) => <img key={src} src={src} alt={`Card ${i + 1}`} />)}\n  />\n</div>",
+      "files": [
+        "Stack.jsx",
+        "Stack.css",
+        "typescript/Stack.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

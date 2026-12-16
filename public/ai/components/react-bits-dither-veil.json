@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-dither-veil",
+  "name": {
+    "en": "Dither Veil",
+    "zh": "抖动像素面纱"
+  },
+  "description": {
+    "en": "A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell.",
+    "zh": "1 位抖动的照片被指针烧穿成全彩，再逐格复原。"
+  },
+  "keywords": "React Bits David Haz Dither Veil DitherVeil 抖动像素面纱 React Bits · 动画 ogl",
+  "docsPath": "/docs/animations/react-bits-dither-veil",
+  "detailPath": "/ai/components/react-bits-dither-veil.json",
+  "markdownPath": "/ai/components/react-bits-dither-veil.md",
+  "previewPath": "/assets/components/react-bits-dither-veil.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "抖动像素面纱",
+      "1 位抖动的照片被指针烧穿成全彩，再逐格复原。",
+      "A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Dither",
+      "Veil",
+      "DitherVeil",
+      "抖动像素面纱",
+      "·",
+      "动画",
+      "ogl"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/dither-veil",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/DitherVeil",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-dither-veil/react.json",
+      "component": "DitherVeil",
+      "dependencies": [
+        "ogl"
+      ],
+      "usage": "import DitherVeil from './DitherVeil';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <DitherVeil\n    src=\"https://images.unsplash.com/photo-1737071371043-761e02b1ef95?q=80&w=1400&auto=format&fit=crop\"\n    pattern=\"floyd\"\n    pixelSize={2}\n    inkColor=\"#120f17\"\n    paperColor=\"#f4f1ea\"\n    revealRadius={200}\n    softness={0.6}\n    linger={1}\n  />\n</div>",
+      "files": [
+        "DitherVeil.jsx",
+        "DitherVeil.css",
+        "typescript/DitherVeil.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-beams",
+  "name": {
+    "en": "Beams",
+    "zh": "光泽光束"
+  },
+  "description": {
+    "en": "Glossy ribbons that ripple in the dark and catch the light, which follows your cursor.",
+    "zh": "黑暗中起伏的光泽丝带捕捉光线，光源跟随指针。"
+  },
+  "keywords": "React Bits David Haz Beams Beams 光泽光束 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-beams",
+  "detailPath": "/ai/components/react-bits-beams.json",
+  "markdownPath": "/ai/components/react-bits-beams.md",
+  "previewPath": "/assets/components/react-bits-beams.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "光泽光束",
+      "黑暗中起伏的光泽丝带捕捉光线，光源跟随指针。",
+      "Glossy ribbons that ripple in the dark and catch the light, which follows your cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Beams",
+      "光泽光束",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/beams",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Beams",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-beams/react.json",
+      "component": "Beams",
+      "dependencies": [],
+      "usage": "import Beams from './Beams';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Beams\n    color=\"#ffffff\"\n    beamWidth={140}\n    rotation={30}\n    speed={1}\n    glow={0.6}\n  />\n</div>",
+      "files": [
+        "Beams.jsx",
+        "Beams.css",
+        "typescript/Beams.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

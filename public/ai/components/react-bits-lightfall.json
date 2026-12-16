@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-lightfall",
+  "name": {
+    "en": "Lightfall",
+    "zh": "光雨隧道"
+  },
+  "description": {
+    "en": "Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold.",
+    "zh": "光线沿弯曲隧道下落，绕开指针，按住时拉伸成曲速尾迹。"
+  },
+  "keywords": "React Bits David Haz Lightfall Lightfall 光雨隧道 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-lightfall",
+  "detailPath": "/ai/components/react-bits-lightfall.json",
+  "markdownPath": "/ai/components/react-bits-lightfall.md",
+  "previewPath": "/assets/components/react-bits-lightfall.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "光雨隧道",
+      "光线沿弯曲隧道下落，绕开指针，按住时拉伸成曲速尾迹。",
+      "Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Lightfall",
+      "光雨隧道",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/lightfall",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Lightfall",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-lightfall/react.json",
+      "component": "Lightfall",
+      "dependencies": [],
+      "usage": "import Lightfall from './Lightfall';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Lightfall\n    colors={['#ffffff']}\n    backgroundColor=\"#94a3b8\"\n    speed={0.3}\n    streakCount={2}\n    streakWidth={0.8}\n    twinkle={0.3}\n    backgroundGlow={0.1}\n    headGlow={0.6}\n    bloom={0.35}\n    mouseInteraction\n    holdToWarp\n    intro\n  />\n</div>",
+      "files": [
+        "Lightfall.jsx",
+        "Lightfall.css",
+        "typescript/Lightfall.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-gradient-text",
+  "name": {
+    "en": "Gradient Text",
+    "zh": "渐变文字"
+  },
+  "description": {
+    "en": "Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan.",
+    "zh": "文字内的流动渐变：滑动扫光、漂移网格或摆动的锥形扇面。"
+  },
+  "keywords": "React Bits David Haz Gradient Text GradientText 渐变文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-gradient-text",
+  "detailPath": "/ai/components/react-bits-gradient-text.json",
+  "markdownPath": "/ai/components/react-bits-gradient-text.md",
+  "previewPath": "/assets/components/react-bits-gradient-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "渐变文字",
+      "文字内的流动渐变：滑动扫光、漂移网格或摆动的锥形扇面。",
+      "Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Gradient",
+      "Text",
+      "GradientText",
+      "渐变文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/gradient-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/GradientText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-gradient-text/react.json",
+      "component": "GradientText",
+      "dependencies": [],
+      "usage": "import GradientText from './GradientText';\n\n<GradientText\n  colors={['#5227FF', '#FF9FFC', '#B497CF']}\n  animationSpeed={8}\n  variant=\"flow\"\n  glow={0.4}\n>\n  Add a splash of color!\n</GradientText>",
+      "files": [
+        "GradientText.jsx",
+        "GradientText.css",
+        "typescript/GradientText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

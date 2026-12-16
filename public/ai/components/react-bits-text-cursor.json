@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-text-cursor",
+  "name": {
+    "en": "Text Cursor",
+    "zh": "文字光标拖尾"
+  },
+  "description": {
+    "en": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+    "zh": "文字或表情跟随指针留下拖尾，可为印章复制、跟随链或字母飘带。"
+  },
+  "keywords": "React Bits David Haz Text Cursor TextCursor 文字光标拖尾 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-text-cursor",
+  "detailPath": "/ai/components/react-bits-text-cursor.json",
+  "markdownPath": "/ai/components/react-bits-text-cursor.md",
+  "previewPath": "/assets/components/react-bits-text-cursor.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "文字光标拖尾",
+      "文字或表情跟随指针留下拖尾，可为印章复制、跟随链或字母飘带。",
+      "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Text",
+      "Cursor",
+      "TextCursor",
+      "文字光标拖尾",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/text-cursor",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/TextCursor",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-text-cursor/react.json",
+      "component": "TextCursor",
+      "dependencies": [],
+      "usage": "import TextCursor from './TextCursor';\n\n<div style={{ height: '400px', position: 'relative' }}>\n  <TextCursor\n    text=\"Hello\"\n    mode=\"stamp\"\n    fontSize={28}\n    spacing={88}\n    maxPoints={7}\n    shrink={0.5}\n    fade={0.6}\n    smoothing={0.3}\n    exitDuration={0.5}\n    removalInterval={30}\n    followMouseDirection={true}\n    keepUpright={true}\n    randomFloat={true}\n    popIn={true}\n  />\n</div>",
+      "files": [
+        "TextCursor.jsx",
+        "TextCursor.css",
+        "typescript/TextCursor.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

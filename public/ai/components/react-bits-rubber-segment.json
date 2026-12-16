@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-rubber-segment",
+  "name": {
+    "en": "Rubber Segment",
+    "zh": "橡皮分段控件"
+  },
+  "description": {
+    "en": "Segmented control whose rubber thumb stretches across the gap and squashes into place.",
+    "zh": "分段控件的橡皮滑块跨过间隙拉伸，再压扁到位。"
+  },
+  "keywords": "React Bits David Haz Rubber Segment RubberSegment 橡皮分段控件 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-rubber-segment",
+  "detailPath": "/ai/components/react-bits-rubber-segment.json",
+  "markdownPath": "/ai/components/react-bits-rubber-segment.md",
+  "previewPath": "/assets/components/react-bits-rubber-segment.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "橡皮分段控件",
+      "分段控件的橡皮滑块跨过间隙拉伸，再压扁到位。",
+      "Segmented control whose rubber thumb stretches across the gap and squashes into place."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Rubber",
+      "Segment",
+      "RubberSegment",
+      "橡皮分段控件",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/rubber-segment",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/RubberSegment",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-rubber-segment/react.json",
+      "component": "RubberSegment",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import RubberSegment from './RubberSegment';\n\n<RubberSegment\n  items={['Day', 'Week', 'Month', 'Year']}\n  defaultValue=\"Week\"\n  onChange={(value, index) => console.log(value, index)}\n  trackColor=\"#1c1c1e\"\n  thumbColor=\"#fafafa\"\n  textColor=\"#fafafa\"\n  activeTextColor=\"#18181b\"\n  size=\"md\"\n  radius={13}\n  inset={4}\n  equalSlots\n  stretch={100}\n  squash={3}\n  speed={1}\n  glide={75}\n  draggable\n/>",
+      "files": [
+        "RubberSegment.jsx",
+        "RubberSegment.css",
+        "typescript/RubberSegment.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

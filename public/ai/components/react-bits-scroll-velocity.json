@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-scroll-velocity",
+  "name": {
+    "en": "Scroll Velocity",
+    "zh": "滚动速度跑马灯"
+  },
+  "description": {
+    "en": "Text marquee animatio - speed and distortion scale with user's scroll velocity.",
+    "zh": "跑马灯文字，速度和形变随滚动速度变化。"
+  },
+  "keywords": "React Bits David Haz Scroll Velocity ScrollVelocity 滚动速度跑马灯 React Bits · 文字动画 motion",
+  "docsPath": "/docs/animations/react-bits-scroll-velocity",
+  "detailPath": "/ai/components/react-bits-scroll-velocity.json",
+  "markdownPath": "/ai/components/react-bits-scroll-velocity.md",
+  "previewPath": "/assets/components/react-bits-scroll-velocity.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "滚动速度跑马灯",
+      "跑马灯文字，速度和形变随滚动速度变化。",
+      "Text marquee animatio - speed and distortion scale with user's scroll velocity."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scroll",
+      "Velocity",
+      "ScrollVelocity",
+      "滚动速度跑马灯",
+      "·",
+      "文字动画",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/scroll-velocity",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ScrollVelocity",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scroll-velocity/react.json",
+      "component": "ScrollVelocity",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import ScrollVelocity from './ScrollVelocity';\n\n<ScrollVelocity\n  texts={['React Bits', 'Scroll Down']}\n  velocity={100}\n  skewWithVelocity={16}\n  scaleWithVelocity={0.18}\n  draggable\n  fontSize={104}\n  fontWeight={900}\n  className=\"custom-scroll-text\"\n/>",
+      "files": [
+        "ScrollVelocity.jsx",
+        "ScrollVelocity.css",
+        "typescript/ScrollVelocity.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

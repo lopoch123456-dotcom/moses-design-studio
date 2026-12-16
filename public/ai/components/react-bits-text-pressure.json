@@ -1,0 +1,85 @@
+{
+  "slug": "react-bits-text-pressure",
+  "name": {
+    "en": "Text Pressure",
+    "zh": "压感文字"
+  },
+  "description": {
+    "en": "Characters scale / warp interactively based on pointer pressure zone.",
+    "zh": "字符随指针所在的压力区域实时缩放、变形。"
+  },
+  "keywords": "React Bits David Haz Text Pressure TextPressure 压感文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-text-pressure",
+  "detailPath": "/ai/components/react-bits-text-pressure.json",
+  "markdownPath": "/ai/components/react-bits-text-pressure.md",
+  "previewPath": "/assets/components/react-bits-text-pressure.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "压感文字",
+      "字符随指针所在的压力区域实时缩放、变形。",
+      "Characters scale / warp interactively based on pointer pressure zone."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Text",
+      "Pressure",
+      "TextPressure",
+      "压感文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/text-pressure",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/TextPressure",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-text-pressure/react.json",
+      "component": "TextPressure",
+      "dependencies": [],
+      "usage": "// Component ported from https://codepen.io/JuanFuentes/full/rgXKGQ\n// Font used - https://compressa.preusstype.com/\n\nimport TextPressure from './TextPressure';\n\n// Note:\n// Make sure the font you're using supports all the variable properties.\n// React Bits does not take responsibility for the fonts used\n\n<div style={{position: 'relative', height: '300px'}}>\n  <TextPressure\n    text=\"Hello!\"\n    flex={true}\n    alpha={false}\n    stroke={false}\n    width={true}\n    weight={true}\n    italic={true}\n    radius={0.5}\n    smoothing={0.5}\n    idle=\"wave\"\n    idleSpeed={1}\n    clickRipple={true}\n    strokeColor=\"#ff0000\"\n    strokeWidth={3}\n    minFontSize={36}\n  />\n</div>",
+      "files": [
+        "TextPressure.jsx",
+        "typescript/TextPressure.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

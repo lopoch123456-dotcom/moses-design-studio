@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-source-stack",
+  "name": {
+    "en": "Source Stack",
+    "zh": "来源堆叠"
+  },
+  "description": {
+    "en": "A compact stack of citations that opens into source previews and links.",
+    "zh": "紧凑的引用来源堆叠，展开后显示来源预览和链接。"
+  },
+  "keywords": "React Bits David Haz Source Stack SourceStack 来源堆叠 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-source-stack",
+  "detailPath": "/ai/components/react-bits-source-stack.json",
+  "markdownPath": "/ai/components/react-bits-source-stack.md",
+  "previewPath": "/assets/components/react-bits-source-stack.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "来源堆叠",
+      "紧凑的引用来源堆叠，展开后显示来源预览和链接。",
+      "A compact stack of citations that opens into source previews and links."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Source",
+      "Stack",
+      "SourceStack",
+      "来源堆叠",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/source-stack",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/SourceStack",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-source-stack/react.json",
+      "component": "SourceStack",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import SourceStack from './SourceStack';\n\n<SourceStack\n  label=\"Sources\"\n  defaultOpen={false}\n  defaultIndex={0}\n  iconSize={30}\n  overlap={9}\n  showExcerpt={true}\n  newTab={true}\n  surfaceColor=\"#19191b\"\n  color=\"#fafafa\"\n  duration={340}\n  width={332}\n  radius={22}\n  onSourceChange={(index, source) => console.log(index, source.href)}\n/>",
+      "files": [
+        "SourceStack.jsx",
+        "SourceStack.css",
+        "typescript/SourceStack.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

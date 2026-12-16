@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-blob-cursor",
+  "name": {
+    "en": "Blob Cursor",
+    "zh": "液态金属光标"
+  },
+  "description": {
+    "en": "Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink.",
+    "zh": "液态金属团光标，会拉伸、晃荡并溅成水滴，可选镀铬、果冻、珍珠或墨水质感。"
+  },
+  "keywords": "React Bits David Haz Blob Cursor BlobCursor 液态金属光标 React Bits · 动画 three",
+  "docsPath": "/docs/animations/react-bits-blob-cursor",
+  "detailPath": "/ai/components/react-bits-blob-cursor.json",
+  "markdownPath": "/ai/components/react-bits-blob-cursor.md",
+  "previewPath": "/assets/components/react-bits-blob-cursor.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "液态金属光标",
+      "液态金属团光标，会拉伸、晃荡并溅成水滴，可选镀铬、果冻、珍珠或墨水质感。",
+      "Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Blob",
+      "Cursor",
+      "BlobCursor",
+      "液态金属光标",
+      "·",
+      "动画",
+      "three"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/blob-cursor",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/BlobCursor",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-blob-cursor/react.json",
+      "component": "BlobCursor",
+      "dependencies": [
+        "three"
+      ],
+      "usage": "import BlobCursor from './BlobCursor';\n\n<div style={{ position: 'relative', height: '500px' }}>\n  <BlobCursor material=\"chrome\" color=\"#3B82F6\" size={140} />\n</div>",
+      "files": [
+        "BlobCursor.jsx",
+        "BlobCursor.css",
+        "typescript/BlobCursor.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

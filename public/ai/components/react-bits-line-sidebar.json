@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-line-sidebar",
+  "name": {
+    "en": "Line Sidebar",
+    "zh": "线条侧边栏"
+  },
+  "description": {
+    "en": "Static list navigation with a cursor-proximity effect that shifts and highlights nearby items.",
+    "zh": "静态列表导航，靠近指针的项目会位移并高亮。"
+  },
+  "keywords": "React Bits David Haz Line Sidebar LineSidebar 线条侧边栏 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-line-sidebar",
+  "detailPath": "/ai/components/react-bits-line-sidebar.json",
+  "markdownPath": "/ai/components/react-bits-line-sidebar.md",
+  "previewPath": "/assets/components/react-bits-line-sidebar.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "线条侧边栏",
+      "静态列表导航，靠近指针的项目会位移并高亮。",
+      "Static list navigation with a cursor-proximity effect that shifts and highlights nearby items."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Line",
+      "Sidebar",
+      "LineSidebar",
+      "线条侧边栏",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/line-sidebar",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/LineSidebar",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-line-sidebar/react.json",
+      "component": "LineSidebar",
+      "dependencies": [],
+      "usage": "import LineSidebar from './LineSidebar';\n\n<LineSidebar\n  items={['Overview', 'Components', 'Animations', 'Backgrounds', 'Showcase']}\n  accentColor=\"#A855F7\"\n  textColor=\"#c4c4c4\"\n  markerColor=\"#6c6c6c\"\n  showIndex\n  showMarker\n  proximityRadius={100}\n  maxShift={30}\n  falloff=\"smooth\"\n  markerLength={60}\n  markerGap={0}\n  tickScale={0.5}\n  scaleTick\n  itemGap={20}\n  fontSize={1.1}\n  smoothing={100}\n  defaultActive={0}\n  onItemClick={(index, label) => console.log(index, label)}\n/>",
+      "files": [
+        "LineSidebar.jsx",
+        "LineSidebar.css",
+        "typescript/LineSidebar.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

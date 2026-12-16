@@ -1,0 +1,143 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.npm-cache/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# misc
+/skills
+/prompts
+AGENTS.md
+/PLAN.md
+/COMPONENT-IDEAS.md
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# misc
+/skills
+/prompts
+
+# cloudflare / opennext
+.open-next/
+.wrangler/
+.dev.vars*
+cloudflare-env.d.ts
+
+
+# Raw showcase video sources (compressed webm copies live in public/assets/videos)
+/assets-src/
+
+# generated shadcn registry (built by scripts/build-registry.mts on prebuild)
+/public/r/
+/public/motion-frameworks/
+/public/doc-assets/
+/public/doc-assets-index.json
+/public/assets/motion/
+/public/site-motion-manifest.json
+/public/motion/album-cover-tunnel-preview.html
+/public/motion/retro-computer-cord.html
+/public/motion/status-picker.html
+/public/motion/genie-menu.html
+/public/assets/optimized/album-cover-tunnel-textures-*.js
+/public/ai/packages/
+/public/.well-known/agent-skills/
+/public/.well-known/skills/
+/work/performance-tools/
+
+# Local research captures, archives, logs and host-specific audit helpers
+/docs/research/
+/docs/design-references/
+/docs/qa-localization/
+/scripts/audit-*.cjs
+/scripts/inspect-initial.cjs
+/scripts/import-source.mjs
+/scripts/download-assets.mjs
+/scripts/download-browser-assets.cjs
+/scripts/cache-demo-assets.mjs
+/scripts/cache-avatar.cjs
+/scripts/compare-evidence.cjs
+/scripts/build-behavior-manifest.cjs
+/scripts/extract-dom-styles.cjs
+/scripts/localize-root.cjs
+/scripts/i18n-*.cjs
+/scripts/localize-*.cjs
+*.log
+
+# Local Netlify folder
+.netlify
+
+# Local agent sessions, experiments and verification artifacts
+/.agents/
+/.claude/
+/.codex/
+/work/
+/outputs/
+/.reanimate/
+/.deploy/
+__pycache__/
+
+/public/motion/account-burn.html
+
+/public/motion/hanging-art-gallery.html
+
+/public/motion/liquid-call-cta.html
+
+/public/motion/glass-ripple-onboarding.html
+
+/public/motion/image-dust-disintegration.html
+
+/public/motion/elemental-card-carousel.html
+
+/public/motion/perforated-stamp-cards.html
+
+/public/motion/optical-glass-cards.html
+
+/public/motion/liquid-glass-navigation.html
+/public/motion/liquid-glass-*.html
+/public/motion/window-shade-theme.html
+/public/motion/aurora-christmas-tree.html
+/public/motion/deadwax-vinyl-shelf.html
+/public/motion/model-ring-lookbook.html
+/public/motion/model-ring-lookbook-preview.html
+/public/motion/belief-card-deck.html
+/public/motion/glass-badge-upgrade.html
+/public/motion/nav-*.html
+
+# generated React Bits demo entry files (built by scripts/build-react-bits.mjs)
+/src/lib/react-bits/__demo__/

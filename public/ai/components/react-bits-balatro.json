@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-balatro",
+  "name": {
+    "en": "Balatro",
+    "zh": "Balatro 颜料漩涡"
+  },
+  "description": {
+    "en": "The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools.",
+    "zh": "Balatro 风格的旋转颜料着色器，像素清晰，指针可搅动颜料，点击生成漩涡。"
+  },
+  "keywords": "React Bits David Haz Balatro Balatro Balatro 颜料漩涡 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-balatro",
+  "detailPath": "/ai/components/react-bits-balatro.json",
+  "markdownPath": "/ai/components/react-bits-balatro.md",
+  "previewPath": "/assets/components/react-bits-balatro.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "Balatro 颜料漩涡",
+      "Balatro 风格的旋转颜料着色器，像素清晰，指针可搅动颜料，点击生成漩涡。",
+      "The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Balatro",
+      "颜料漩涡",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/balatro",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Balatro",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-balatro/react.json",
+      "component": "Balatro",
+      "dependencies": [],
+      "usage": "import Balatro from './Balatro';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Balatro\n    color1=\"#DE443B\"\n    color2=\"#006BB4\"\n    color3=\"#162325\"\n    swirl={0.25}\n    pixelSize={1.5}\n    mouseInteraction\n  />\n</div>",
+      "files": [
+        "Balatro.jsx",
+        "Balatro.css",
+        "typescript/Balatro.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-waves",
+  "name": {
+    "en": "Waves",
+    "zh": "波浪线"
+  },
+  "description": {
+    "en": "Dense flowing lines that sway like silk, bend around the cursor and spring back into place.",
+    "zh": "密集流线像丝绸一样摇摆，绕开指针后弹回原位。"
+  },
+  "keywords": "React Bits David Haz Waves Waves 波浪线 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-waves",
+  "detailPath": "/ai/components/react-bits-waves.json",
+  "markdownPath": "/ai/components/react-bits-waves.md",
+  "previewPath": "/assets/components/react-bits-waves.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "波浪线",
+      "密集流线像丝绸一样摇摆，绕开指针后弹回原位。",
+      "Dense flowing lines that sway like silk, bend around the cursor and spring back into place."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Waves",
+      "波浪线",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/waves",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Waves",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-waves/react.json",
+      "component": "Waves",
+      "dependencies": [],
+      "usage": "import Waves from './Waves';\n\n<div style={{ position: 'relative', width: '100%', height: '600px' }}>\n  <Waves\n    lineColor=\"#ffffff\"\n    spacing={10}\n    amplitude={32}\n    twist={1}\n    speed={1}\n    mouseRadius={175}\n    mouseStrength={1}\n  />\n</div>",
+      "files": [
+        "Waves.jsx",
+        "Waves.css",
+        "typescript/Waves.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-thought-line",
+  "name": {
+    "en": "Thought Line",
+    "zh": "思考过程行"
+  },
+  "description": {
+    "en": "Reasoning trace header with a live clock that folds its steps into one line when done.",
+    "zh": "推理过程标题，带实时计时，完成后把步骤折叠成一行。"
+  },
+  "keywords": "React Bits David Haz Thought Line ThoughtLine 思考过程行 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-thought-line",
+  "detailPath": "/ai/components/react-bits-thought-line.json",
+  "markdownPath": "/ai/components/react-bits-thought-line.md",
+  "previewPath": "/assets/components/react-bits-thought-line.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "思考过程行",
+      "推理过程标题，带实时计时，完成后把步骤折叠成一行。",
+      "Reasoning trace header with a live clock that folds its steps into one line when done."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Thought",
+      "Line",
+      "ThoughtLine",
+      "思考过程行",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/thought-line",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/ThoughtLine",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-thought-line/react.json",
+      "component": "ThoughtLine",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import ThoughtLine from './ThoughtLine';\n\n<ThoughtLine\n  working={isStreaming}\n  steps={['Reading the question', 'Searching your notes', 'Drafting an answer']}\n  label=\"Thinking…\"\n  doneLabel=\"Thought for\"\n  glyph=\"sparkle\"\n  fontSize={16}\n  breathPeriod={1.6}\n  breathDepth={0.45}\n  settleDuration={350}\n  settleBlur={2}\n  collapsible\n  collapseOnSettle\n  showTimer\n  onSettle={seconds => console.log(`thought for ${seconds}s`)}\n/>",
+      "files": [
+        "ThoughtLine.jsx",
+        "ThoughtLine.css",
+        "typescript/ThoughtLine.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

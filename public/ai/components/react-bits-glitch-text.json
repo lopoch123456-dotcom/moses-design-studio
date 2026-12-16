@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-glitch-text",
+  "name": {
+    "en": "Glitch Text",
+    "zh": "故障文字"
+  },
+  "description": {
+    "en": "RGB split and distortion glitch effect with jitter effects.",
+    "zh": "RGB 分离与扭曲的故障效果，带抖动。"
+  },
+  "keywords": "React Bits David Haz Glitch Text GlitchText 故障文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-glitch-text",
+  "detailPath": "/ai/components/react-bits-glitch-text.json",
+  "markdownPath": "/ai/components/react-bits-glitch-text.md",
+  "previewPath": "/assets/components/react-bits-glitch-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "故障文字",
+      "RGB 分离与扭曲的故障效果，带抖动。",
+      "RGB split and distortion glitch effect with jitter effects."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Glitch",
+      "Text",
+      "GlitchText",
+      "故障文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/glitch-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/GlitchText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-glitch-text/react.json",
+      "component": "GlitchText",
+      "dependencies": [],
+      "usage": "import GlitchText from './GlitchText';\n\n<GlitchText\n  mode=\"slices\"\n  trigger=\"always\"\n  speed={1}\n  intensity={0.5}\n  burstDuration={0.6}\n  offset={10}\n  skew={0}\n  flicker={false}\n  fontWeight={900}\n  enableShadows={true}\n  shadowColors={['#ff0000', '#00ffff']}\n  className='custom-class'\n>\n  React Bits\n</GlitchText>",
+      "files": [
+        "GlitchText.jsx",
+        "GlitchText.css",
+        "typescript/GlitchText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

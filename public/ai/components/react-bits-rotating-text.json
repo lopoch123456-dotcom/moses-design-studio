@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-rotating-text",
+  "name": {
+    "en": "Rotating Text",
+    "zh": "轮换文字"
+  },
+  "description": {
+    "en": "Cycles through multiple phrases with 3D rotate / flip transitions.",
+    "zh": "以三维旋转或翻转过渡，在多个短语之间循环切换。"
+  },
+  "keywords": "React Bits David Haz Rotating Text RotatingText 轮换文字 React Bits · 文字动画 motion",
+  "docsPath": "/docs/animations/react-bits-rotating-text",
+  "detailPath": "/ai/components/react-bits-rotating-text.json",
+  "markdownPath": "/ai/components/react-bits-rotating-text.md",
+  "previewPath": "/assets/components/react-bits-rotating-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "轮换文字",
+      "以三维旋转或翻转过渡，在多个短语之间循环切换。",
+      "Cycles through multiple phrases with 3D rotate / flip transitions."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Rotating",
+      "Text",
+      "RotatingText",
+      "轮换文字",
+      "·",
+      "文字动画",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/rotating-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/RotatingText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-rotating-text/react.json",
+      "component": "RotatingText",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import RotatingText from './RotatingText';\n\n<RotatingText\n  texts={['React', 'Bits', 'Is', 'Cool!']}\n  effect=\"slide\"\n  direction=\"up\"\n  highlight={true}\n  highlightColor=\"#a855f7\"\n  staggerFrom=\"last\"\n  staggerDuration={0.025}\n  splitLevelClassName=\"overflow-hidden pb-0.5 sm:pb-1 md:pb-1\"\n  rotationInterval={2000}\n/>",
+      "files": [
+        "RotatingText.jsx",
+        "RotatingText.css",
+        "typescript/RotatingText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

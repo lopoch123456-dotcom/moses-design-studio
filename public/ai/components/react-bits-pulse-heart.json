@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-pulse-heart",
+  "name": {
+    "en": "Pulse Heart",
+    "zh": "脉冲爱心"
+  },
+  "description": {
+    "en": "Like button that contracts to a dot, flips colour and pulses back as the count ticks over.",
+    "zh": "点赞按钮收缩成点、翻转颜色再脉冲回弹，同时计数跳动。"
+  },
+  "keywords": "React Bits David Haz Pulse Heart PulseHeart 脉冲爱心 React Bits · 微交互 @hugeicons/core-free-icons",
+  "docsPath": "/docs/animations/react-bits-pulse-heart",
+  "detailPath": "/ai/components/react-bits-pulse-heart.json",
+  "markdownPath": "/ai/components/react-bits-pulse-heart.md",
+  "previewPath": "/assets/components/react-bits-pulse-heart.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "脉冲爱心",
+      "点赞按钮收缩成点、翻转颜色再脉冲回弹，同时计数跳动。",
+      "Like button that contracts to a dot, flips colour and pulses back as the count ticks over."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Pulse",
+      "Heart",
+      "PulseHeart",
+      "脉冲爱心",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/pulse-heart",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/PulseHeart",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-pulse-heart/react.json",
+      "component": "PulseHeart",
+      "dependencies": [
+        "@hugeicons/core-free-icons"
+      ],
+      "usage": "import PulseHeart from './PulseHeart';\n\n<PulseHeart\n  count={1204}\n  defaultLiked={false}\n  onChange={(liked, count) => console.log(liked, count)}\n  showCount\n  icon=\"heart\"\n  idleOutline\n  size={40}\n  corner={32}\n  likedColor=\"#ff4d6d\"\n  idleColor=\"#a1a1aa\"\n  pillColor=\"#1c1c1f\"\n  textColor=\"#f5f5f5\"\n  duration={560}\n  dotSize={0.3}\n  overshoot={1.7}\n  beat={3}\n  rollDuration={350}\n/>",
+      "files": [
+        "PulseHeart.jsx",
+        "PulseHeart.css",
+        "typescript/PulseHeart.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

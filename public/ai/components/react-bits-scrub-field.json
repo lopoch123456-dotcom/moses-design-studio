@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-scrub-field",
+  "name": {
+    "en": "Scrub Field",
+    "zh": "拖动数值框"
+  },
+  "description": {
+    "en": "Number chip you drag to scrub, with rubber-band limits and click to type.",
+    "zh": "可拖动调整数值的输入框，带橡皮筋边界，点击可直接输入。"
+  },
+  "keywords": "React Bits David Haz Scrub Field ScrubField 拖动数值框 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-scrub-field",
+  "detailPath": "/ai/components/react-bits-scrub-field.json",
+  "markdownPath": "/ai/components/react-bits-scrub-field.md",
+  "previewPath": "/assets/components/react-bits-scrub-field.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "拖动数值框",
+      "可拖动调整数值的输入框，带橡皮筋边界，点击可直接输入。",
+      "Number chip you drag to scrub, with rubber-band limits and click to type."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scrub",
+      "Field",
+      "ScrubField",
+      "拖动数值框",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/scrub-field",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/ScrubField",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scrub-field/react.json",
+      "component": "ScrubField",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import ScrubField from './ScrubField';\n\n<ScrubField\n  label=\"Radius\"\n  suffix=\"px\"\n  defaultValue={24}\n  min={0}\n  max={100}\n  step={1}\n  size=\"md\"\n  sensitivity={2}\n  rubberReach={8}\n  returnDuration={300}\n  coarseMultiplier={10}\n  fineMultiplier={0.1}\n  showDelta\n  showDirty={false}\n  showFill\n  accent=\"#f5f5f5\"\n  chipColor=\"#27272a\"\n  onChange={value => setRadius(value)}\n  onCommit={value => save(value)}\n/>",
+      "files": [
+        "ScrubField.jsx",
+        "ScrubField.css",
+        "typescript/ScrubField.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-pixel-blast",
+  "name": {
+    "en": "Pixel Blast",
+    "zh": "像素云"
+  },
+  "description": {
+    "en": "Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor.",
+    "zh": "抖动像素云漂移闪烁，指针下亮起，带涟漪、形状和透视地面。"
+  },
+  "keywords": "React Bits David Haz Pixel Blast PixelBlast 像素云 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-pixel-blast",
+  "detailPath": "/ai/components/react-bits-pixel-blast.json",
+  "markdownPath": "/ai/components/react-bits-pixel-blast.md",
+  "previewPath": "/assets/components/react-bits-pixel-blast.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "像素云",
+      "抖动像素云漂移闪烁，指针下亮起，带涟漪、形状和透视地面。",
+      "Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Pixel",
+      "Blast",
+      "PixelBlast",
+      "像素云",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/pixel-blast",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/PixelBlast",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-pixel-blast/react.json",
+      "component": "PixelBlast",
+      "dependencies": [],
+      "usage": "import PixelBlast from './PixelBlast';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <PixelBlast\n    variant=\"square\"\n    pixelSize={3}\n    color=\"#B497CF\"\n    patternScale={2}\n    patternDensity={1}\n    softness={0.6}\n    glow={0.4}\n    twinkle={0.25}\n    drift={0.2}\n    hoverEffect=\"reveal\"\n    enableRipples\n    edgeFade={0.25}\n  />\n</div>",
+      "files": [
+        "PixelBlast.jsx",
+        "PixelBlast.css",
+        "typescript/PixelBlast.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

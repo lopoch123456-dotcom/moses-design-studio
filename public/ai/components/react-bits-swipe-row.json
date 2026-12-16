@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-swipe-row",
+  "name": {
+    "en": "Swipe Row",
+    "zh": "滑动列表行"
+  },
+  "description": {
+    "en": "List row that swipes open to reveal actions and deletes on a full swipe.",
+    "zh": "列表行滑开显示操作，完整滑动即删除。"
+  },
+  "keywords": "React Bits David Haz Swipe Row SwipeRow 滑动列表行 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-swipe-row",
+  "detailPath": "/ai/components/react-bits-swipe-row.json",
+  "markdownPath": "/ai/components/react-bits-swipe-row.md",
+  "previewPath": "/assets/components/react-bits-swipe-row.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "滑动列表行",
+      "列表行滑开显示操作，完整滑动即删除。",
+      "List row that swipes open to reveal actions and deletes on a full swipe."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Swipe",
+      "Row",
+      "SwipeRow",
+      "滑动列表行",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/swipe-row",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/SwipeRow",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-swipe-row/react.json",
+      "component": "SwipeRow",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import SwipeRow from './SwipeRow';\nimport { HugeiconsIcon } from '@hugeicons/react';\nimport { Archive02Icon, Delete02Icon } from '@hugeicons/core-free-icons';\n\n<SwipeRow\n  actions={[\n    { id: 'delete', label: 'Delete', icon: <HugeiconsIcon icon={Delete02Icon} size={20} /> },\n    { id: 'archive', label: 'Archive', icon: <HugeiconsIcon icon={Archive02Icon} size={20} />, dismiss: true }\n  ]}\n  onAction={action => console.log(action.id)}\n  onCommit={action => removeRow(item.id, action.id)}\n  actionColor=\"#e5484d\"\n  drawerColor=\"#3f3f46\"\n  rowColor=\"#1c1c1e\"\n  textColor=\"#fafafa\"\n  height={64}\n  radius={16}\n  actionWidth={80}\n  direction=\"left\"\n  snapBounce={0.2}\n  resistance={0.55}\n  collapseMs={200}\n  commitAt={0.6}\n  fullSwipe\n  style={{ marginBottom: 8 }}\n>\n  <span>Design review notes</span>\n</SwipeRow>",
+      "files": [
+        "SwipeRow.jsx",
+        "SwipeRow.css",
+        "typescript/SwipeRow.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

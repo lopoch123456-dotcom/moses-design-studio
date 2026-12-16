@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-lightning",
+  "name": {
+    "en": "Lightning",
+    "zh": "闪电"
+  },
+  "description": {
+    "en": "Crackling, branching lightning that bends toward the cursor and strikes wherever you click.",
+    "zh": "噼啪分叉的闪电向指针弯折，点击处落雷。"
+  },
+  "keywords": "React Bits David Haz Lightning Lightning 闪电 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-lightning",
+  "detailPath": "/ai/components/react-bits-lightning.json",
+  "markdownPath": "/ai/components/react-bits-lightning.md",
+  "previewPath": "/assets/components/react-bits-lightning.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "闪电",
+      "噼啪分叉的闪电向指针弯折，点击处落雷。",
+      "Crackling, branching lightning that bends toward the cursor and strikes wherever you click."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Lightning",
+      "闪电",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/lightning",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Lightning",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-lightning/react.json",
+      "component": "Lightning",
+      "dependencies": [],
+      "usage": "import Lightning from './Lightning';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Lightning\n    color=\"#4d6bff\"\n    bolts={1}\n    spread={0.6}\n    branches={0.5}\n    xOffset={0}\n    angle={0}\n    size={1}\n    thickness={1}\n    glow={1}\n    intensity={1}\n    speed={1}\n    flicker={0.6}\n    mouseInteraction={true}\n    mouseStrength={1}\n    clickStrike={true}\n    intro={true}\n    fade={0}\n    opacity={1}\n    lightMode={false}\n  />\n</div>",
+      "files": [
+        "Lightning.jsx",
+        "Lightning.css",
+        "typescript/Lightning.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

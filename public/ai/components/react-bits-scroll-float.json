@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-scroll-float",
+  "name": {
+    "en": "Scroll Float",
+    "zh": "滚动浮动文字"
+  },
+  "description": {
+    "en": "Text gently floats / parallax shifts on scroll.",
+    "zh": "滚动时文字轻柔浮动并产生视差位移。"
+  },
+  "keywords": "React Bits David Haz Scroll Float ScrollFloat 滚动浮动文字 React Bits · 文字动画 gsap",
+  "docsPath": "/docs/animations/react-bits-scroll-float",
+  "detailPath": "/ai/components/react-bits-scroll-float.json",
+  "markdownPath": "/ai/components/react-bits-scroll-float.md",
+  "previewPath": "/assets/components/react-bits-scroll-float.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "滚动浮动文字",
+      "滚动时文字轻柔浮动并产生视差位移。",
+      "Text gently floats / parallax shifts on scroll."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scroll",
+      "Float",
+      "ScrollFloat",
+      "滚动浮动文字",
+      "·",
+      "文字动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/scroll-float",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ScrollFloat",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scroll-float/react.json",
+      "component": "ScrollFloat",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import ScrollFloat from './ScrollFloat';\n\n<ScrollFloat\n  effect=\"float\"\n  splitBy=\"chars\"\n  direction=\"up\"\n  order=\"start\"\n  fromColor=\"currentColor\"\n  animationDuration={1}\n  ease=\"back.inOut(2)\"\n  scrollStart=\"center bottom+=50%\"\n  scrollEnd=\"bottom bottom-=40%\"\n  stagger={0.03}\n  distance={120}\n  stretch={2.3}\n  smoothing={0}\n>\n  React Bits\n</ScrollFloat>",
+      "files": [
+        "ScrollFloat.jsx",
+        "ScrollFloat.css",
+        "typescript/ScrollFloat.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

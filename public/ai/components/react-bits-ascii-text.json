@@ -1,0 +1,85 @@
+{
+  "slug": "react-bits-ascii-text",
+  "name": {
+    "en": "ASCII Text",
+    "zh": "ASCII 字符文字"
+  },
+  "description": {
+    "en": "Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click.",
+    "zh": "波动的 ASCII 字符文字，随指针倾斜，悬停时打乱，点击产生涟漪。"
+  },
+  "keywords": "React Bits David Haz ASCII Text ASCIIText ASCII 字符文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-ascii-text",
+  "detailPath": "/ai/components/react-bits-ascii-text.json",
+  "markdownPath": "/ai/components/react-bits-ascii-text.md",
+  "previewPath": "/assets/components/react-bits-ascii-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "ASCII 字符文字",
+      "波动的 ASCII 字符文字，随指针倾斜，悬停时打乱，点击产生涟漪。",
+      "Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "ASCII",
+      "Text",
+      "ASCIIText",
+      "字符文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/ascii-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ASCIIText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-ascii-text/react.json",
+      "component": "ASCIIText",
+      "dependencies": [],
+      "usage": "import ASCIIText from './ASCIIText';\n\n<div style={{ position: 'relative', width: '100%', height: 440 }}>\n  <ASCIIText\n    text=\"Hey!\"\n    asciiFontSize={8}\n    colors={['#ff6188', '#fc9867', '#ffd866']}\n    textScale={1}\n    blocks={0.9}\n    waves={1}\n    waveSpeed={1}\n    chroma={1}\n    tilt={1}\n    hueShift={1}\n    scramble={0.6}\n    clickRipple\n    idle\n    interactive\n  />\n</div>",
+      "files": [
+        "ASCIIText.jsx",
+        "typescript/ASCIIText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

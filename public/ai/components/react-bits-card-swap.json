@@ -1,0 +1,91 @@
+{
+  "slug": "react-bits-card-swap",
+  "name": {
+    "en": "Card Swap",
+    "zh": "拖甩照片卡片"
+  },
+  "description": {
+    "en": "A 3D stack of cards that sends the front card to the back on a timer, or when you fling it.",
+    "zh": "三维卡片堆，定时或被甩动时把最前面的卡片换到最后。"
+  },
+  "keywords": "React Bits David Haz Card Swap CardSwap 卡片轮换 React Bits · 组件 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-card-swap",
+  "detailPath": "/ai/components/react-bits-card-swap.json",
+  "markdownPath": "/ai/components/react-bits-card-swap.md",
+  "previewPath": "/assets/components/react-bits-card-swap.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "卡片轮换",
+      "三维卡片堆，定时或被甩动时把最前面的卡片换到最后。",
+      "A 3D stack of cards that sends the front card to the back on a timer, or when you fling it."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Card",
+      "Swap",
+      "CardSwap",
+      "卡片轮换",
+      "·",
+      "组件",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/card-swap",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/CardSwap",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-card-swap/react.json",
+      "component": "CardSwap",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import CardSwap, { Card } from './CardSwap'\n\nconst items = [\n  { title: 'Golden hour', image: '/photos/sky.jpg' },\n  { title: 'Canola field', image: '/photos/field.jpg' },\n  { title: 'The pier', image: '/photos/pier.jpg' },\n  { title: 'Pink drift', image: '/photos/clouds.jpg' }\n];\n\n<div style={{ height: 600 }}>\n  <CardSwap items={items} delay={4000} />\n</div>\n\n<div style={{ height: 600 }}>\n  <CardSwap width={420} height={300}>\n    <Card>Your content</Card>\n    <Card>Your content</Card>\n    <Card>Your content</Card>\n  </CardSwap>\n</div>",
+      "files": [
+        "CardSwap.jsx",
+        "CardSwap.css",
+        "typescript/CardSwap.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

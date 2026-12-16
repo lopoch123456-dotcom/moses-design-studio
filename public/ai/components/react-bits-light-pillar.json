@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-light-pillar",
+  "name": {
+    "en": "Light Pillar",
+    "zh": "光柱"
+  },
+  "description": {
+    "en": "A swirling pillar of light that ignites on load, leans toward the cursor and surges on click.",
+    "zh": "旋转的光柱在加载时点亮，倾向指针，点击时迸发。"
+  },
+  "keywords": "React Bits David Haz Light Pillar LightPillar 光柱 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-light-pillar",
+  "detailPath": "/ai/components/react-bits-light-pillar.json",
+  "markdownPath": "/ai/components/react-bits-light-pillar.md",
+  "previewPath": "/assets/components/react-bits-light-pillar.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "光柱",
+      "旋转的光柱在加载时点亮，倾向指针，点击时迸发。",
+      "A swirling pillar of light that ignites on load, leans toward the cursor and surges on click."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Light",
+      "Pillar",
+      "LightPillar",
+      "光柱",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/light-pillar",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/LightPillar",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-light-pillar/react.json",
+      "component": "LightPillar",
+      "dependencies": [],
+      "usage": "import LightPillar from './LightPillar';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <LightPillar\n    topColor=\"#5227FF\"\n    bottomColor=\"#FF9FFC\"\n    intensity={1}\n    glowAmount={0.002}\n    bloom={0.5}\n    pillarWidth={3}\n    pillarHeight={0.4}\n    pillarRotation={25}\n    rotationSpeed={0.3}\n    interactive\n    clickPulse\n    intro\n    quality=\"high\"\n    mixBlendMode=\"screen\"\n  />\n</div>",
+      "files": [
+        "LightPillar.jsx",
+        "LightPillar.css",
+        "typescript/LightPillar.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

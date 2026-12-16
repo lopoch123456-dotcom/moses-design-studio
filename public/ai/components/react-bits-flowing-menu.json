@@ -1,0 +1,91 @@
+{
+  "slug": "react-bits-flowing-menu",
+  "name": {
+    "en": "Flowing Menu",
+    "zh": "流动菜单"
+  },
+  "description": {
+    "en": "A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item.",
+    "zh": "满高菜单，液态色带在行间滑动，并显出每项的滚动跑马灯。"
+  },
+  "keywords": "React Bits David Haz Flowing Menu FlowingMenu 流动菜单 React Bits · 组件 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-flowing-menu",
+  "detailPath": "/ai/components/react-bits-flowing-menu.json",
+  "markdownPath": "/ai/components/react-bits-flowing-menu.md",
+  "previewPath": "/assets/components/react-bits-flowing-menu.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "流动菜单",
+      "满高菜单，液态色带在行间滑动，并显出每项的滚动跑马灯。",
+      "A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Flowing",
+      "Menu",
+      "FlowingMenu",
+      "流动菜单",
+      "·",
+      "组件",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/flowing-menu",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/FlowingMenu",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-flowing-menu/react.json",
+      "component": "FlowingMenu",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import FlowingMenu from './FlowingMenu';\n\nconst items = [\n  { link: '#', text: 'Mojave', image: 'https://images.unsplash.com/photo-1782977389500-dd7adad33ebe?q=80&w=600&h=400&fit=crop&sat=-100&auto=format' },\n  { link: '#', text: 'Sonoma', image: 'https://images.unsplash.com/photo-1781499455083-6ccc3beb20cd?q=80&w=600&h=400&fit=crop&sat=-100&auto=format' },\n  { link: '#', text: 'Monterey', image: 'https://images.unsplash.com/photo-1776394254711-4a0d7345269a?q=80&w=600&h=400&fit=crop&sat=-100&auto=format' },\n  { link: '#', text: 'Sequoia', image: 'https://images.unsplash.com/photo-1781242629922-6f39cc3671cd?q=80&w=600&h=400&fit=crop&sat=-100&auto=format' }\n];\n\n<div style={{ height: '600px', position: 'relative' }}>\n  <FlowingMenu\n    items={items}\n    speed={60}\n    stretch={0.6}\n    magnet={0.25}\n    followCursor={0.4}\n    textColor=\"#ffffff\"\n    bgColor=\"#120F17\"\n    marqueeBgColor=\"#ffffff\"\n    marqueeTextColor=\"#120F17\"\n  />\n</div>",
+      "files": [
+        "FlowingMenu.jsx",
+        "FlowingMenu.css",
+        "typescript/FlowingMenu.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "react-bits-branched-menu",
+  "name": {
+    "en": "Branched Menu",
+    "zh": "分支菜单"
+  },
+  "description": {
+    "en": "Collapsible menu that branches each section from a trunk and traces a line to your pick.",
+    "zh": "可折叠菜单，各节从主干分出，并画线指向选中项。"
+  },
+  "keywords": "React Bits David Haz Branched Menu BranchedMenu 分支菜单 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-branched-menu",
+  "detailPath": "/ai/components/react-bits-branched-menu.json",
+  "markdownPath": "/ai/components/react-bits-branched-menu.md",
+  "previewPath": "/assets/components/react-bits-branched-menu.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "分支菜单",
+      "可折叠菜单，各节从主干分出，并画线指向选中项。",
+      "Collapsible menu that branches each section from a trunk and traces a line to your pick."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Branched",
+      "Menu",
+      "BranchedMenu",
+      "分支菜单",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/branched-menu",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/BranchedMenu",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-branched-menu/react.json",
+      "component": "BranchedMenu",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import { Download04Icon, Rocket01Icon, Settings02Icon } from '@hugeicons/core-free-icons';\nimport BranchedMenu from './BranchedMenu';\n\n<BranchedMenu\n  items={[\n    {\n      label: 'Getting started',\n      children: [\n        { value: 'install', label: 'Installation', icon: Download04Icon },\n        { value: 'quick', label: 'Quick start', icon: Rocket01Icon },\n        { value: 'config', label: 'Configuration', icon: Settings02Icon }\n      ]\n    },\n    { label: 'Components', children: [{ value: 'buttons', label: 'Buttons' }, { value: 'overlays', label: 'Overlays' }] }\n  ]}\n  defaultOpen={[0]}\n  defaultActive=\"quick\"\n  onSelect={(value, item) => navigate(value)}\n  color=\"#f5f5f5\"\n  accentColor=\"#f5f5f5\"\n  lineColor=\"#3f3f46\"\n  width={240}\n  rowHeight={36}\n  indent={40}\n  trunk={14}\n  radius={10}\n  lineWidth={1.5}\n  fontSize={14}\n  drawDuration={400}\n  foldDuration={300}\n/>",
+      "files": [
+        "BranchedMenu.jsx",
+        "BranchedMenu.css",
+        "typescript/BranchedMenu.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

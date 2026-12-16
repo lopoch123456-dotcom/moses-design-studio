@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-color-bends",
+  "name": {
+    "en": "Color Bends",
+    "zh": "色彩弯曲"
+  },
+  "description": {
+    "en": "Vibrant color bends with smooth flowing animation.",
+    "zh": "鲜艳的色彩弯曲，动画平滑流动。"
+  },
+  "keywords": "React Bits David Haz Color Bends ColorBends 色彩弯曲 React Bits · 背景 three",
+  "docsPath": "/docs/animations/react-bits-color-bends",
+  "detailPath": "/ai/components/react-bits-color-bends.json",
+  "markdownPath": "/ai/components/react-bits-color-bends.md",
+  "previewPath": "/assets/components/react-bits-color-bends.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "色彩弯曲",
+      "鲜艳的色彩弯曲，动画平滑流动。",
+      "Vibrant color bends with smooth flowing animation."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Color",
+      "Bends",
+      "ColorBends",
+      "色彩弯曲",
+      "·",
+      "背景",
+      "three"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/color-bends",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/ColorBends",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-color-bends/react.json",
+      "component": "ColorBends",
+      "dependencies": [
+        "three"
+      ],
+      "usage": "import ColorBends from './ColorBends';\n  \n<ColorBends\n  colors={[\"#ff5c7a\", \"#8a5cff\", \"#00ffd1\"]}\n  rotation={90}\n  speed={0.2}\n  scale={1}\n  frequency={1}\n  warpStrength={1}\n  mouseInfluence={1}\n  noise={0.15}\n  parallax={0.5}\n  iterations={1}\n  intensity={1.5}\n  bandWidth={6}\n  transparent\n/>",
+      "files": [
+        "ColorBends.jsx",
+        "ColorBends.css",
+        "typescript/ColorBends.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

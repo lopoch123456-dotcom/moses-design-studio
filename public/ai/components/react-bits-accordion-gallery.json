@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-accordion-gallery",
+  "name": {
+    "en": "Accordion Gallery",
+    "zh": "手风琴图集"
+  },
+  "description": {
+    "en": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+    "zh": "悬停或聚焦时面板展开，显出视差图片和说明。"
+  },
+  "keywords": "React Bits David Haz Accordion Gallery AccordionGallery 手风琴图集 React Bits · 组件 gsap",
+  "docsPath": "/docs/animations/react-bits-accordion-gallery",
+  "detailPath": "/ai/components/react-bits-accordion-gallery.json",
+  "markdownPath": "/ai/components/react-bits-accordion-gallery.md",
+  "previewPath": "/assets/components/react-bits-accordion-gallery.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "手风琴图集",
+      "悬停或聚焦时面板展开，显出视差图片和说明。",
+      "Panels expand on hover or focus, revealing parallax imagery and captions."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Accordion",
+      "Gallery",
+      "AccordionGallery",
+      "手风琴图集",
+      "·",
+      "组件",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/accordion-gallery",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/AccordionGallery",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-accordion-gallery/react.json",
+      "component": "AccordionGallery",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import AccordionGallery from './AccordionGallery'\n\nconst items = [\n  { image: 'https://picsum.photos/id/1015/900/1200', label: 'Canyon', link: '#' },\n  { image: 'https://picsum.photos/id/1018/900/1200', label: 'Ridgeline', link: '#' },\n  { image: 'https://picsum.photos/id/1039/900/1200', label: 'Falls', link: '#' },\n  { image: 'https://picsum.photos/id/1043/900/1200', label: 'Harbour', link: '#' },\n  { image: 'https://picsum.photos/id/1044/900/1200', label: 'Skyline', link: '#' }\n];\n\n<AccordionGallery\n  items={items}\n  defaultIndex={2}\n  expandRatio={0.52}\n  trigger=\"hover\"\n/>",
+      "files": [
+        "AccordionGallery.jsx",
+        "AccordionGallery.css",
+        "typescript/AccordionGallery.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

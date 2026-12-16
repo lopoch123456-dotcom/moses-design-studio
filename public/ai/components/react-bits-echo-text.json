@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-echo-text",
+  "name": {
+    "en": "Echo Text",
+    "zh": "回声文字"
+  },
+  "description": {
+    "en": "Ghosted copies trail behind the text and settle into a single word.",
+    "zh": "文字后方拖着重影副本，最终合并为一个单词。"
+  },
+  "keywords": "React Bits David Haz Echo Text EchoText 回声文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-echo-text",
+  "detailPath": "/ai/components/react-bits-echo-text.json",
+  "markdownPath": "/ai/components/react-bits-echo-text.md",
+  "previewPath": "/assets/components/react-bits-echo-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "回声文字",
+      "文字后方拖着重影副本，最终合并为一个单词。",
+      "Ghosted copies trail behind the text and settle into a single word."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Echo",
+      "Text",
+      "EchoText",
+      "回声文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/echo-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/EchoText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-echo-text/react.json",
+      "component": "EchoText",
+      "dependencies": [],
+      "usage": "import EchoText from './EchoText';\n\n<EchoText\n  text=\"Motion Echo\"\n  echoes={12}\n  lag={0.24}\n  offset={36}\n  direction=\"right\"\n  fade={0.72}\n  blur={3}\n  tint=\"#7dd3fc\"\n  echoStyle=\"solid\"\n  echoScale={1}\n  mode=\"both\"\n  trail=\"pointer\"\n  clickBurst\n  cursorRadius={320}\n  duration={900}\n  ease=\"ease-out\"\n  fontSize=\"clamp(3rem, 9vw, 7rem)\"\n  fontWeight={800}\n/>",
+      "files": [
+        "EchoText.jsx",
+        "EchoText.css",
+        "typescript/EchoText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

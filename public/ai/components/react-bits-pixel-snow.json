@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-pixel-snow",
+  "name": {
+    "en": "Pixel Snow",
+    "zh": "像素雪"
+  },
+  "description": {
+    "en": "Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor.",
+    "zh": "像素风雪花在多层纵深中飘落，被指针拂开。"
+  },
+  "keywords": "React Bits David Haz Pixel Snow PixelSnow 像素雪 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-pixel-snow",
+  "detailPath": "/ai/components/react-bits-pixel-snow.json",
+  "markdownPath": "/ai/components/react-bits-pixel-snow.md",
+  "previewPath": "/assets/components/react-bits-pixel-snow.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "像素雪",
+      "像素风雪花在多层纵深中飘落，被指针拂开。",
+      "Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Pixel",
+      "Snow",
+      "PixelSnow",
+      "像素雪",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/pixel-snow",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/PixelSnow",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-pixel-snow/react.json",
+      "component": "PixelSnow",
+      "dependencies": [],
+      "usage": "import PixelSnow from './PixelSnow';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <PixelSnow\n    color=\"#ffffff\"\n    variant=\"snowflake\"\n    density={0.5}\n    speed={1}\n    wind={0.25}\n    flakeSize={1}\n    pixelSize={3}\n    glow={0.8}\n    mouseInteraction={true}\n  />\n</div>",
+      "files": [
+        "PixelSnow.jsx",
+        "PixelSnow.css",
+        "typescript/PixelSnow.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

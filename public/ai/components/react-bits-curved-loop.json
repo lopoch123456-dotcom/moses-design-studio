@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-curved-loop",
+  "name": {
+    "en": "Curved Loop",
+    "zh": "曲线循环文字"
+  },
+  "description": {
+    "en": "Flowing looping text path along a customizable curve with drag interaction.",
+    "zh": "沿可自定义曲线循环流动的文字，可拖动。"
+  },
+  "keywords": "React Bits David Haz Curved Loop CurvedLoop 曲线循环文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-curved-loop",
+  "detailPath": "/ai/components/react-bits-curved-loop.json",
+  "markdownPath": "/ai/components/react-bits-curved-loop.md",
+  "previewPath": "/assets/components/react-bits-curved-loop.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "曲线循环文字",
+      "沿可自定义曲线循环流动的文字，可拖动。",
+      "Flowing looping text path along a customizable curve with drag interaction."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Curved",
+      "Loop",
+      "CurvedLoop",
+      "曲线循环文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/curved-loop",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/CurvedLoop",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-curved-loop/react.json",
+      "component": "CurvedLoop",
+      "dependencies": [],
+      "usage": "import CurvedLoop from './CurvedLoop';\n\n<CurvedLoop\n  marqueeText=\"Be ✦ Creative ✦ With ✦ React ✦ Bits ✦\"\n  shape=\"arc\"\n  speed={2}\n  curveAmount={400}\n  direction=\"left\"\n  fontSize={96}\n  fontWeight={700}\n  letterSpacing={0}\n  separator=\"\"\n  outline={false}\n  scrollBoost={0}\n  edgeFade={0}\n  interactive={true}\n  pauseOnHover={false}\n/>",
+      "files": [
+        "CurvedLoop.jsx",
+        "CurvedLoop.css",
+        "typescript/CurvedLoop.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

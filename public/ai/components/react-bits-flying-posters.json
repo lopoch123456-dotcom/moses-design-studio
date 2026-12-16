@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-flying-posters",
+  "name": {
+    "en": "Flying Posters",
+    "zh": "飞舞海报"
+  },
+  "description": {
+    "en": "3D posters that twist and flip as you scroll or drag through an endless column.",
+    "zh": "滚动或拖动时，三维海报在无尽长列中扭转翻动。"
+  },
+  "keywords": "React Bits David Haz Flying Posters FlyingPosters 飞舞海报 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-flying-posters",
+  "detailPath": "/ai/components/react-bits-flying-posters.json",
+  "markdownPath": "/ai/components/react-bits-flying-posters.md",
+  "previewPath": "/assets/components/react-bits-flying-posters.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "飞舞海报",
+      "滚动或拖动时，三维海报在无尽长列中扭转翻动。",
+      "3D posters that twist and flip as you scroll or drag through an endless column."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Flying",
+      "Posters",
+      "FlyingPosters",
+      "飞舞海报",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/flying-posters",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/FlyingPosters",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-flying-posters/react.json",
+      "component": "FlyingPosters",
+      "dependencies": [],
+      "usage": "import FlyingPosters from './FlyingPosters';\n\nconst items = [\n  '/assets/demo/day-portrait.webp',\n  '/assets/demo/night-landscape.webp',\n  '/assets/demo/day-landscape.webp',\n  '/assets/demo/night-portrait.webp'\n];\n\n<div style={{ height: 600, position: 'relative' }}>\n  <FlyingPosters\n    items={items}\n    planeWidth={320}\n    planeHeight={320}\n    distortion={3}\n    scrollEase={0.01}\n    cameraFov={45}\n    cameraZ={20}\n  />\n</div>",
+      "files": [
+        "FlyingPosters.jsx",
+        "FlyingPosters.css",
+        "typescript/FlyingPosters.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

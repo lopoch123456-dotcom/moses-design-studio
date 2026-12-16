@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-warm-tooltip",
+  "name": {
+    "en": "Warm Tooltip",
+    "zh": "预热提示"
+  },
+  "description": {
+    "en": "Tooltip group where the first label waits, then its siblings open instantly while warm.",
+    "zh": "提示组：第一个提示稍作等待，之后相邻提示在预热期内立即出现。"
+  },
+  "keywords": "React Bits David Haz Warm Tooltip WarmTooltip 预热提示 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-warm-tooltip",
+  "detailPath": "/ai/components/react-bits-warm-tooltip.json",
+  "markdownPath": "/ai/components/react-bits-warm-tooltip.md",
+  "previewPath": "/assets/components/react-bits-warm-tooltip.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "预热提示",
+      "提示组：第一个提示稍作等待，之后相邻提示在预热期内立即出现。",
+      "Tooltip group where the first label waits, then its siblings open instantly while warm."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Warm",
+      "Tooltip",
+      "WarmTooltip",
+      "预热提示",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/warm-tooltip",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/WarmTooltip",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-warm-tooltip/react.json",
+      "component": "WarmTooltip",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import WarmTooltip, { WarmTooltipGroup } from './WarmTooltip';\n\n<WarmTooltipGroup delay={400} warmWindow={300} travel={320} lean={8}>\n  <WarmTooltip\n    content=\"Bold\"\n    shortcut=\"⌘B\"\n    side=\"top\"\n    surfaceColor=\"light-dark(#fff, #252528)\"\n    inkColor=\"light-dark(#18181b, #fafafa)\"\n    size=\"md\"\n    radius={10}\n    gap={8}\n    arrow\n    popDuration={160}\n    popScale={0.94}\n    popBlur={4}\n    showFuse={false}\n  >\n    <button type=\"button\" aria-label=\"Bold\">\n      <BoldIcon />\n    </button>\n  </WarmTooltip>\n  <WarmTooltip content=\"Italic\" shortcut=\"⌘I\">\n    <button type=\"button\" aria-label=\"Italic\">\n      <ItalicIcon />\n    </button>\n  </WarmTooltip>\n  <WarmTooltip content=\"Add link\" shortcut=\"⌘K\">\n    <button type=\"button\" aria-label=\"Link\">\n      <LinkIcon />\n    </button>\n  </WarmTooltip>\n</WarmTooltipGroup>",
+      "files": [
+        "WarmTooltip.jsx",
+        "WarmTooltip.css",
+        "typescript/WarmTooltip.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

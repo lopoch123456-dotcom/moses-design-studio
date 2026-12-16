@@ -1,0 +1,83 @@
+{
+  "slug": "react-bits-crosshair",
+  "name": {
+    "en": "Crosshair",
+    "zh": "十字准星光标"
+  },
+  "description": {
+    "en": "Crosshair cursor with live coordinates that locks onto links and buttons and measures them.",
+    "zh": "带实时坐标的十字准星光标，会锁定链接和按钮并标注尺寸。"
+  },
+  "keywords": "React Bits David Haz Crosshair Crosshair 十字准星光标 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-crosshair",
+  "detailPath": "/ai/components/react-bits-crosshair.json",
+  "markdownPath": "/ai/components/react-bits-crosshair.md",
+  "previewPath": "/assets/components/react-bits-crosshair.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "十字准星光标",
+      "带实时坐标的十字准星光标，会锁定链接和按钮并标注尺寸。",
+      "Crosshair cursor with live coordinates that locks onto links and buttons and measures them."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Crosshair",
+      "十字准星光标",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/crosshair",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/Crosshair",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-crosshair/react.json",
+      "component": "Crosshair",
+      "dependencies": [],
+      "usage": "import { useRef } from 'react';\nimport Crosshair from './Crosshair';\n\nconst Hero = () => {\n  const containerRef = useRef(null);\n\n  return (\n    <div ref={containerRef} style={{ position: 'relative', height: 400 }}>\n      <Crosshair\n        containerRef={containerRef}\n        color=\"#ffffff\"\n        targetEffect=\"lock\"\n        thickness={1}\n        opacity={0.85}\n        smoothing={0.35}\n        showCoordinates\n      />\n      <a href=\"/docs\">Read the docs</a>\n    </div>\n  );\n};",
+      "files": [
+        "Crosshair.jsx",
+        "typescript/Crosshair.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

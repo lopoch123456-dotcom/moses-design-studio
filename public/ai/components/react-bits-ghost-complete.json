@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-ghost-complete",
+  "name": {
+    "en": "Ghost Complete",
+    "zh": "幽灵补全"
+  },
+  "description": {
+    "en": "A reply composer with inline suggestions. Accept the next word or finish the draft with Tab.",
+    "zh": "带行内建议的回复编辑器，按 Tab 接受下一个词或补完草稿。"
+  },
+  "keywords": "React Bits David Haz Ghost Complete GhostComplete 幽灵补全 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-ghost-complete",
+  "detailPath": "/ai/components/react-bits-ghost-complete.json",
+  "markdownPath": "/ai/components/react-bits-ghost-complete.md",
+  "previewPath": "/assets/components/react-bits-ghost-complete.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "幽灵补全",
+      "带行内建议的回复编辑器，按 Tab 接受下一个词或补完草稿。",
+      "A reply composer with inline suggestions. Accept the next word or finish the draft with Tab."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Ghost",
+      "Complete",
+      "GhostComplete",
+      "幽灵补全",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/ghost-complete",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/GhostComplete",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-ghost-complete/react.json",
+      "component": "GhostComplete",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import GhostComplete from './GhostComplete';\n\nconst draft = \"Hi Mira,\\n\\nThursday at 2 works for me. I’ll\";\n\n<GhostComplete\n  defaultValue={draft}\n  suggestions={[draft + ' send a calendar invite with the meeting link.']}\n  onSend={async text => {\n    const response = await fetch('/api/reply', {\n      method: 'POST',\n      headers: { 'Content-Type': 'application/json' },\n      body: JSON.stringify({ text })\n    });\n    if (!response.ok) throw new Error('Reply failed');\n  }}\n  recipient=\"Mira Chen\"\n  placeholder=\"Write a reply…\"\n  background=\"#19191b\"\n  editorColor=\"#101012\"\n  color=\"#fafafa\"\n  accent=\"#c3aeff\"\n  width={414}\n  radius={21}\n  duration={190}\n  maxRows={7}\n  wordByWord={true}\n  disabled={false}\n/>",
+      "files": [
+        "GhostComplete.jsx",
+        "GhostComplete.css",
+        "typescript/GhostComplete.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

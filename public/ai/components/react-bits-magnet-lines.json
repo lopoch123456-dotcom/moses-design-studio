@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-magnet-lines",
+  "name": {
+    "en": "Magnet Lines",
+    "zh": "磁力线"
+  },
+  "description": {
+    "en": "A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click.",
+    "zh": "磁力线场转向指针，向外波动，每次点击时旋转。"
+  },
+  "keywords": "React Bits David Haz Magnet Lines MagnetLines 磁力线 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-magnet-lines",
+  "detailPath": "/ai/components/react-bits-magnet-lines.json",
+  "markdownPath": "/ai/components/react-bits-magnet-lines.md",
+  "previewPath": "/assets/components/react-bits-magnet-lines.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "磁力线",
+      "磁力线场转向指针，向外波动，每次点击时旋转。",
+      "A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Magnet",
+      "Lines",
+      "MagnetLines",
+      "磁力线",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/magnet-lines",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/MagnetLines",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-magnet-lines/react.json",
+      "component": "MagnetLines",
+      "dependencies": [],
+      "usage": "import MagnetLines from './MagnetLines';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <MagnetLines\n    lineColor=\"#efefef\"\n    spacing={30}\n    lineWidth={2}\n    lineHeight={18}\n    mode=\"orbit\"\n    shape=\"line\"\n    radius={200}\n    fade={0.65}\n  />\n</div>",
+      "files": [
+        "MagnetLines.jsx",
+        "MagnetLines.css",
+        "typescript/MagnetLines.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-dock",
+  "name": {
+    "en": "Dock",
+    "zh": "程序坞"
+  },
+  "description": {
+    "en": "macOS style dock with smooth magnification, launch bounce, badges and context menus.",
+    "zh": "macOS 风格程序坞，带平滑放大、启动弹跳、角标和右键菜单。"
+  },
+  "keywords": "React Bits David Haz Dock Dock 程序坞 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-dock",
+  "detailPath": "/ai/components/react-bits-dock.json",
+  "markdownPath": "/ai/components/react-bits-dock.md",
+  "previewPath": "/assets/components/react-bits-dock.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "程序坞",
+      "macOS 风格程序坞，带平滑放大、启动弹跳、角标和右键菜单。",
+      "macOS style dock with smooth magnification, launch bounce, badges and context menus."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Dock",
+      "程序坞",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/dock",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/Dock",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-dock/react.json",
+      "component": "Dock",
+      "dependencies": [],
+      "usage": "import Dock from './Dock';\nimport { HugeiconsIcon } from '@hugeicons/react';\nimport { Delete02Icon, Home01Icon, Mail01Icon, MusicNote03Icon, Settings01Icon } from '@hugeicons/core-free-icons';\n\nconst glyph = icon => <HugeiconsIcon icon={icon} size=\"1em\" strokeWidth={1.8} />;\n\nconst items = [\n  {\n    icon: glyph(Home01Icon),\n    label: 'Home',\n    active: true,\n    onClick: () => console.log('Home'),\n    menu: [\n      { label: 'New Window', onClick: () => console.log('New Window') },\n      { separator: true },\n      { label: 'Options', items: [{ label: 'Open at Login', checked: true }, { label: 'Show in Finder' }] },\n      { separator: true },\n      { label: 'Quit', onClick: () => console.log('Quit') }\n    ]\n  },\n  { icon: glyph(Mail01Icon), label: 'Mail', badge: 3, onClick: () => console.log('Mail') },\n  { icon: glyph(MusicNote03Icon), label: 'Music', active: true, onClick: () => console.log('Music') },\n  { icon: glyph(Settings01Icon), label: 'Settings', onClick: () => console.log('Settings') },\n  { separator: true },\n  { icon: glyph(Delete02Icon), label: 'Trash', onClick: () => console.log('Trash') }\n];\n\n<div style={{ position: 'relative', height: 400 }}>\n  <Dock\n    items={items}\n    baseItemSize={50}\n    magnification={70}\n    panelHeight={68}\n  />\n</div>",
+      "files": [
+        "Dock.jsx",
+        "Dock.css",
+        "typescript/Dock.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

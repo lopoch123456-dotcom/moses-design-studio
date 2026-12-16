@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-particle-text",
+  "name": {
+    "en": "Particle Text",
+    "zh": "粒子文字"
+  },
+  "description": {
+    "en": "Text assembles from drifting particles that scatter and reform on demand.",
+    "zh": "文字由漂浮的粒子聚合而成，可随时散开再重组。"
+  },
+  "keywords": "React Bits David Haz Particle Text ParticleText 粒子文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-particle-text",
+  "detailPath": "/ai/components/react-bits-particle-text.json",
+  "markdownPath": "/ai/components/react-bits-particle-text.md",
+  "previewPath": "/assets/components/react-bits-particle-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "粒子文字",
+      "文字由漂浮的粒子聚合而成，可随时散开再重组。",
+      "Text assembles from drifting particles that scatter and reform on demand."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Particle",
+      "Text",
+      "ParticleText",
+      "粒子文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/particle-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ParticleText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-particle-text/react.json",
+      "component": "ParticleText",
+      "dependencies": [],
+      "usage": "import ParticleText from './ParticleText';\n\n<div style={{ width: '100%', height: 360 }}>\n  <ParticleText\n    text=\"Launch Faster\"\n    particleSize={2}\n    density={4}\n    color=\"currentColor\"\n    highlightColor=\"#ff5a36\"\n    highlightMode=\"motion\"\n    shape=\"circle\"\n    intro=\"gather\"\n    scatter={180}\n    gatherDuration={1600}\n    stagger={420}\n    clickBurst\n    burstStrength={1}\n    pointerRepel={40}\n    repelRadius={120}\n    idleDrift={0.7}\n    trigger=\"hover\"\n    fontSize=\"clamp(3rem, 12vw, 8rem)\"\n    fontWeight={800}\n    fontFamily=\"inherit\"\n    glow\n  />\n</div>",
+      "files": [
+        "ParticleText.jsx",
+        "ParticleText.css",
+        "typescript/ParticleText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

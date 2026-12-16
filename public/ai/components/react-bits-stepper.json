@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-stepper",
+  "name": {
+    "en": "Stepper",
+    "zh": "步骤条"
+  },
+  "description": {
+    "en": "A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts.",
+    "zh": "多步骤流程，带滑动步骤指示、弹性过渡，支持横向或纵向布局。"
+  },
+  "keywords": "React Bits David Haz Stepper Stepper 步骤条 React Bits · 组件 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-stepper",
+  "detailPath": "/ai/components/react-bits-stepper.json",
+  "markdownPath": "/ai/components/react-bits-stepper.md",
+  "previewPath": "/assets/components/react-bits-stepper.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "步骤条",
+      "多步骤流程，带滑动步骤指示、弹性过渡，支持横向或纵向布局。",
+      "A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Stepper",
+      "步骤条",
+      "·",
+      "组件",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/stepper",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/Stepper",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-stepper/react.json",
+      "component": "Stepper",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import Stepper, { Step } from './Stepper';\n\n<Stepper\n  initialStep={1}\n  onStepChange={step => console.log(step)}\n  onFinalStepCompleted={() => console.log('All steps completed!')}\n  backButtonText=\"Back\"\n  nextButtonText=\"Continue\"\n>\n  <Step title=\"Welcome\">\n    <h3>Welcome aboard</h3>\n    <p>Set up your workspace in a few quick steps.</p>\n  </Step>\n  <Step title=\"Plan\">\n    <h3>Choose a plan</h3>\n    <p>You can change this at any time.</p>\n  </Step>\n  <Step title=\"Profile\">\n    <h3>What should we call you?</h3>\n    <input placeholder=\"Your name\" />\n  </Step>\n  <Step title=\"Review\">\n    <h3>Looking good</h3>\n    <p>Complete setup to open your workspace.</p>\n  </Step>\n</Stepper>",
+      "files": [
+        "Stepper.jsx",
+        "Stepper.css",
+        "typescript/Stepper.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

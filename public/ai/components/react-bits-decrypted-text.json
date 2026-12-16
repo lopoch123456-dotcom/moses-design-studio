@@ -1,0 +1,88 @@
+{
+  "slug": "react-bits-decrypted-text",
+  "name": {
+    "en": "Decrypted Text",
+    "zh": "解密文字"
+  },
+  "description": {
+    "en": "Hacker-style decryption cycling random glyphs until resolving to real text.",
+    "zh": "黑客风格的解密效果，随机字符轮换后定格为真实文字。"
+  },
+  "keywords": "React Bits David Haz Decrypted Text DecryptedText 解密文字 React Bits · 文字动画 motion",
+  "docsPath": "/docs/animations/react-bits-decrypted-text",
+  "detailPath": "/ai/components/react-bits-decrypted-text.json",
+  "markdownPath": "/ai/components/react-bits-decrypted-text.md",
+  "previewPath": "/assets/components/react-bits-decrypted-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "解密文字",
+      "黑客风格的解密效果，随机字符轮换后定格为真实文字。",
+      "Hacker-style decryption cycling random glyphs until resolving to real text."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Decrypted",
+      "Text",
+      "DecryptedText",
+      "解密文字",
+      "·",
+      "文字动画",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/decrypted-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/DecryptedText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-decrypted-text/react.json",
+      "component": "DecryptedText",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import DecryptedText from './DecryptedText';\n\n<DecryptedText\n  text=\"Hacking into the mainframe...\"\n  animateOn=\"inViewHover\"\n  effect=\"scramble\"\n  sequential={true}\n  revealDirection=\"start\"\n  speed={60}\n  maxIterations={10}\n  hoverRadius={100}\n  scrambleColor=\"#2bb673\"\n  loop={false}\n  loopDelay={2000}\n  useOriginalCharsOnly={false}\n  characters=\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!@#$%^&*()_+\"\n  className=\"revealed\"\n  encryptedClassName=\"encrypted\"\n/>",
+      "files": [
+        "DecryptedText.jsx",
+        "typescript/DecryptedText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

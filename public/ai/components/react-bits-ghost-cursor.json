@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-ghost-cursor",
+  "name": {
+    "en": "Ghost Cursor",
+    "zh": "幽灵烟雾光标"
+  },
+  "description": {
+    "en": "A ghost of glowing smoke that floats after the cursor and curls away as it rises.",
+    "zh": "一团发光烟雾幽灵跟随指针飘动，上升时卷曲散开。"
+  },
+  "keywords": "React Bits David Haz Ghost Cursor GhostCursor 幽灵烟雾光标 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-ghost-cursor",
+  "detailPath": "/ai/components/react-bits-ghost-cursor.json",
+  "markdownPath": "/ai/components/react-bits-ghost-cursor.md",
+  "previewPath": "/assets/components/react-bits-ghost-cursor.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "幽灵烟雾光标",
+      "一团发光烟雾幽灵跟随指针飘动，上升时卷曲散开。",
+      "A ghost of glowing smoke that floats after the cursor and curls away as it rises."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Ghost",
+      "Cursor",
+      "GhostCursor",
+      "幽灵烟雾光标",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/ghost-cursor",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/GhostCursor",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-ghost-cursor/react.json",
+      "component": "GhostCursor",
+      "dependencies": [],
+      "usage": "import GhostCursor from './GhostCursor';\n\n<div style={{ height: 600, position: 'relative' }}>\n  <GhostCursor\n    color=\"#B497CF\"\n    size={80}\n    trailLength={50}\n    inertia={0.5}\n    turbulence={0.5}\n    drift={0.3}\n    bloomStrength={0.6}\n    grainIntensity={0.05}\n  />\n</div>",
+      "files": [
+        "GhostCursor.jsx",
+        "GhostCursor.css",
+        "typescript/GhostCursor.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

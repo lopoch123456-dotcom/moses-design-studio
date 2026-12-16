@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-text-loop",
+  "name": {
+    "en": "Text Loop",
+    "zh": "曲线文字循环"
+  },
+  "description": {
+    "en": "A seamless text marquee that flows along curved SVG paths.",
+    "zh": "沿弯曲 SVG 路径无缝流动的文字跑马灯。"
+  },
+  "keywords": "React Bits David Haz Text Loop TextLoop 曲线文字循环 React Bits · 文字动画 gsap",
+  "docsPath": "/docs/animations/react-bits-text-loop",
+  "detailPath": "/ai/components/react-bits-text-loop.json",
+  "markdownPath": "/ai/components/react-bits-text-loop.md",
+  "previewPath": "/assets/components/react-bits-text-loop.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "曲线文字循环",
+      "沿弯曲 SVG 路径无缝流动的文字跑马灯。",
+      "A seamless text marquee that flows along curved SVG paths."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Text",
+      "Loop",
+      "TextLoop",
+      "曲线文字循环",
+      "·",
+      "文字动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/text-loop",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/TextLoop",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-text-loop/react.json",
+      "component": "TextLoop",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import TextLoop from './TextLoop';\n\n<TextLoop\n  text=\"React ✦ Bits\"\n  shape=\"wave\"\n  speed={90}\n  direction=\"forward\"\n  separator=\"✦\"\n  curviness={90}\n  tilt={0}\n  fontSize={46}\n  fontWeight={800}\n  letterSpacing={2}\n  uppercase\n  ribbon\n  ribbonColor=\"#5227FF\"\n  ribbonWidth={86}\n  edgeFade={0}\n  cross={false}\n  crossAngle={16}\n  draggable={false}\n  scrollBoost={0}\n  outline={false}\n  pauseOnHover\n/>",
+      "files": [
+        "TextLoop.jsx",
+        "TextLoop.css",
+        "typescript/TextLoop.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

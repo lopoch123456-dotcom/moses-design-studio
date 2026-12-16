@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-scrambled-text",
+  "name": {
+    "en": "Scrambled Text",
+    "zh": "指针扰动文字"
+  },
+  "description": {
+    "en": "Detects cursor position and applies a distortion effect to text.",
+    "zh": "检测指针位置，对附近文字施加打乱扭曲效果。"
+  },
+  "keywords": "React Bits David Haz Scrambled Text ScrambledText 指针扰动文字 React Bits · 文字动画 gsap",
+  "docsPath": "/docs/animations/react-bits-scrambled-text",
+  "detailPath": "/ai/components/react-bits-scrambled-text.json",
+  "markdownPath": "/ai/components/react-bits-scrambled-text.md",
+  "previewPath": "/assets/components/react-bits-scrambled-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "指针扰动文字",
+      "检测指针位置，对附近文字施加打乱扭曲效果。",
+      "Detects cursor position and applies a distortion effect to text."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Scrambled",
+      "Text",
+      "ScrambledText",
+      "指针扰动文字",
+      "·",
+      "文字动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/scrambled-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/ScrambledText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-scrambled-text/react.json",
+      "component": "ScrambledText",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "// Component inspired by Tom Miller from the GSAP community\n// https://codepen.io/creativeocean/pen/NPWLwJM\n\nimport ScrambledText from './ScrambledText';\n\n<ScrambledText\n  className=\"scrambled-text-demo\"\n  effect=\"scramble\"\n  radius={100}\n  strength={1}\n  trail={0.6}\n  duration={1.2}\n  speed={0.5}\n  scrambleChars=\".:\"\n  clickBurst\n  intro\n>\n  Lorem ipsum dolor sit amet consectetur adipisicing elit.\n  Similique pariatur dignissimos porro eius quam doloremque\n  et enim velit nobis maxime.\n</ScrambledText>",
+      "files": [
+        "ScrambledText.jsx",
+        "ScrambledText.css",
+        "typescript/ScrambledText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

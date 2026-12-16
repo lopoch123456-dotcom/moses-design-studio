@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-status-mark",
+  "name": {
+    "en": "Status Mark",
+    "zh": "任务状态标记"
+  },
+  "description": {
+    "en": "Agent task status glyph that morphs from an idle ring to a progress arc, then a check.",
+    "zh": "智能体任务状态图标，从空闲圆环变为进度弧，再变为对勾。"
+  },
+  "keywords": "React Bits David Haz Status Mark StatusMark 任务状态标记 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-status-mark",
+  "detailPath": "/ai/components/react-bits-status-mark.json",
+  "markdownPath": "/ai/components/react-bits-status-mark.md",
+  "previewPath": "/assets/components/react-bits-status-mark.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "任务状态标记",
+      "智能体任务状态图标，从空闲圆环变为进度弧，再变为对勾。",
+      "Agent task status glyph that morphs from an idle ring to a progress arc, then a check."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Status",
+      "Mark",
+      "StatusMark",
+      "任务状态标记",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/status-mark",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/StatusMark",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-status-mark/react.json",
+      "component": "StatusMark",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import StatusMark from './StatusMark';\n\n<StatusMark\n  status=\"running\"\n  progress={0.62}\n  label=\"Draft supplier emails\"\n  color=\"currentColor\"\n  doneColor=\"#22c55e\"\n  errorColor=\"#ef4444\"\n  size={20}\n  strokeWidth={2}\n  dashes={8}\n  fontSize={14}\n  spinDuration={1100}\n  arcLength={0.68}\n  drawDuration={240}\n  fillOpacity={0.06}\n  strike\n  strikeDelay={60}\n/>\n\n<StatusMark status=\"done\" size={16} />",
+      "files": [
+        "StatusMark.jsx",
+        "StatusMark.css",
+        "typescript/StatusMark.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

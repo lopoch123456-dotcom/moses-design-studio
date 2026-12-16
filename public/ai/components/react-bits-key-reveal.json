@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-key-reveal",
+  "name": {
+    "en": "Key Reveal",
+    "zh": "密钥显示"
+  },
+  "description": {
+    "en": "A masked value with a character-by-character reveal and a copy action.",
+    "zh": "遮罩的值逐字符显示，并提供复制操作。"
+  },
+  "keywords": "React Bits David Haz Key Reveal KeyReveal 密钥显示 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-key-reveal",
+  "detailPath": "/ai/components/react-bits-key-reveal.json",
+  "markdownPath": "/ai/components/react-bits-key-reveal.md",
+  "previewPath": "/assets/components/react-bits-key-reveal.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "密钥显示",
+      "遮罩的值逐字符显示，并提供复制操作。",
+      "A masked value with a character-by-character reveal and a copy action."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Key",
+      "Reveal",
+      "KeyReveal",
+      "密钥显示",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/key-reveal",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/KeyReveal",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-key-reveal/react.json",
+      "component": "KeyReveal",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import KeyReveal from './KeyReveal';\n\n<KeyReveal\n  value=\"rb_demo_9Vx2Lm74\"\n  label=\"API key\"\n  mode=\"hold\"\n  hideAfter={5000}\n  prefix={3}\n  suffix={4}\n  background=\"#19191b\"\n  color=\"#fafafa\"\n  accent=\"#91dfbf\"\n  width={352}\n  radius={18}\n  stagger={16}\n  showIcon={true}\n  copyable={true}\n  disabled={false}\n/>",
+      "files": [
+        "KeyReveal.jsx",
+        "KeyReveal.css",
+        "typescript/KeyReveal.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

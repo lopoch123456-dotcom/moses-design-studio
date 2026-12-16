@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-light-tunnel",
+  "name": {
+    "en": "Light Tunnel",
+    "zh": "光纤隧道"
+  },
+  "description": {
+    "en": "A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor.",
+    "zh": "旋转的光纤隧道，光彗星冲向深处，由指针引导方向。"
+  },
+  "keywords": "React Bits David Haz Light Tunnel LightTunnel 光纤隧道 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-light-tunnel",
+  "detailPath": "/ai/components/react-bits-light-tunnel.json",
+  "markdownPath": "/ai/components/react-bits-light-tunnel.md",
+  "previewPath": "/assets/components/react-bits-light-tunnel.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "光纤隧道",
+      "旋转的光纤隧道，光彗星冲向深处，由指针引导方向。",
+      "A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Light",
+      "Tunnel",
+      "LightTunnel",
+      "光纤隧道",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/light-tunnel",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/LightTunnel",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-light-tunnel/react.json",
+      "component": "LightTunnel",
+      "dependencies": [],
+      "usage": "import LightTunnel from './LightTunnel';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <LightTunnel\n    cableColor=\"#ffffff\"\n    pulseColor=\"#ffffff\"\n    cableCount={56}\n    pulseDensity={0.5}\n    flowDirection=\"inward\"\n    mouseInteraction\n    clickSurge\n  />\n</div>",
+      "files": [
+        "LightTunnel.jsx",
+        "LightTunnel.css",
+        "typescript/LightTunnel.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

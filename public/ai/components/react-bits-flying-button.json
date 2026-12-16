@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-flying-button",
+  "name": {
+    "en": "Flying Button",
+    "zh": "火箭按钮"
+  },
+  "description": {
+    "en": "Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud.",
+    "zh": "悬停时点燃推进器，借 WebGL 烟雾起飞并落回自己烟云中的按钮。"
+  },
+  "keywords": "React Bits David Haz Flying Button FlyingButton 火箭按钮 React Bits · 微交互",
+  "docsPath": "/docs/animations/react-bits-flying-button",
+  "detailPath": "/ai/components/react-bits-flying-button.json",
+  "markdownPath": "/ai/components/react-bits-flying-button.md",
+  "previewPath": "/assets/components/react-bits-flying-button.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "火箭按钮",
+      "悬停时点燃推进器，借 WebGL 烟雾起飞并落回自己烟云中的按钮。",
+      "Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Flying",
+      "Button",
+      "FlyingButton",
+      "火箭按钮",
+      "·",
+      "微交互"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/flying-button",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/FlyingButton",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-flying-button/react.json",
+      "component": "FlyingButton",
+      "dependencies": [],
+      "usage": "import FlyingButton from './FlyingButton';\n\n<div style={{ position: 'relative', height: 440 }}>\n  <FlyingButton\n    theme=\"dark\"\n    size=\"medium\"\n    altitude={170}\n    hoverTime={2.4}\n    jets={2}\n    thrusters\n    trigger=\"hover\"\n    carryCursor\n    smoke={1}\n    turbulence={1}\n    wobble={1}\n    ramp={false}\n    thrustColor=\"#8ec5ff\"\n    smokeColor=\"#eef1f6\"\n    onClick={() => console.log('Lift off')}\n  >\n    Take off\n  </FlyingButton>\n</div>",
+      "files": [
+        "FlyingButton.jsx",
+        "FlyingButton.css",
+        "typescript/FlyingButton.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

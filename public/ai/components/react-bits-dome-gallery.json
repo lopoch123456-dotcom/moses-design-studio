@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-dome-gallery",
+  "name": {
+    "en": "Dome Gallery",
+    "zh": "穹顶图集"
+  },
+  "description": {
+    "en": "Immersive 3D dome gallery projecting images on a hemispheric surface.",
+    "zh": "沉浸式三维穹顶图集，图片投射在半球面上。"
+  },
+  "keywords": "React Bits David Haz Dome Gallery DomeGallery 穹顶图集 React Bits · 组件 @use-gesture/react",
+  "docsPath": "/docs/animations/react-bits-dome-gallery",
+  "detailPath": "/ai/components/react-bits-dome-gallery.json",
+  "markdownPath": "/ai/components/react-bits-dome-gallery.md",
+  "previewPath": "/assets/components/react-bits-dome-gallery.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "穹顶图集",
+      "沉浸式三维穹顶图集，图片投射在半球面上。",
+      "Immersive 3D dome gallery projecting images on a hemispheric surface."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Dome",
+      "Gallery",
+      "DomeGallery",
+      "穹顶图集",
+      "·",
+      "组件",
+      "@use-gesture/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/dome-gallery",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/DomeGallery",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-dome-gallery/react.json",
+      "component": "DomeGallery",
+      "dependencies": [
+        "@use-gesture/react"
+      ],
+      "usage": "import DomeGallery from './DomeGallery';\nexport default function App() {\n  return (\n    <div style={{ width: '100vw', height: '100vh' }}>\n      <DomeGallery />\n    </div>\n  );\n}",
+      "files": [
+        "DomeGallery.jsx",
+        "DomeGallery.css",
+        "typescript/DomeGallery.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

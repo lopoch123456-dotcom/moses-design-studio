@@ -1,0 +1,88 @@
+{
+  "slug": "react-bits-blur-text",
+  "name": {
+    "en": "Blur Text",
+    "zh": "模糊显现文字"
+  },
+  "description": {
+    "en": "Text starts blurred then crisply resolves for a soft-focus reveal effect.",
+    "zh": "文字从模糊逐渐变清晰，呈现柔焦式的出场效果。"
+  },
+  "keywords": "React Bits David Haz Blur Text BlurText 模糊显现文字 React Bits · 文字动画 motion",
+  "docsPath": "/docs/animations/react-bits-blur-text",
+  "detailPath": "/ai/components/react-bits-blur-text.json",
+  "markdownPath": "/ai/components/react-bits-blur-text.md",
+  "previewPath": "/assets/components/react-bits-blur-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "模糊显现文字",
+      "文字从模糊逐渐变清晰，呈现柔焦式的出场效果。",
+      "Text starts blurred then crisply resolves for a soft-focus reveal effect."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Blur",
+      "Text",
+      "BlurText",
+      "模糊显现文字",
+      "·",
+      "文字动画",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/blur-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/BlurText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-blur-text/react.json",
+      "component": "BlurText",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import BlurText from \"./BlurText\";\n\nconst handleAnimationComplete = () => {\n  console.log('Animation completed!');\n};\n\n<BlurText\n  text=\"Isn't this so cool?!\"\n  effect=\"blur\"\n  animateBy=\"words\"\n  direction=\"top\"\n  staggerFrom=\"start\"\n  trigger=\"view\"\n  delay={200}\n  stepDuration={0.35}\n  blur={10}\n  distance={50}\n  onAnimationComplete={handleAnimationComplete}\n  className=\"text-2xl mb-8\"\n/>",
+      "files": [
+        "BlurText.jsx",
+        "typescript/BlurText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

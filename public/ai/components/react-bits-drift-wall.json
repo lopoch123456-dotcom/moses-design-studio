@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-drift-wall",
+  "name": {
+    "en": "Drift Wall",
+    "zh": "漂移图片墙"
+  },
+  "description": {
+    "en": "An endless perspective wall of tiles drifting past, lifting on hover.",
+    "zh": "无尽的透视图块墙缓缓漂过，悬停时抬起。"
+  },
+  "keywords": "React Bits David Haz Drift Wall DriftWall 漂移图片墙 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-drift-wall",
+  "detailPath": "/ai/components/react-bits-drift-wall.json",
+  "markdownPath": "/ai/components/react-bits-drift-wall.md",
+  "previewPath": "/assets/components/react-bits-drift-wall.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "漂移图片墙",
+      "无尽的透视图块墙缓缓漂过，悬停时抬起。",
+      "An endless perspective wall of tiles drifting past, lifting on hover."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Drift",
+      "Wall",
+      "DriftWall",
+      "漂移图片墙",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/drift-wall",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/DriftWall",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-drift-wall/react.json",
+      "component": "DriftWall",
+      "dependencies": [],
+      "usage": "import DriftWall from './DriftWall';\n\nconst items = [\n  { image: 'https://picsum.photos/id/1015/600/400', title: 'Peaks', href: 'https://example.com/one' },\n  { image: 'https://picsum.photos/id/1025/600/400', title: 'Pup', href: 'https://example.com/two' },\n  { image: 'https://picsum.photos/id/1039/600/400', title: 'Falls', href: 'https://example.com/three' },\n];\n\n<div style={{ height: 600 }}>\n  <DriftWall\n    items={items}\n    columns={5}\n    tileWidth={200}\n    tileHeight={132}\n    gap={18}\n    tilt={16}\n    turn={-14}\n    perspective={1200}\n    depth={120}\n    speed={42}\n    direction=\"up\"\n    variance={0.45}\n    parallax={0.6}\n    lift={64}\n    fade={0.6}\n    dim={0.55}\n    overlayColor=\"#060010\"\n  />\n</div>\n",
+      "files": [
+        "DriftWall.jsx",
+        "DriftWall.css",
+        "typescript/DriftWall.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

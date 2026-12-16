@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-particles",
+  "name": {
+    "en": "Particles",
+    "zh": "粒子"
+  },
+  "description": {
+    "en": "A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction.",
+    "zh": "漂移的三维粒子场，带辉光、闪烁、星座连线和指针交互。"
+  },
+  "keywords": "React Bits David Haz Particles Particles 粒子 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-particles",
+  "detailPath": "/ai/components/react-bits-particles.json",
+  "markdownPath": "/ai/components/react-bits-particles.md",
+  "previewPath": "/assets/components/react-bits-particles.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "粒子",
+      "漂移的三维粒子场，带辉光、闪烁、星座连线和指针交互。",
+      "A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Particles",
+      "粒子",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/particles",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Particles",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-particles/react.json",
+      "component": "Particles",
+      "dependencies": [],
+      "usage": "import Particles from './Particles';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Particles\n    particleColors={['#ffffff']}\n    particleCount={200}\n    particleSpread={10}\n    speed={0.1}\n    particleBaseSize={100}\n    glow={0.5}\n    twinkle={0.3}\n    moveParticlesOnHover\n    hoverEffect=\"parallax\"\n  />\n</div>",
+      "files": [
+        "Particles.jsx",
+        "Particles.css",
+        "typescript/Particles.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

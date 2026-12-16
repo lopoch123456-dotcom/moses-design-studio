@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-code-slots",
+  "name": {
+    "en": "Code Slots",
+    "zh": "验证码输入"
+  },
+  "description": {
+    "en": "One-time code input whose digits spring into their slots, with paste and SMS autofill.",
+    "zh": "一次性验证码输入，数字弹入格子，支持粘贴和短信自动填充。"
+  },
+  "keywords": "React Bits David Haz Code Slots CodeSlots 验证码输入 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-code-slots",
+  "detailPath": "/ai/components/react-bits-code-slots.json",
+  "markdownPath": "/ai/components/react-bits-code-slots.md",
+  "previewPath": "/assets/components/react-bits-code-slots.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "验证码输入",
+      "一次性验证码输入，数字弹入格子，支持粘贴和短信自动填充。",
+      "One-time code input whose digits spring into their slots, with paste and SMS autofill."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Code",
+      "Slots",
+      "CodeSlots",
+      "验证码输入",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/code-slots",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/CodeSlots",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-code-slots/react.json",
+      "component": "CodeSlots",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import { useState } from 'react';\nimport CodeSlots from './CodeSlots';\n\nconst [status, setStatus] = useState('idle');\n\n<CodeSlots\n  length={6}\n  status={status}\n  onChange={() => setStatus('idle')}\n  onComplete={async code => {\n    const ok = await verify(code);\n    setStatus(ok ? 'success' : 'error');\n  }}\n  accentColor=\"#76dcb4\"\n  inkColor=\"#f5f5f5\"\n  slotColor=\"#171719\"\n  digitColor=\"#fafafa\"\n  dangerColor=\"#ff8585\"\n  slotSize={44}\n  gap={5}\n  radius={12}\n  bounce={0.2}\n  settle={0.3}\n  rise={8}\n  cascade={20}\n/>",
+      "files": [
+        "CodeSlots.jsx",
+        "CodeSlots.css",
+        "typescript/CodeSlots.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

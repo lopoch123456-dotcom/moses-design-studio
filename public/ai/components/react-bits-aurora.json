@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-aurora",
+  "name": {
+    "en": "Aurora",
+    "zh": "极光"
+  },
+  "description": {
+    "en": "A soft, calm aurora that flows across the top of the page and drifts toward the cursor.",
+    "zh": "柔和的极光在页面顶部缓缓流动，并向指针方向飘移。"
+  },
+  "keywords": "React Bits David Haz Aurora Aurora 极光 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-aurora",
+  "detailPath": "/ai/components/react-bits-aurora.json",
+  "markdownPath": "/ai/components/react-bits-aurora.md",
+  "previewPath": "/assets/components/react-bits-aurora.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "极光",
+      "柔和的极光在页面顶部缓缓流动，并向指针方向飘移。",
+      "A soft, calm aurora that flows across the top of the page and drifts toward the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Aurora",
+      "极光",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/aurora",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Aurora",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-aurora/react.json",
+      "component": "Aurora",
+      "dependencies": [],
+      "usage": "import Aurora from './Aurora';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Aurora\n    colorStops={['#5227FF', '#7cff67', '#5227FF']}\n    amplitude={1}\n    blend={0.5}\n    height={0.45}\n    speed={1}\n    glow={0.6}\n  />\n</div>",
+      "files": [
+        "Aurora.jsx",
+        "Aurora.css",
+        "typescript/Aurora.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

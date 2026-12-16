@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-depth-text",
+  "name": {
+    "en": "Depth Text",
+    "zh": "立体纵深文字"
+  },
+  "description": {
+    "en": "Layered extruded type with parallax that shifts against the pointer.",
+    "zh": "多层挤出的立体文字，随指针反向产生视差。"
+  },
+  "keywords": "React Bits David Haz Depth Text DepthText 立体纵深文字 React Bits · 文字动画",
+  "docsPath": "/docs/animations/react-bits-depth-text",
+  "detailPath": "/ai/components/react-bits-depth-text.json",
+  "markdownPath": "/ai/components/react-bits-depth-text.md",
+  "previewPath": "/assets/components/react-bits-depth-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "立体纵深文字",
+      "多层挤出的立体文字，随指针反向产生视差。",
+      "Layered extruded type with parallax that shifts against the pointer."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Depth",
+      "Text",
+      "DepthText",
+      "立体纵深文字",
+      "·",
+      "文字动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/depth-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/DepthText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-depth-text/react.json",
+      "component": "DepthText",
+      "dependencies": [],
+      "usage": "import DepthText from './DepthText';\n\n<DepthText\n  text=\"Elevate\"\n  layers={34}\n  depth={2.4}\n  depthColor=\"#7c3aed\"\n  gradientDepth={false}\n  hoverPush={0.5}\n  float={false}\n  tilt={7.5}\n  pointerTracking\n  smoothing={0.14}\n  perspective={900}\n  autoOrbit\n  orbitSpeed={0.35}\n  fontSize=\"clamp(3rem, 12vw, 7rem)\"\n  fontWeight={900}\n  shadow\n  outline={false}\n  intro\n/>",
+      "files": [
+        "DepthText.jsx",
+        "DepthText.css",
+        "typescript/DepthText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

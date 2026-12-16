@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-neon-logo",
+  "name": {
+    "en": "Neon Logo",
+    "zh": "霓虹标志"
+  },
+  "description": {
+    "en": "Turns any logo or word into a neon heat map that melts open under the cursor.",
+    "zh": "把任意标志或文字变成霓虹热力图，在指针下融化展开。"
+  },
+  "keywords": "React Bits David Haz Neon Logo NeonLogo 霓虹标志 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-neon-logo",
+  "detailPath": "/ai/components/react-bits-neon-logo.json",
+  "markdownPath": "/ai/components/react-bits-neon-logo.md",
+  "previewPath": "/assets/components/react-bits-neon-logo.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "霓虹标志",
+      "把任意标志或文字变成霓虹热力图，在指针下融化展开。",
+      "Turns any logo or word into a neon heat map that melts open under the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Neon",
+      "Logo",
+      "NeonLogo",
+      "霓虹标志",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/neon-logo",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/NeonLogo",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-neon-logo/react.json",
+      "component": "NeonLogo",
+      "dependencies": [],
+      "usage": "import NeonLogo from './NeonLogo';\n\n<div style={{ width: '100%', height: '400px', position: 'relative' }}>\n  <NeonLogo\n    text=\"Miami\"\n    colors={['#ffc9f4', '#ea6fe0', '#d351b6', '#a6f3fa', '#6fd6f7', '#5aaef0', '#2b4bb8', '#121646']}\n    baseColor=\"#a855f7\"\n    heat={0.5}\n    radius={1.5}\n    softness={0.25}\n    swell={0.1}\n    idle=\"drift\"\n    speed={2}\n    igniteOnClick={true}\n  />\n</div>",
+      "files": [
+        "NeonLogo.jsx",
+        "NeonLogo.css",
+        "typescript/NeonLogo.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

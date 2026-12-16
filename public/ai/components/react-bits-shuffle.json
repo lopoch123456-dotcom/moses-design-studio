@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-shuffle",
+  "name": {
+    "en": "Shuffle",
+    "zh": "洗牌文字"
+  },
+  "description": {
+    "en": "Animated text reveal where characters shuffle before settling.",
+    "zh": "字符先快速洗牌再依次定格的出场动画。"
+  },
+  "keywords": "React Bits David Haz Shuffle Shuffle 洗牌文字 React Bits · 文字动画 @gsap/react gsap",
+  "docsPath": "/docs/animations/react-bits-shuffle",
+  "detailPath": "/ai/components/react-bits-shuffle.json",
+  "markdownPath": "/ai/components/react-bits-shuffle.md",
+  "previewPath": "/assets/components/react-bits-shuffle.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "洗牌文字",
+      "字符先快速洗牌再依次定格的出场动画。",
+      "Animated text reveal where characters shuffle before settling."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Shuffle",
+      "洗牌文字",
+      "·",
+      "文字动画",
+      "@gsap/react",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/shuffle",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/Shuffle",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-shuffle/react.json",
+      "component": "Shuffle",
+      "dependencies": [
+        "@gsap/react",
+        "gsap"
+      ],
+      "usage": "import Shuffle from './Shuffle';\n\n<Shuffle\n  text=\"Hello World\"\n  effect=\"slide\"\n  shuffleDirection=\"right\"\n  duration={0.35}\n  animationMode=\"evenodd\"\n  shuffleTimes={1}\n  ease=\"power3.out\"\n  stagger={0.03}\n  threshold={0.1}\n  triggerOnce={true}\n  triggerOnHover={true}\n  hoverRadius={0}\n  motionBlur={false}\n  respectReducedMotion={true}\n/>",
+      "files": [
+        "Shuffle.jsx",
+        "Shuffle.css",
+        "typescript/Shuffle.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-glare-hover",
+  "name": {
+    "en": "Glare Hover",
+    "zh": "悬停眩光"
+  },
+  "description": {
+    "en": "A glossy light streak that sweeps across any element in the direction the cursor moves.",
+    "zh": "一道光泽高光沿指针移动方向扫过任意元素。"
+  },
+  "keywords": "React Bits David Haz Glare Hover GlareHover 悬停眩光 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-glare-hover",
+  "detailPath": "/ai/components/react-bits-glare-hover.json",
+  "markdownPath": "/ai/components/react-bits-glare-hover.md",
+  "previewPath": "/assets/components/react-bits-glare-hover.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "悬停眩光",
+      "一道光泽高光沿指针移动方向扫过任意元素。",
+      "A glossy light streak that sweeps across any element in the direction the cursor moves."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Glare",
+      "Hover",
+      "GlareHover",
+      "悬停眩光",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/glare-hover",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/GlareHover",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-glare-hover/react.json",
+      "component": "GlareHover",
+      "dependencies": [],
+      "usage": "import GlareHover from './GlareHover';\n\n<GlareHover\n  width=\"360px\"\n  height=\"240px\"\n  borderRadius=\"20px\"\n  mode=\"hover\"\n  variant=\"streak\"\n  glareColor=\"#ffffff\"\n  glareOpacity={0.5}\n  glareSize={30}\n  softness={0.6}\n  glareAngle={-45}\n  blendMode=\"screen\"\n  rimGlint={true}\n  transitionDuration={650}\n>\n  <img src=\"/photo.jpg\" alt=\"\" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />\n</GlareHover>",
+      "files": [
+        "GlareHover.jsx",
+        "GlareHover.css",
+        "typescript/GlareHover.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

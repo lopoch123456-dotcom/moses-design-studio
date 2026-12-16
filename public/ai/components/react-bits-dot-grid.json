@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-dot-grid",
+  "name": {
+    "en": "Dot Grid",
+    "zh": "弹性点阵"
+  },
+  "description": {
+    "en": "A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves.",
+    "zh": "弹性点阵网格，指针像拨动果冻一样拖过，点击产生冲击波。"
+  },
+  "keywords": "React Bits David Haz Dot Grid DotGrid 弹性点阵 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-dot-grid",
+  "detailPath": "/ai/components/react-bits-dot-grid.json",
+  "markdownPath": "/ai/components/react-bits-dot-grid.md",
+  "previewPath": "/assets/components/react-bits-dot-grid.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "弹性点阵",
+      "弹性点阵网格，指针像拨动果冻一样拖过，点击产生冲击波。",
+      "A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Dot",
+      "Grid",
+      "DotGrid",
+      "弹性点阵",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/dot-grid",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/DotGrid",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-dot-grid/react.json",
+      "component": "DotGrid",
+      "dependencies": [],
+      "usage": "import DotGrid from './DotGrid';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <DotGrid\n    baseColor=\"#3a3446\"\n    activeColor=\"#ffffff\"\n    shape=\"circle\"\n    dotSize={5}\n    gap={18}\n    proximity={140}\n    strength={1}\n    bounce={0.6}\n    tension={0.4}\n    returnDuration={0.8}\n    shockRadius={320}\n    shockStrength={5}\n    swell={0.8}\n    stretch={0.5}\n    glow={0.5}\n    fade={0}\n    intro={true}\n  />\n</div>",
+      "files": [
+        "DotGrid.jsx",
+        "DotGrid.css",
+        "typescript/DotGrid.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

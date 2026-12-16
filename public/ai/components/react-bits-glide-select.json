@@ -1,0 +1,91 @@
+{
+  "slug": "react-bits-glide-select",
+  "name": {
+    "en": "Glide Select",
+    "zh": "滑动选择器"
+  },
+  "description": {
+    "en": "Select chip whose menu pops from its corner and whose highlight glides between rows.",
+    "zh": "选择器的菜单从角落弹出，高亮在行间滑动。"
+  },
+  "keywords": "React Bits David Haz Glide Select GlideSelect 滑动选择器 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react",
+  "docsPath": "/docs/animations/react-bits-glide-select",
+  "detailPath": "/ai/components/react-bits-glide-select.json",
+  "markdownPath": "/ai/components/react-bits-glide-select.md",
+  "previewPath": "/assets/components/react-bits-glide-select.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "滑动选择器",
+      "选择器的菜单从角落弹出，高亮在行间滑动。",
+      "Select chip whose menu pops from its corner and whose highlight glides between rows."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Glide",
+      "Select",
+      "GlideSelect",
+      "滑动选择器",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/glide-select",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/GlideSelect",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-glide-select/react.json",
+      "component": "GlideSelect",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react"
+      ],
+      "usage": "import GlideSelect from './GlideSelect';\n\nconst formats = [\n  { value: 'png', label: 'PNG', tag: 'Lossless' },\n  { value: 'jpg', label: 'JPG', tag: 'Smallest' },\n  { value: 'webp', label: 'WebP', tag: 'Modern' },\n  { value: 'svg', label: 'SVG', tag: 'Vector' },\n  { value: 'pdf', label: 'PDF', tag: 'Print' }\n];\n\n<GlideSelect\n  options={formats}\n  defaultValue=\"png\"\n  onChange={(value, option) => console.log(value, option)}\n  ariaLabel=\"Export format\"\n  showTags\n  accentColor=\"#f5f5f5\"\n  surfaceColor=\"#1c1c1f\"\n  highlightColor=\"#303033\"\n  textColor=\"#f5f5f5\"\n  size=\"md\"\n  radius={12}\n  menuWidth={176}\n  placement=\"bottom\"\n  align=\"left\"\n  popDuration={180}\n  glideDuration={220}\n  rememberPosition\n/>",
+      "files": [
+        "GlideSelect.jsx",
+        "GlideSelect.css",
+        "typescript/GlideSelect.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

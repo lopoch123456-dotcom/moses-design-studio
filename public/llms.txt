@@ -1,0 +1,384 @@
+# Moses Design Studio / 个人学习用组件库
+
+> 按界面开发需求推荐组件，查找匹配框架的源码包或原始来源。Start with the task-oriented search index; fetch details and source only for selected components.
+
+## Machine-readable entry points
+
+- [Task search index](http://127.0.0.1:3000/ai/search-index.json): Compact use cases, bilingual intent terms, categories, visual tags, interactions, caveats, supported frameworks and detail links. Read this first.
+- [Index schema](http://127.0.0.1:3000/ai/search-index.schema.json): Versioned field contract for agents and indexers.
+- [Agent guide](http://127.0.0.1:3000/ai/README.md): Recommendation workflow, filters, source retrieval and static endpoint behavior.
+- [Catalog JSON](http://127.0.0.1:3000/ai/catalog.json): All 359 entries, stable slugs, bilingual descriptions, frameworks, renderers, and provenance.
+- [Component list](http://127.0.0.1:3000/components): Human-facing previews.
+- [Documentation](http://127.0.0.1:3000/docs): Usage and browser capabilities.
+
+Paths beginning with / are relative to the origin serving this file. When only a local preview is running, remote AI services cannot fetch it; use the local CLI or paste the copied metadata/prompt.
+
+## Components
+
+- [Orbit 404 Page / 组件环游 404](http://127.0.0.1:3000/ai/components/orbit-not-found.md): A 404 page that turns component previews into an orbit. Hover or focus a card to pause it, and open the component from the ring.
+- [Glass Button / 玻璃按钮](http://127.0.0.1:3000/ai/components/liquid-glass-button.md): A clear or tinted glass button that swells under the pointer.
+- [Glass Action Button / 玻璃操作按钮](http://127.0.0.1:3000/ai/components/liquid-glass-action-button.md): An arrow droplet melts into the button through loading and success.
+- [Glass Tabs / 玻璃分段标签](http://127.0.0.1:3000/ai/components/liquid-glass-tabs.md): The selection travels between tabs as a magnifying glass lens.
+- [Glass Badge / 流动玻璃徽章](http://127.0.0.1:3000/ai/components/liquid-glass-badge.md): Text flows through a glass badge and bends around its rim.
+- [Glass Slide to Confirm / 玻璃滑动确认](http://127.0.0.1:3000/ai/components/liquid-glass-slide-to-confirm.md): Drag the glass thumb to the end to confirm a deliberate action.
+- [Glass Card / 折射玻璃卡片](http://127.0.0.1:3000/ai/components/liquid-glass-card.md): A pane of glass holds content and refracts the backdrop at its rim.
+- [Glass Slider / 玻璃滑块](http://127.0.0.1:3000/ai/components/liquid-glass-slider.md): A slider thumb opens into a wide lens that bends the track.
+- [Glass Switch / 玻璃开关](http://127.0.0.1:3000/ai/components/liquid-glass-switch.md): The knob swells into clear glass as it crosses, then settles white.
+- [Glass Checkbox / 玻璃复选框](http://127.0.0.1:3000/ai/components/liquid-glass-checkbox.md): A check draws beneath a clear glass cap that swells when pressed.
+- [Glass Select / 玻璃选择器](http://127.0.0.1:3000/ai/components/liquid-glass-select.md): A liquid neck stretches between the select and its list, then snaps.
+- [Glass Button Group / 玻璃按钮组](http://127.0.0.1:3000/ai/components/liquid-glass-button-group.md): Related actions share one continuous body of glass.
+- [Glass Dropdown Menu / 玻璃下拉菜单](http://127.0.0.1:3000/ai/components/liquid-glass-dropdown-menu.md): Menu actions pour out of the glass control that opens them.
+- [Glass Popover / 玻璃气泡浮层](http://127.0.0.1:3000/ai/components/liquid-glass-popover.md): A glass button unfolds into a small surface beside it.
+- [Glass Menu / 玻璃菜单](http://127.0.0.1:3000/ai/components/liquid-glass-menu.md): The button grows into a full glass menu on any side.
+- [Glass Search / 玻璃搜索框](http://127.0.0.1:3000/ai/components/liquid-glass-search.md): Search layers bud off as droplets and answer together as you type.
+- [Glass Input / 玻璃输入框](http://127.0.0.1:3000/ai/components/liquid-glass-input.md): The clear button emerges as a droplet while the field has text.
+- [Glass Dialog / 玻璃对话框](http://127.0.0.1:3000/ai/components/liquid-glass-dialog.md): A pane of glass rises over the page with accessible focus management.
+- [Glass Accordion / 玻璃手风琴](http://127.0.0.1:3000/ai/components/liquid-glass-accordion.md): A glass pill springs open into a card while its neighbours make room.
+- [Glass Toast / 玻璃消息通知](http://127.0.0.1:3000/ai/components/liquid-glass-toast.md): The page leans towards an arriving glass toast with a ripple.
+- [Glass Date Reel / 玻璃滚轮日期](http://127.0.0.1:3000/ai/components/liquid-glass-date-reel.md): Date and time wheels glide after a flick and settle on an entry.
+- [Glass Sweep / 玻璃波浪转场](http://127.0.0.1:3000/ai/components/liquid-glass-sweep.md): The page leans in before a wave of colour reveals its next state.
+- [Glass Theme Toggle / 昼夜光带切换](http://127.0.0.1:3000/ai/components/liquid-glass-theme-toggle.md): The original coloured band reveals the next light or dark theme.
+- [Morphing Menu / 双栏变形菜单](http://127.0.0.1:3000/ai/components/nav-morphing-menu.md): The two dots expand into a menu. Point to Leathers to reveal the second panel.
+- [Bouncy Bar / 回弹导航条](http://127.0.0.1:3000/ai/components/nav-bouncy-bar.md): Open the centered bar to reveal five links and a story preview with a soft bounce.
+- [Layered Drawer / 叠色下拉导航](http://127.0.0.1:3000/ai/components/nav-layered-drawer.md): Open the cream bar to send bands of color down over the aircraft.
+- [Side Push / 侧推导航](http://127.0.0.1:3000/ai/components/nav-side-push.md): Menu pushes the coastline aside. Move through the links to shift the lime marker.
+- [Bottom Bar / 底部伸展菜单](http://127.0.0.1:3000/ai/components/nav-bottom-bar.md): Tap the left end of the floating bar to stretch it into a compact menu.
+- [Serif Drawer / 衬线侧抽屉](http://127.0.0.1:3000/ai/components/nav-serif-drawer.md): Open the left drawer to bring the serif links into focus over a blurred hillside.
+- [Diagonal Slide / 斜切导航](http://127.0.0.1:3000/ai/components/nav-diagonal-slide.md): Slide the dark menu over the page and hover Studio to change the portrait.
+- [Expanding Pill / 胶囊展开导航](http://127.0.0.1:3000/ai/components/nav-expanding-pill.md): Open Menu inside the pill. Switch the theme while the product photos orbit the upload target.
+- [Page Drop / 整页下沉导航](http://127.0.0.1:3000/ai/components/nav-page-drop.md): Choose Our Selection to drop the page below four property cards. Click the miniature page to return.
+- [Push-down Drawer / 下推式抽屉](http://127.0.0.1:3000/ai/components/nav-push-down-drawer.md): Open the orange menu button to push the mine scene below three columns of links.
+- [Glass Badge Upgrade Dialog / 玻璃徽章升级弹窗](http://127.0.0.1:3000/ai/components/glass-badge-upgrade.md): Five pearlescent 3D badges float above an upgrade dialog. Hover the action to flip the hero badge and sweep blue-pink light across the button.
+- [Brand Belief Card Deck / 品牌信念卡牌](http://127.0.0.1:3000/ai/components/belief-card-deck.md): Pixel inkblots breathe across a circular deck. Pick a card to flip it into a question while the surrounding cards fall out of focus.
+- [Dot Working Indicator / Dot 工作状态](http://127.0.0.1:3000/ai/components/dot-status.md): A breathing three-dot capsule stretches to reveal animated emoji, with soft blurred transitions and a 14.4-second loop.
+- [Deadwax Vinyl Shelf / 黑胶唱片书架](http://127.0.0.1:3000/ai/components/deadwax-vinyl-shelf.md): Pull a vinyl sleeve from a textured record shelf, slide out the disc and switch to a horizontal pile with album-colored backgrounds.
+- [Model Ring Lookbook / 模特环形轮播](http://127.0.0.1:3000/ai/components/model-ring-lookbook.md): Drag a perspective ring of model cutouts, morph it into a grid and open shoppable hotspots with a printing receipt.
+- [Aurora Christmas Tree / 冬夜极光粒子圣诞树](http://127.0.0.1:3000/ai/components/aurora-christmas-tree.md): A particle Christmas tree unfolds beneath flowing auroras, with ice reflections, falling snow, fireworks and a handwritten Christmas greeting.
+- [SVG Metaball Menu / 黑白黏球菜单](http://127.0.0.1:3000/ai/components/metaball-menu.md): Three quick actions peel away from a plus button and merge back into one monochrome shape.
+- [Dissolve Upload Tile / Dissolve 粒子上传](http://127.0.0.1:3000/ai/components/upload-tile.md): An attachment assembles from grains as it uploads, then disintegrates on failure, cancellation or removal.
+- [Dissolve Thinking Orb / Dissolve 状态粒子球](http://127.0.0.1:3000/ai/components/thinking-orb.md): A 180-dot orb morphs between six agent states and responds to the pointer.
+- [Window Shade Theme Toggle / 舷窗遮光板主题切换](http://127.0.0.1:3000/ai/components/window-shade-theme.md): Drag an airplane window shade to dim the cabin, hide drifting clouds and switch the surrounding profile between light and dark themes.
+- [Liquid Glass Navigation / 玻璃折射导航](http://127.0.0.1:3000/ai/components/liquid-glass-navigation.md): A rounded glass dropdown refracts a drifting flower landscape, springing between three menus with a sliding hover highlight.
+- [3D Optical Cards / 3D 光学卡片](http://127.0.0.1:3000/ai/components/optical-glass-cards.md): A glass W-emblem disc and an eight-disc optical ring animate inside contrasting cards, each with an independent details overlay.
+- [Perforated Stamp Cards / 齿孔邮票卡片](http://127.0.0.1:3000/ai/components/perforated-stamp-cards.md): Three paper cards pair woodblock landscapes with real perforated edges, spring tilt and a pointer-following sheen.
+- [Elemental Card Carousel / 元素卡片轮播](http://127.0.0.1:3000/ai/components/elemental-card-carousel.md): Four pill cards slide into fire, sun rays, flowing air and petals, with staged ignition, lingering particles and a glossy floor reflection.
+- [Image Dust Disintegration / 图片卡片化尘](http://127.0.0.1:3000/ai/components/image-dust-disintegration.md): A portrait comes into focus after an aurora loader, then breaks into image-colored particles that drift upward and fade.
+- [Concentric Glass Ripple Onboarding / 同心玻璃波纹引导页](http://127.0.0.1:3000/ai/components/glass-ripple-onboarding.md): Concentric glass waves refract a forest painting behind a rotating starburst. Get Started opens a three-goal onboarding sheet.
+- [Liquid Call CTA / 液态预约按钮](http://127.0.0.1:3000/ai/components/liquid-call-cta.md): A capsule follows the pointer with an iridescent liquid edge, pinches off a droplet and springs back into shape.
+- [3D Hanging Art Gallery / 3D 悬挂画廊](http://127.0.0.1:3000/ai/components/hanging-art-gallery.md): Five framed artworks hang from a chrome rail. Hover to turn one forward as the others reveal wood, lacquer, gold, terracotta and celadon backs.
+- [Hold-to-Burn Transition / 长按燃烧转场](http://127.0.0.1:3000/ai/components/account-burn.md): Hold to ignite a paper-burn transition with fluid fire and drifting ash. Restore to pull the burn back into the button.
+- [Liquid Pull-out Menu / 吸附展开菜单](http://127.0.0.1:3000/ai/components/genie-menu.md): A liquid droplet pulls out of a round button and unfolds into a tilted menu, then snaps back into the button.
+- [Avatar Status Picker / 头像状态选择器](http://127.0.0.1:3000/ai/components/status-picker.md): A glass status dot expands into three choices, with a springy tooltip that follows the active option.
+- [Knoll Morph Menu / Knoll 形变菜单](http://127.0.0.1:3000/ai/components/knoll-morph-menu.md): A compact navigation button springs into a two-stage menu with photo previews for each destination.
+- [Retro Computer Power Cord / 复古电脑电源线](http://127.0.0.1:3000/ai/components/retro-computer-cord.md): Drag a retro computer to unplug its springy power cord, or tap the screen to cycle through four CRT tints.
+- [Distortion Waves / 折射波浪视图转场](http://127.0.0.1:3000/ai/components/distortion-waves.md): A colourful WebGL2 wave pulls toward the trigger, bends the live DOM with chromatic aberration and blur, and carries one view into another.
+- [Border Beam / 流光描边](http://127.0.0.1:3000/ai/components/border-beam.md): A ribbon of light runs along a card, button or input border.
+- [Thinking Orbs / 思考粒子球](http://127.0.0.1:3000/ai/components/thinking-orbs.md): Particle orbs give nine AI processing states distinct motion.
+- [Voice Glow / 语音浮光](http://127.0.0.1:3000/ai/components/voice-glow.md): A voice-reactive glow rises from the edge of a surface.
+- [Bot Avatars / 智能体表情头像](http://127.0.0.1:3000/ai/components/bot-avatars.md): Eighteen animated avatar shapes idle, work and fall asleep in Canvas 2D.
+- [Liquid Metal / 流体金属](http://127.0.0.1:3000/ai/components/liquid-metal.md): Chrome reflections give controls and text a shifting metal finish.
+- [Pixel Room Focus Switch / 像素房间专注开关](http://127.0.0.1:3000/ai/components/focus-switch.md): Slide a glass lens through a pixel room to move from daytime chat into nighttime focus.
+- [Blister Pack Dropdown / 胶囊弹出下拉菜单](http://127.0.0.1:3000/ai/components/blister-dropdown.md): A foil dropdown that pops the selected capsule out of its pocket and into the trigger.
+- [Pixel Day–Night Toggle / 像素日夜开关](http://127.0.0.1:3000/ai/components/pixel-toggle.md): A draggable day–night switch with pixel icons that scatter and a band of light that circles the knob.
+- [Image Accordion / 弹性图片手风琴](http://127.0.0.1:3000/ai/components/image-accordion.md): Hover over a photo to expand it with a spring. The surrounding photos share the remaining space.
+- [Image Compare / 弹性图片对比](http://127.0.0.1:3000/ai/components/image-compare.md): Compare two versions of an image with a divider that bends as you drag and glides to the edge when flicked.
+- [Card Swap / 拖甩照片卡片](http://127.0.0.1:3000/ai/components/card-swap.md): Tap or fling the front photo to the back of a tilted stack as the other cards step forward.
+- [Tactile Push Button / 立体按压按钮](http://127.0.0.1:3000/ai/components/tactile-push-button.md): A sculpted CSS button that sinks on hover and compresses while pressed.
+- [Multi Cursor Page Builder / 多光标页面搭建](http://127.0.0.1:3000/ai/components/multi-cursor-builder.md): Twelve colorful cursors type, draw, carry images and arrange a page as you scroll, with live selection boxes and reversible construction.
+- [Album Cover Tunnel / 专辑封面隧道](http://127.0.0.1:3000/ai/components/album-cover-tunnel.md): A three-dimensional wall of real album covers: hover to lift, click to fly a cover into the center, then scroll or drag through the endless tunnel.
+- [Stacked Metadata Tags / 标签叠放展开](http://127.0.0.1:3000/ai/components/stacked-metadata.md): Overlapping priority, date and assignee tags leave room for task titles, then spread to the left when a row is hovered or focused.
+- [Transfer Glow Confirmation / 转账光雾确认](http://127.0.0.1:3000/ai/components/transfer-glow.md): Payment details blur behind drifting pink and gold light, with floating particles and two processing steps before a crisp success state.
+- [Liquid Flood Cards / 液体注入卡片](http://127.0.0.1:3000/ai/components/shader-flood.md): Live marbled liquid fills each feature card from your entry point and drains toward your exit. Each card has its own three-color palette.
+- [ASCII Shark Ocean / 字符鲨鱼与鱼群](http://127.0.0.1:3000/ai/components/ascii-sharks.md): Character-built sharks swim, hunt and bend through schools of fish on a fine grid, with pointer avoidance, splash reactions and an optional translucent local composer.
+- [Ink Spread Carousel / 墨水扩散图片轮播](http://127.0.0.1:3000/ai/components/ink-spread-carousel.md): A new photo spreads from your press with a rippling ink edge and a thin lens distortion, while a soft image shadow changes behind the white card.
+- [Particle Texture Trio / 粒子纹理三联](http://127.0.0.1:3000/ai/components/particle-texture-trio.md): Three fixed dot-matrix shapes reveal flowing blue-green particles, hollow white contours and warm orange-pink textures.
+- [Package Tear and Powder Reveal / 包装撕开粒子消散](http://127.0.0.1:3000/ai/components/matcha-powder-reveal.md): Drag the upper-right notch to peel open a solid 3D foil pouch. Stop halfway, regrab the bent strip and finish tearing to release the powder.
+- [AI Brand Cover Cards / AI 品牌封面三联卡片](http://127.0.0.1:3000/ai/components/ai-brand-cover-cards.md): Three portrait covers for Claude, Codex and Cursor, with user-selected artwork, real SVG brand marks and independent Chinese captions.
+- [Folded Emoji Scroll / 折边滚动表情选择器](http://127.0.0.1:3000/ai/components/folded-emoji-scroll.md): A searchable emoji grid folds its actual content into the top and bottom edges as you scroll, while the search field stays fixed.
+- [Gradient Ring Cards / 渐变卡片环形轮播](http://127.0.0.1:3000/ai/components/gradient-ring-cards.md): Five gradient cards rotate around a 3D ring, with mirrored backs, fine particle graphics and curved chromatic trails at the edges.
+- [Fluid Tooltip / 流体提示气泡](http://127.0.0.1:3000/ai/components/fluid-tooltip.md): One dark capsule follows six navigation items, changes width, and reveals anchored labels through a moving crop. The profile uses the Moses Design Studio logo.
+- [Spider Track Switcher / 蜘蛛牵引切歌](http://127.0.0.1:3000/ai/components/spider-music-player.md): An eight-legged spider spins a web around an album cover and carries it between the queue and player, with real album artwork and working local controls.
+- [Collection Layout Morph / 列表卡片堆叠切换](http://127.0.0.1:3000/ai/components/collection-layout-morph.md): The same three Claude, Codex and Grok SVG images smoothly move between a list, a card row and an overlapping pack.
+- [Brand Poster Cards / 品牌海报三联卡片](http://127.0.0.1:3000/ai/components/brand-poster-cards.md): Three portrait posters pair a small corner symbol, a centered brand wordmark, and a shared introduction. The photographs gently zoom while the branding stays fixed.
+- [Dot Matrix Ripple and Spiral / 点阵波纹与旋涡](http://127.0.0.1:3000/ai/components/dot-matrix-trio.md): Three synchronized dot grids form expanding two-color ripples, a rotating spiral, and a growing circular pulse on printed cards.
+- [Text Selection Flowers / 文字选区开花](http://127.0.0.1:3000/ai/components/selection-flower.md): Drag to select real text and grow seeded, outlined flowers around each character; release to fold the petals, leaves, and stems back into the page.
+- [Inline Phrase Morph / 内联词组变形](http://127.0.0.1:3000/ai/components/inline-text-morph.md): Click three inline pills to morph shared letters, resize the sentence, and swap illustrated stickers with a spring.
+- [Brain Particle Effort Slider / 脑形滑块粒子增强](http://127.0.0.1:3000/ai/components/galaxy-effort-slider.md): A pink brain gains more folds as effort increases through six levels, then glows with a twinkling pixel track, dotted rays, and a brief shake in Galaxy mode.
+- [Notes Text Color / 文字选区调色器](http://127.0.0.1:3000/ai/components/notes-text-color.md): Select note text to open a frosted nine-color palette, tint a real multiline selection, and return to recently colored passages.
+- [Bounding Box Resize / 选框拖拽缩放](http://127.0.0.1:3000/ai/components/bounding-box-resize.md): Eight square handles morph into directional arrows, with live size pills, editable dimensions, and guides as the selection resizes.
+- [Soft Action Wheel / 柔光环形菜单展开](http://127.0.0.1:3000/ai/components/soft-action-wheel.md): Six monochrome actions spring inward with a short clockwise stagger, framed by fine grey rims, white highlights, and soft shadows; all scatter out together on close.
+- [Staggered Radial Menu / 环形菜单交错展开](http://127.0.0.1:3000/ai/components/staggered-radial-menu.md): Six coloured actions arrive from the outside in clockwise order, spring into a ring, then scatter outwards in reverse with soft blur.
+- [Elastic Panel Resize / 弹性面板缩放](http://127.0.0.1:3000/ai/components/elastic-panel-resize.md): A resizable blank panel with a hidden handle, directional bending, and a short resisted stretch beyond its width limits.
+- [Blue Fluted Glass Background / 蓝色棱纹流动背景](http://127.0.0.1:3000/ai/components/blue-fluted-glass.md): Slow blue fluid folds refract through vertical frosted-glass ribs behind a fixed white Moses Design Studio logo.
+- [Reasoning Effort Slider / 模型思考强度滑块](http://127.0.0.1:3000/ai/components/reasoning-effort-slider.md): A three-stop thinking slider with a flowing star field, velocity-driven jelly deformation, and soft snapping from Simple to Deep.
+- [Deep Agent Composer / Agent 对话输入框](http://127.0.0.1:3000/ai/components/deep-agent-composer.md): The original Deep Agent Composer, including permission controls, context capacity, attachments, model selection, and the thinking-effort slider.
+- [ASCII Shark Price Paths / 字符鲨鱼追踪价格路径](http://127.0.0.1:3000/ai/components/hammerhead-chart.md): An ASCII hammerhead swims along three forecast price paths and tags each with its odds, volatility and dealer gamma; the pointer steers it to the nearest path, or lets it swim freely over the candle history.
+- [Glass Tab Menu / 玻璃标签栏展开菜单](http://127.0.0.1:3000/ai/components/glass-tab-menu.md): A frosted four-tab bar expands into six creation actions, with a translucent sliding selection and a rotating plus button.
+- [Crumpled Paper Unfold / 揉皱纸张展开](http://127.0.0.1:3000/ai/components/crumpled-paper.md): Three crumpled paper meshes unfold into a handwritten letter, a blue mountain photograph, and a printed note as you hover.
+- [Sailing Scroll Contents / 帆船滚动目录](http://127.0.0.1:3000/ai/components/sailing-toc.md): A sailing ship follows the current section along a bending dashed route, with scroll tracking and smooth contents navigation.
+- [Thinking Step Particle Morph / 思考步骤粒子变形](http://127.0.0.1:3000/ai/components/thinking-particles.md): Particles morph through five thinking steps, then collapse into a streamed answer with replay and copy controls.
+- [Glass Folder Cards / 玻璃文件夹展开](http://127.0.0.1:3000/ai/components/glass-folder.md): Frosted folders open into a fan of real files, with generated artwork, a drop-in add action, and keyboard menus.
+- [Orbit & Halftone Animation / 轨道与点阵动效](http://127.0.0.1:3000/ai/components/cosmic-panels.md): Orbital loading, flowing halftone clouds, and floating isometric servers form a three-panel cosmic visual system.
+- [Interactive Gradient Cards / 渐变卡片跟随](http://127.0.0.1:3000/ai/components/gradient-cover-wall.md): Six grainy gradient covers with fine SVG patterns, drifting colours, and spring-driven pointer light.
+- [OTP Input Verification / 验证码输入验证](http://127.0.0.1:3000/ai/components/otp-verification.md): A six-digit code unfolds from a pill, contracts to verify, and responds with an error shake or a green confirmation.
+- [Pointer Line Cards / 鼠标感应线条](http://127.0.0.1:3000/ai/components/brand-line-cards.md): Apple, Google, and Tesla emerge from flowing vertical lines, with spring motion and pointer-driven detection boxes.
+- [Share Invite Panel / 分享邀请面板](http://127.0.0.1:3000/ai/components/share-invite.md): An expandable sharing panel with email invitations, member roles, and a real copy-link action.
+- [Expandable Access Request / 访问申请展开](http://127.0.0.1:3000/ai/components/bouncy-access.md): A compact access request expands into an avatar list with staggered spring motion.
+- [Inertial Calendar Drag / 日历惯性拖拽](http://127.0.0.1:3000/ai/components/velocity-drag.md): Calendar events turn into a floating focus card that stretches and follows drag velocity.
+- [Dot Grid Loader / 点阵加载](http://127.0.0.1:3000/ai/components/ai-generating.md): A restrained 20-by-20 dot field pulses around two moving focal points while an image is generating.
+- [ASCII Text / ASCII 字符文字](http://127.0.0.1:3000/ai/components/react-bits-ascii-text.md): Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click.
+- [Animated Content / 滚动入场内容](http://127.0.0.1:3000/ai/components/react-bits-animated-content.md): Wrapper that reveals its content on scroll with slides, blur, 3D tilts, soft wipes and staggered children.
+- [Blob Cursor / 液态金属光标](http://127.0.0.1:3000/ai/components/react-bits-blob-cursor.md): Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink.
+- [Click Spark / 点击火花](http://127.0.0.1:3000/ai/components/react-bits-click-spark.md): Bursts of sparks at every click, as dashes, comets, dots or stars, that can spill around buttons.
+- [Crosshair / 十字准星光标](http://127.0.0.1:3000/ai/components/react-bits-crosshair.md): Crosshair cursor with live coordinates that locks onto links and buttons and measures them.
+- [Cubes / 立方体阵列](http://127.0.0.1:3000/ai/components/react-bits-cubes.md): A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.
+- [Electric Border / 电流边框](http://127.0.0.1:3000/ai/components/react-bits-electric-border.md): Wraps any element in crackling strands of current that surge near the cursor and leap off in sparks.
+- [Fade Content / 淡入内容](http://127.0.0.1:3000/ai/components/react-bits-fade-content.md): Wrapper that fades content in on scroll, plain or out of focus, from washed-out gray, or through grain, mist and pixel blocks.
+- [Glare Hover / 悬停眩光](http://127.0.0.1:3000/ai/components/react-bits-glare-hover.md): A glossy light streak that sweeps across any element in the direction the cursor moves.
+- [Gradual Blur / 渐变边缘模糊](http://127.0.0.1:3000/ai/components/react-bits-gradual-blur.md): Progressive edge blur for headers, footers, captions and carousels, with an optional fade to color that hides at the ends of a scroll.
+- [Neon Logo / 霓虹标志](http://127.0.0.1:3000/ai/components/react-bits-neon-logo.md): Turns any logo or word into a neon heat map that melts open under the cursor.
+- [Crystalized Ball / 水晶电球](http://127.0.0.1:3000/ai/components/react-bits-crystalized-ball.md): A glass ball with a crackling electric rim and glowing dust that swirls with the cursor.
+- [Electric Logo / 闪电标志](http://127.0.0.1:3000/ai/components/react-bits-electric-logo.md): Turns any logo into a living lightning outline, with arcs that leap off its edges.
+- [Dither Veil / 抖动像素面纱](http://127.0.0.1:3000/ai/components/react-bits-dither-veil.md): A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell.
+- [Glow Cursor / 光晕光标](http://127.0.0.1:3000/ai/components/react-bits-glow-cursor.md): Light that pours from the cursor, drifts softly through the air and cools as it fades.
+- [Ghost Cursor / 幽灵烟雾光标](http://127.0.0.1:3000/ai/components/react-bits-ghost-cursor.md): A ghost of glowing smoke that floats after the cursor and curls away as it rises.
+- [Image Trail / 图片拖尾](http://127.0.0.1:3000/ai/components/react-bits-image-trail.md): Cursor-based image trail with several built-in variants.
+- [Logo Loop / 标志循环滚动](http://127.0.0.1:3000/ai/components/react-bits-logo-loop.md): Continuously looping marquee of brand or tech logos with seamless repeat and hover pause.
+- [Magnet / 磁吸元素](http://127.0.0.1:3000/ai/components/react-bits-magnet.md): Elements magnetically ease toward the cursor then settle back with spring physics.
+- [Meta Balls / 融球](http://127.0.0.1:3000/ai/components/react-bits-meta-balls.md): Liquid metaballs that merge, stretch and pinch apart, with a cursor blob that pushes through them.
+- [Strands / 光谱丝带球](http://127.0.0.1:3000/ai/components/react-bits-strands.md): Spectral strands that twist inside a frosted glass orb and swell into a smooth bulge where they come together, like the new Siri.
+- [Metallic Paint / 液态金属涂层](http://127.0.0.1:3000/ai/components/react-bits-metallic-paint.md): Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader.
+- [Noise / 胶片噪点](http://127.0.0.1:3000/ai/components/react-bits-noise.md): Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static.
+- [Pixel Trail / 像素黏液拖尾](http://127.0.0.1:3000/ai/components/react-bits-pixel-trail.md): Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips.
+- [Pixel Transition / 像素过渡](http://127.0.0.1:3000/ai/components/react-bits-pixel-transition.md): Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.
+- [Pixel Swap / 像素切换](http://127.0.0.1:3000/ai/components/react-bits-pixel-swap.md): New content builds in pixel by pixel in a springy wave that starts wherever the cursor enters.
+- [Ribbons / 丝带拖尾](http://127.0.0.1:3000/ai/components/react-bits-ribbons.md): Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave.
+- [Shape Blur / 形状失焦](http://127.0.0.1:3000/ai/components/react-bits-shape-blur.md): A crisp logo or shape that drifts out of focus under the pointer like a camera lens.
+- [Splash Cursor / 流体飞溅光标](http://127.0.0.1:3000/ai/components/react-bits-splash-cursor.md): A fluid simulation that trails the cursor in swirling ink and bursts into a splash on click.
+- [Star Border / 星光边框](http://127.0.0.1:3000/ai/components/react-bits-star-border.md): A twinkling star that travels the exact outline of any button, pill or card, trailing light and stardust.
+- [Sticker Peel / 可撕贴纸](http://127.0.0.1:3000/ai/components/react-bits-sticker-peel.md): A die-cut sticker you can peel at any edge, drag, throw and swing, in gloss, matte or holographic finishes.
+- [Target Cursor / 瞄准框光标](http://127.0.0.1:3000/ai/components/react-bits-target-cursor.md): A reticle cursor whose corner brackets snap around targets, matching their shape.
+- [Laser Flow / 激光流](http://127.0.0.1:3000/ai/components/react-bits-laser-flow.md): A beam of light that splashes onto your content and pours over its corners.
+- [Antigravity / 反重力粒子](http://127.0.0.1:3000/ai/components/react-bits-antigravity.md): A field of particles that lifts into a glowing ring around the cursor and bursts outward on click.
+- [Orbit Images / 轨道图片](http://127.0.0.1:3000/ai/components/react-bits-orbit-images.md): SVG Path customizable orbiting images effect
+- [Blur Text / 模糊显现文字](http://127.0.0.1:3000/ai/components/react-bits-blur-text.md): Text starts blurred then crisply resolves for a soft-focus reveal effect.
+- [Circular Text / 环形文字](http://127.0.0.1:3000/ai/components/react-bits-circular-text.md): Layouts characters around a circle with optional rotation animation.
+- [Count Up / 数字滚动](http://127.0.0.1:3000/ai/components/react-bits-count-up.md): Animated number counter supporting formatting and decimals.
+- [Curved Loop / 曲线循环文字](http://127.0.0.1:3000/ai/components/react-bits-curved-loop.md): Flowing looping text path along a customizable curve with drag interaction.
+- [Decrypted Text / 解密文字](http://127.0.0.1:3000/ai/components/react-bits-decrypted-text.md): Hacker-style decryption cycling random glyphs until resolving to real text.
+- [Falling Text / 坠落文字](http://127.0.0.1:3000/ai/components/react-bits-falling-text.md): Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.
+- [Fuzzy Text / 抖动模糊文字](http://127.0.0.1:3000/ai/components/react-bits-fuzzy-text.md): Vibrating fuzzy text with controllable hover intensity.
+- [Glitch Text / 故障文字](http://127.0.0.1:3000/ai/components/react-bits-glitch-text.md): RGB split and distortion glitch effect with jitter effects.
+- [Gradient Text / 渐变文字](http://127.0.0.1:3000/ai/components/react-bits-gradient-text.md): Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan.
+- [Rotating Text / 轮换文字](http://127.0.0.1:3000/ai/components/react-bits-rotating-text.md): Cycles through multiple phrases with 3D rotate / flip transitions.
+- [Scrambled Text / 指针扰动文字](http://127.0.0.1:3000/ai/components/react-bits-scrambled-text.md): Detects cursor position and applies a distortion effect to text.
+- [Scroll Float / 滚动浮动文字](http://127.0.0.1:3000/ai/components/react-bits-scroll-float.md): Text gently floats / parallax shifts on scroll.
+- [Scroll Reveal / 滚动显现文字](http://127.0.0.1:3000/ai/components/react-bits-scroll-reveal.md): Text gently unblurs and reveals on scroll.
+- [Scroll Velocity / 滚动速度跑马灯](http://127.0.0.1:3000/ai/components/react-bits-scroll-velocity.md): Text marquee animatio - speed and distortion scale with user's scroll velocity.
+- [Shiny Text / 光泽文字](http://127.0.0.1:3000/ai/components/react-bits-shiny-text.md): A sheen of light that sweeps across text, from soft bands to chrome-like reflections.
+- [Split Text / 拆分文字](http://127.0.0.1:3000/ai/components/react-bits-split-text.md): Splits text into characters / words for staggered entrance animation.
+- [Text Cursor / 文字光标拖尾](http://127.0.0.1:3000/ai/components/react-bits-text-cursor.md): Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.
+- [Text Pressure / 压感文字](http://127.0.0.1:3000/ai/components/react-bits-text-pressure.md): Characters scale / warp interactively based on pointer pressure zone.
+- [Text Type / 打字机文字](http://127.0.0.1:3000/ai/components/react-bits-text-type.md): Typewriter effect with blinking cursor and adjustable typing cadence.
+- [True Focus / 聚焦文字](http://127.0.0.1:3000/ai/components/react-bits-true-focus.md): Applies dynamic blur / clarity based over a series of words in order.
+- [Variable Proximity / 可变字重接近效果](http://127.0.0.1:3000/ai/components/react-bits-variable-proximity.md): Letter styling changes continuously with pointer distance mapping.
+- [Shuffle / 洗牌文字](http://127.0.0.1:3000/ai/components/react-bits-shuffle.md): Animated text reveal where characters shuffle before settling.
+- [Particle Text / 粒子文字](http://127.0.0.1:3000/ai/components/react-bits-particle-text.md): Text assembles from drifting particles that scatter and reform on demand.
+- [Split Flap Text / 翻牌文字](http://127.0.0.1:3000/ai/components/react-bits-split-flap-text.md): Mechanical split-flap departure board that clacks through to each new phrase.
+- [Warp Text / 扭曲文字](http://127.0.0.1:3000/ai/components/react-bits-warp-text.md): WebGL warp that bends and refracts the text around the pointer.
+- [Tech Text / 科技线框文字](http://127.0.0.1:3000/ai/components/react-bits-tech-text.md): A wordmark whose letters turn into dashed vector paths under the cursor.
+- [Stroke Text / 描边文字](http://127.0.0.1:3000/ai/components/react-bits-stroke-text.md): Outlined letterforms draw themselves on, then flood with fill.
+- [Depth Text / 立体纵深文字](http://127.0.0.1:3000/ai/components/react-bits-depth-text.md): Layered extruded type with parallax that shifts against the pointer.
+- [Fold Text / 折纸文字](http://127.0.0.1:3000/ai/components/react-bits-fold-text.md): Lines unfold into place like creased paper opening flat.
+- [Echo Text / 回声文字](http://127.0.0.1:3000/ai/components/react-bits-echo-text.md): Ghosted copies trail behind the text and settle into a single word.
+- [Masked Heading / 遮罩标题](http://127.0.0.1:3000/ai/components/react-bits-masked-heading.md): A headline with a drifting colour mesh or image showing through, revealed word by word.
+- [Text Loop / 曲线文字循环](http://127.0.0.1:3000/ai/components/react-bits-text-loop.md): A seamless text marquee that flows along curved SVG paths.
+- [Animated List / 动画列表](http://127.0.0.1:3000/ai/components/react-bits-animated-list.md): A scrolling list whose rows spring into view, with a gliding selection and arrow keys.
+- [Bounce Cards / 弹跳卡片](http://127.0.0.1:3000/ai/components/react-bits-bounce-cards.md): A fan of photo cards that bounce in, then spread apart and straighten the one you hover.
+- [Bubble Menu / 气泡菜单](http://127.0.0.1:3000/ai/components/react-bits-bubble-menu.md): Floating circular expanding menu with staggered item reveal.
+- [Card Nav / 卡片导航](http://127.0.0.1:3000/ai/components/react-bits-card-nav.md): A navigation bar that springs open into a row of cards, each with its own links.
+- [Card Swap / 拖甩照片卡片](http://127.0.0.1:3000/ai/components/react-bits-card-swap.md): A 3D stack of cards that sends the front card to the back on a timer, or when you fling it.
+- [Carousel / 轮播卡片](http://127.0.0.1:3000/ai/components/react-bits-carousel.md): Swipeable cards for feature tours, stories and galleries, with five transitions and an autoplay timer.
+- [Chroma Grid / 聚光彩色网格](http://127.0.0.1:3000/ai/components/react-bits-chroma-grid.md): A grid of grayscale photo cards where a spotlight follows the cursor and brings back color.
+- [Holo Card / 全息卡牌](http://127.0.0.1:3000/ai/components/react-bits-holo-card.md): Collectible trading card with a real holographic foil and glitter that sparkles as it tilts.
+- [Circular Carousel / 环形轮播](http://127.0.0.1:3000/ai/components/react-bits-circular-carousel.md): A 3D ring of images with bendable cards, momentum drag, snapping and click to focus.
+- [Flex Carousel / 液态玻璃图片带](http://127.0.0.1:3000/ai/components/react-bits-flex-carousel.md): An infinite image row that flows through invisible liquid glass at its edges.
+- [Depth Carousel / 纵深轮播](http://127.0.0.1:3000/ai/components/react-bits-depth-carousel.md): Cards recede into depth on a 3D rail, with drag, keyboard and auto-advance.
+- [Accordion Gallery / 手风琴图集](http://127.0.0.1:3000/ai/components/react-bits-accordion-gallery.md): Panels expand on hover or focus, revealing parallax imagery and captions.
+- [Morph Slider / 融化切换轮播](http://127.0.0.1:3000/ai/components/react-bits-morph-slider.md): WebGL slider that melts between images with a displacement transition.
+- [Drift Wall / 漂移图片墙](http://127.0.0.1:3000/ai/components/react-bits-drift-wall.md): An endless perspective wall of tiles drifting past, lifting on hover.
+- [Circular Gallery / 弧形图集](http://127.0.0.1:3000/ai/components/react-bits-circular-gallery.md): A curved image gallery you can drag, scroll or tab through, with cards that open to the full image.
+- [Counter / 里程表计数器](http://127.0.0.1:3000/ai/components/react-bits-counter.md): An odometer-style number whose digits roll to every new value, with currency, separators and locales.
+- [Decay Card / 撕裂卡片](http://127.0.0.1:3000/ai/components/react-bits-decay-card.md): An image card that tears and melts as the pointer moves, then pulls itself back together.
+- [Dock / 程序坞](http://127.0.0.1:3000/ai/components/react-bits-dock.md): macOS style dock with smooth magnification, launch bounce, badges and context menus.
+- [Dome Gallery / 穹顶图集](http://127.0.0.1:3000/ai/components/react-bits-dome-gallery.md): Immersive 3D dome gallery projecting images on a hemispheric surface.
+- [Elastic Slider / 弹性滑块](http://127.0.0.1:3000/ai/components/react-bits-elastic-slider.md): A slider that grows under your cursor and stretches like rubber when pulled past either end, then springs back.
+- [Flowing Menu / 流动菜单](http://127.0.0.1:3000/ai/components/react-bits-flowing-menu.md): A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item.
+- [Fluid Glass / 流体玻璃](http://127.0.0.1:3000/ai/components/react-bits-fluid-glass.md): A 3D glass object that refracts your headline, image or video, follows the cursor and melts between shapes.
+- [Flying Posters / 飞舞海报](http://127.0.0.1:3000/ai/components/react-bits-flying-posters.md): 3D posters that twist and flip as you scroll or drag through an endless column.
+- [Folder / 文件夹](http://127.0.0.1:3000/ai/components/react-bits-folder.md): Folder that drops its flap open or swings open like a book, with pages you can pick.
+- [Glass Icons / 玻璃图标](http://127.0.0.1:3000/ai/components/react-bits-glass-icons.md): Liquid glass icons that bend the color behind them, for app grids, docks and social links.
+- [Glass Surface / 玻璃表面](http://127.0.0.1:3000/ai/components/react-bits-glass-surface.md): Apple-style liquid glass that bends what is behind it, in a rounded panel or any logo shape.
+- [Gooey Nav / 黏液导航](http://127.0.0.1:3000/ai/components/react-bits-gooey-nav.md): A navigation bar whose active pill breaks into goo that flows over to the item you pick.
+- [Infinite Spiral / 无限螺旋](http://127.0.0.1:3000/ai/components/react-bits-infinite-spiral.md): An endlessly looping 3D helix of images with adjustable motion, depth and spacing.
+- [Infinite Menu / 无限球形菜单](http://127.0.0.1:3000/ai/components/react-bits-infinite-menu.md): A draggable sphere of image tiles that snaps the nearest one forward and shows its title.
+- [Lanyard / 挂绳工牌](http://127.0.0.1:3000/ai/components/react-bits-lanyard.md): Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip.
+- [Magic Bento / 魔法便当格](http://127.0.0.1:3000/ai/components/react-bits-magic-bento.md): A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave.
+- [Masonry / 瀑布流图集](http://127.0.0.1:3000/ai/components/react-bits-masonry.md): A masonry gallery that springs into place, reflows as it resizes and opens images in a lightbox.
+- [Model Viewer / 三维模型查看器](http://127.0.0.1:3000/ai/components/react-bits-model-viewer.md): A product-style 3D model viewer that frames itself and floats over a soft shadow.
+- [Pill Nav / 胶囊导航](http://127.0.0.1:3000/ai/components/react-bits-pill-nav.md): A pill navigation bar where a fill rises through each link as its label rolls over, with a sliding active dot.
+- [Pixel Card / 像素卡片](http://127.0.0.1:3000/ai/components/react-bits-pixel-card.md): A card that fills with twinkling pixels on hover, rippling out from the center or the cursor.
+- [Profile Card / 个人资料卡](http://127.0.0.1:3000/ai/components/react-bits-profile-card.md): A framed profile card that tilts toward the cursor, with holographic foil shining through a tiled pattern.
+- [Scroll Stack / 滚动堆叠卡片](http://127.0.0.1:3000/ai/components/react-bits-scroll-stack.md): Cards pin and stack as you scroll, settling back into a dimmed deck with smooth, jitter-free motion.
+- [Spotlight Card / 聚光卡片](http://127.0.0.1:3000/ai/components/react-bits-spotlight-card.md): Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards.
+- [Border Glow / 边框光晕](http://127.0.0.1:3000/ai/components/react-bits-border-glow.md): Glowing mesh-gradient border that follows cursor direction and intensifies near edges.
+- [Line Sidebar / 线条侧边栏](http://127.0.0.1:3000/ai/components/react-bits-line-sidebar.md): Static list navigation with a cursor-proximity effect that shifts and highlights nearby items.
+- [Option Wheel / 选项滚轮](http://127.0.0.1:3000/ai/components/react-bits-option-wheel.md): Curved option picker that spins with scroll, drag or arrow keys, tilting items away.
+- [Specular Button / 高光玻璃按钮](http://127.0.0.1:3000/ai/components/react-bits-specular-button.md): Glass button whose edge catches the light, with a highlight that glides toward the cursor.
+- [Elastic Mesh / 弹性网格](http://127.0.0.1:3000/ai/components/react-bits-elastic-mesh.md): Turns text or any logo into a puffy inflated shape you can press, poke and stretch like jelly.
+- [Ripple Distortion / 水波扭曲](http://127.0.0.1:3000/ai/components/react-bits-ripple-distortion.md): Pointer-driven water displacement that warps content and leaves a decaying wake.
+- [Swarm Cursor / 粒子群光标](http://127.0.0.1:3000/ai/components/react-bits-swarm-cursor.md): A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons.
+- [Halftone Reveal / 半调网点显现](http://127.0.0.1:3000/ai/components/react-bits-halftone-reveal.md): A halftone print of an image whose dots swell into the real photo under the cursor.
+- [Scroll Expand / 滚动展开媒体](http://127.0.0.1:3000/ai/components/react-bits-scroll-expand.md): A rounded media frame that grows to full bleed as it scrolls through the viewport.
+- [Cursor Grid / 光标网格](http://127.0.0.1:3000/ai/components/react-bits-cursor-grid.md): A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.
+- [Curved Input / 弧形输入框](http://127.0.0.1:3000/ai/components/react-bits-curved-input.md): Arc-bent input bar with text, caret and submit button all following the curve.
+- [Stack / 卡片堆](http://127.0.0.1:3000/ai/components/react-bits-stack.md): Pile of cards you can drag, flick or click through, with thrown cards tucking underneath.
+- [Stepper / 步骤条](http://127.0.0.1:3000/ai/components/react-bits-stepper.md): A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts.
+- [Tilted Card / 倾斜卡片](http://127.0.0.1:3000/ai/components/react-bits-tilted-card.md): A 3D card that tilts toward the cursor, with glare, a soft shadow, floating layers and a flip side.
+- [Staggered Menu / 错落菜单](http://127.0.0.1:3000/ai/components/react-bits-staggered-menu.md): Menu with staggered item animations and smooth transitions on open/close.
+- [Reflective Card / 反光金属卡](http://127.0.0.1:3000/ai/components/react-bits-reflective-card.md): A metal ID card that reflects your camera or a looping video and catches the light as it tilts.
+- [Pattern Waves / 图案波浪](http://127.0.0.1:3000/ai/components/react-bits-pattern-waves.md): A lit halftone surface of dots, lines or glyphs that moves like draped silk.
+- [Micro Slats / 微型百叶](http://127.0.0.1:3000/ai/components/react-bits-micro-slats.md): A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests.
+- [Shape Waves / 形状波浪](http://127.0.0.1:3000/ai/components/react-bits-shape-waves.md): A field of triangles, circles and squares that brighten and grow along rolling waves.
+- [Aero Shards / 玻璃碎片丝带](http://127.0.0.1:3000/ai/components/react-bits-aero-shards.md): Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges.
+- [Ghost Fibers / 幽灵纤维](http://127.0.0.1:3000/ai/components/react-bits-ghost-fibers.md): Layered ribbons of fine glowing fibers that twist, fold and drift through soft depth of field.
+- [Aurora / 极光](http://127.0.0.1:3000/ai/components/react-bits-aurora.md): A soft, calm aurora that flows across the top of the page and drifts toward the cursor.
+- [Balatro / Balatro 颜料漩涡](http://127.0.0.1:3000/ai/components/react-bits-balatro.md): The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools.
+- [Ballpit / 球池](http://127.0.0.1:3000/ai/components/react-bits-ballpit.md): A soft-lit pit of physics balls you can shove with the cursor, grab, throw and blast apart.
+- [Beams / 光泽光束](http://127.0.0.1:3000/ai/components/react-bits-beams.md): Glossy ribbons that ripple in the dark and catch the light, which follows your cursor.
+- [Color Bends / 色彩弯曲](http://127.0.0.1:3000/ai/components/react-bits-color-bends.md): Vibrant color bends with smooth flowing animation.
+- [CRT Warp / CRT 曲面屏](http://127.0.0.1:3000/ai/components/react-bits-crt-warp.md): A blocky plasma glowing on a curved CRT, with real scanlines, a phosphor mask, afterglow and a power-on intro.
+- [Dark Veil / 暗色光纱](http://127.0.0.1:3000/ai/components/react-bits-dark-veil.md): A silky veil of light that drifts in the dark and bends around the cursor.
+- [Dither / 抖动波纹](http://127.0.0.1:3000/ai/components/react-bits-dither.md): Retro dithered waves with Bayer, halftone, line and noise patterns, palettes and cursor trails.
+- [Dot Field / 点阵透镜](http://127.0.0.1:3000/ai/components/react-bits-dot-field.md): A gradient dot field seen through a lens that follows the cursor, magnifying, pinching or swirling the dots.
+- [Dot Grid / 弹性点阵](http://127.0.0.1:3000/ai/components/react-bits-dot-grid.md): A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves.
+- [Faulty Terminal / 故障终端](http://127.0.0.1:3000/ai/components/react-bits-faulty-terminal.md): A flickering CRT terminal of glowing glyphs, with phosphor trails under the cursor and glitches on click.
+- [Galaxy / 星系](http://127.0.0.1:3000/ai/components/react-bits-galaxy.md): Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes.
+- [Gradient Blinds / 渐变百叶窗](http://127.0.0.1:3000/ai/components/react-bits-gradient-blinds.md): Satin gradient blinds lit by a spotlight that follows the cursor, swaying and turning toward the light.
+- [Lightfall / 光雨隧道](http://127.0.0.1:3000/ai/components/react-bits-lightfall.md): Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold.
+- [Flux Lines / 磁通线](http://127.0.0.1:3000/ai/components/react-bits-flux-lines.md): Glowing flux lines tracing a churning magnetic fluid. The cursor magnet reveals and curls them.
+- [Ferrofluid / 磁流体](http://127.0.0.1:3000/ai/components/react-bits-ferrofluid.md): A glossy sea of magnetic fluid where swells of spikes roll in and the cursor raises a crown.
+- [Molten Metal / 熔融金属](http://127.0.0.1:3000/ai/components/react-bits-molten-metal.md): Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click.
+- [Gradient Waves / 渐变波浪](http://127.0.0.1:3000/ai/components/react-bits-gradient-waves.md): Lit satin waves rolling in from a hazy horizon, with a light that follows the cursor and swells on click.
+- [Web Threads / 光网丝线](http://127.0.0.1:3000/ai/components/react-bits-web-threads.md): Glowing threads woven through luminous pinch points that light up under the cursor and carry light on click.
+- [Topography / 等高线地形](http://127.0.0.1:3000/ai/components/react-bits-topography.md): A 3D landscape drawn in glowing contour lines that rises under the cursor, with light pulses on click.
+- [Light Tunnel / 光纤隧道](http://127.0.0.1:3000/ai/components/react-bits-light-tunnel.md): A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor.
+- [Sliced Waves / 切片光波](http://127.0.0.1:3000/ai/components/react-bits-sliced-waves.md): Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor.
+- [Acid Squares / 酸性方块](http://127.0.0.1:3000/ai/components/react-bits-acid-squares.md): A rolling field of glossy squares that ripples under two drifting colored lights.
+- [Scanner / 扫描仪](http://127.0.0.1:3000/ai/components/react-bits-scanner.md): Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings.
+- [Line Spiral / 螺旋光线](http://127.0.0.1:3000/ai/components/react-bits-line-spiral.md): Glowing lines that spiral down an endless 3D tunnel, brighten around the cursor and send a wave of light on click.
+- [Heatwave / 热浪](http://127.0.0.1:3000/ai/components/react-bits-heatwave.md): Arcs of heat that rise from a single point, warm up around the cursor and send a heat wave out on click.
+- [Neon Glyphs / 霓虹字符场](http://127.0.0.1:3000/ai/components/react-bits-neon-glyphs.md): A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade.
+- [Holo Mosaic / 全息马赛克](http://127.0.0.1:3000/ai/components/react-bits-holo-mosaic.md): Holographic tiles that split light into sweeping color as it moves, with glitter, a flip-in intro and click waves.
+- [Gradient ASCII / 渐变 ASCII](http://127.0.0.1:3000/ai/components/react-bits-gradient-ascii.md): Soft gradient glows drawn in ASCII characters that scramble under the cursor.
+- [Grainient / 颗粒渐变](http://127.0.0.1:3000/ai/components/react-bits-grainient.md): Flowing grainy gradients you can stir with the cursor.
+- [Grid Scan / 网格扫描](http://127.0.0.1:3000/ai/components/react-bits-grid-scan.md): A 3D grid room swept by a scanning light that follows your view.
+- [Grid Distortion / 网格扭曲](http://127.0.0.1:3000/ai/components/react-bits-grid-distortion.md): Image background that breaks into a grid of blocks under the cursor and settles back into place.
+- [Grid Motion / 网格运动](http://127.0.0.1:3000/ai/components/react-bits-grid-motion.md): A tilted wall of drifting tiles that slides with the pointer and lights up where it rests.
+- [Hyperspeed / 超光速公路](http://127.0.0.1:3000/ai/components/react-bits-hyperspeed.md): Night highway of glowing light trails on a winding road that warps into hyperspace while you hold.
+- [Iridescence / 虹彩液面](http://127.0.0.1:3000/ai/components/react-bits-iridescence.md): Liquid iridescent surface with shifting folds that you can stir with the cursor.
+- [Letter Glitch / 字母故障](http://127.0.0.1:3000/ai/components/react-bits-letter-glitch.md): A calm field of letters that flicker, scramble and glitch in color, stirred by the cursor and torn by clicks.
+- [Light Rays / 体积光](http://127.0.0.1:3000/ai/components/react-bits-light-rays.md): Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow.
+- [Lightning / 闪电](http://127.0.0.1:3000/ai/components/react-bits-lightning.md): Crackling, branching lightning that bends toward the cursor and strikes wherever you click.
+- [Line Waves / 线条波浪](http://127.0.0.1:3000/ai/components/react-bits-line-waves.md): Fine lines that flow in silky waves while a band of light drifts through them.
+- [Evil Eye / 邪眼](http://127.0.0.1:3000/ai/components/react-bits-evil-eye.md): Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow.
+- [Radar / 雷达](http://127.0.0.1:3000/ai/components/react-bits-radar.md): A radar scope whose sweep leaves a phosphor afterglow and picks up moving contacts.
+- [Soft Aurora / 柔和极光](http://127.0.0.1:3000/ai/components/react-bits-soft-aurora.md): Soft aurora borealis shader with 3D Perlin noise and cosine gradient palettes.
+- [Magic Rings / 魔法光环](http://127.0.0.1:3000/ai/components/react-bits-magic-rings.md): Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click.
+- [Liquid Chrome / 液态镀铬](http://127.0.0.1:3000/ai/components/react-bits-liquid-chrome.md): Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves.
+- [Orb / 光环球](http://127.0.0.1:3000/ai/components/react-bits-orb.md): A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor.
+- [Particles / 粒子](http://127.0.0.1:3000/ai/components/react-bits-particles.md): A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction.
+- [Pixel Blast / 像素云](http://127.0.0.1:3000/ai/components/react-bits-pixel-blast.md): Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor.
+- [Plasma / 等离子](http://127.0.0.1:3000/ai/components/react-bits-plasma.md): Folds of satin light twisting slowly through the dark, turning to follow the cursor.
+- [Plasma Wave / 等离子波](http://127.0.0.1:3000/ai/components/react-bits-plasma-wave.md): Two ribbons of plasma curling through each other, with soft glow and white-hot cores.
+- [Prism / 棱镜](http://127.0.0.1:3000/ai/components/react-bits-prism.md): Rotating prism of glowing spectral light with configurable shape, colors and motion.
+- [Prismatic Burst / 棱彩光爆](http://127.0.0.1:3000/ai/components/react-bits-prismatic-burst.md): A burst of prismatic light rays that leans toward the cursor and sends a wave of light outward on click.
+- [Ripple Grid / 涟漪网格](http://127.0.0.1:3000/ai/components/react-bits-ripple-grid.md): A crisp grid that ripples like water, bending and lighting up as waves pass through it.
+- [Silk / 丝绸](http://127.0.0.1:3000/ai/components/react-bits-silk.md): Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.
+- [Side Rays / 侧光](http://127.0.0.1:3000/ai/components/react-bits-side-rays.md): Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.
+- [Shape Grid / 形状网格](http://127.0.0.1:3000/ai/components/react-bits-shape-grid.md): A drifting grid of shapes that lights up under the cursor, with perspective tilt and rainbow trails.
+- [Threads / 丝线](http://127.0.0.1:3000/ai/components/react-bits-threads.md): Flowing threads that fray apart and part around the cursor, from fine silk to contour lines.
+- [Waves / 波浪线](http://127.0.0.1:3000/ai/components/react-bits-waves.md): Dense flowing lines that sway like silk, bend around the cursor and spring back into place.
+- [Magnet Lines / 磁力线](http://127.0.0.1:3000/ai/components/react-bits-magnet-lines.md): A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click.
+- [Liquid Ether / 液态以太](http://127.0.0.1:3000/ai/components/react-bits-liquid-ether.md): A glowing liquid that swirls under the cursor, colored by how fast it flows.
+- [Floating Lines / 漂浮线条](http://127.0.0.1:3000/ai/components/react-bits-floating-lines.md): Ribbons of fine glowing lines that drift in waves, part around the cursor and curl when clicked.
+- [Light Pillar / 光柱](http://127.0.0.1:3000/ai/components/react-bits-light-pillar.md): A swirling pillar of light that ignites on load, leans toward the cursor and surges on click.
+- [Pixel Snow / 像素雪](http://127.0.0.1:3000/ai/components/react-bits-pixel-snow.md): Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor.
+- [Signal Orb / 语音信号球](http://127.0.0.1:3000/ai/components/react-bits-signal-orb.md): A voice indicator with drifting clouds that swirl while thinking and rise with speech. Connect an audio level or use the built-in rhythm.
+- [Agent Relay / 智能体转派](http://127.0.0.1:3000/ai/components/react-bits-agent-relay.md): A routing diagram for handing work to a specialist. Select an agent to send a pulse along its path.
+- [Rewrite Diff / 改写差异](http://127.0.0.1:3000/ai/components/react-bits-rewrite-diff.md): Review an AI rewrite word by word, accept or reject the changes and undo a decision.
+- [Context Meter / 上下文用量表](http://127.0.0.1:3000/ai/components/react-bits-context-meter.md): Explore how a conversation uses its token budget with an interactive context breakdown.
+- [Source Stack / 来源堆叠](http://127.0.0.1:3000/ai/components/react-bits-source-stack.md): A compact stack of citations that opens into source previews and links.
+- [Agent Gate / 智能体授权](http://127.0.0.1:3000/ai/components/react-bits-agent-gate.md): Review an agent’s request, choose its scope and allow or deny the action.
+- [Ghost Complete / 幽灵补全](http://127.0.0.1:3000/ai/components/react-bits-ghost-complete.md): A reply composer with inline suggestions. Accept the next word or finish the draft with Tab.
+- [Mention Deck / 提及选择器](http://127.0.0.1:3000/ai/components/react-bits-mention-deck.md): An inline mention picker for adding people, files and agents to a prompt.
+- [Focus Lens / 放大镜](http://127.0.0.1:3000/ai/components/react-bits-focus-lens.md): Inspect fine detail with a movable magnifier that bends the image near its rim.
+- [Activity Ribbon / 活动折线图](http://127.0.0.1:3000/ai/components/react-bits-activity-ribbon.md): Scrub a line chart to read the value at each timestamp and compare it with the previous sample.
+- [Trim Range / 音频裁剪](http://127.0.0.1:3000/ai/components/react-bits-trim-range.md): Trim a waveform, slide the selection, then cue and play the cut.
+- [Chapter Rail / 章节进度条](http://127.0.0.1:3000/ai/components/react-bits-chapter-rail.md): A chapter timeline with thumbnail previews that follow the playhead as you scrub.
+- [Time Wheel / 时间滚轮](http://127.0.0.1:3000/ai/components/react-bits-time-wheel.md): An inertial time picker with independently scrolling wheels and snap-to-row selection.
+- [Pin Cluster / 地图标记聚合](http://127.0.0.1:3000/ai/components/react-bits-pin-cluster.md): Explore a group of map pins and select a location to see its details.
+- [Key Reveal / 密钥显示](http://127.0.0.1:3000/ai/components/react-bits-key-reveal.md): A masked value with a character-by-character reveal and a copy action.
+- [Fold Send / 折纸发送按钮](http://127.0.0.1:3000/ai/components/react-bits-fold-send.md): A send button that folds a paper plane, takes off on success and offers a retry if delivery fails.
+- [Squish Switch / 挤压开关](http://127.0.0.1:3000/ai/components/react-bits-squish-switch.md): Switch whose thumb stretches with speed and squashes against the end when you flick it.
+- [Hold Button / 长按确认按钮](http://127.0.0.1:3000/ai/components/react-bits-hold-button.md): Hold-to-confirm button whose liquid fill rises while pressed and snaps back if you let go.
+- [Peek Rating / 波浪星级评分](http://127.0.0.1:3000/ai/components/react-bits-peek-rating.md): Star rating that lifts a wave of stars up to the pointer, then commits with a pop on click.
+- [Spring Check / 弹性复选框](http://127.0.0.1:3000/ai/components/react-bits-spring-check.md): Checkbox row where one spring fills the box, draws the tick and strikes through the label.
+- [Pulse Heart / 脉冲爱心](http://127.0.0.1:3000/ai/components/react-bits-pulse-heart.md): Like button that contracts to a dot, flips colour and pulses back as the count ticks over.
+- [Rubber Segment / 橡皮分段控件](http://127.0.0.1:3000/ai/components/react-bits-rubber-segment.md): Segmented control whose rubber thumb stretches across the gap and squashes into place.
+- [Slide Commit / 滑动确认](http://127.0.0.1:3000/ai/components/react-bits-slide-commit.md): Slide-to-confirm handle that spins while your action runs and unfurls into a done pill.
+- [Warm Tooltip / 预热提示](http://127.0.0.1:3000/ai/components/react-bits-warm-tooltip.md): Tooltip group where the first label waits, then its siblings open instantly while warm.
+- [Fuse Button / 引线撤销按钮](http://127.0.0.1:3000/ai/components/react-bits-fuse-button.md): Action button whose done state carries an undo on a burning fuse.
+- [Scrub Field / 拖动数值框](http://127.0.0.1:3000/ai/components/react-bits-scrub-field.md): Number chip you drag to scrub, with rubber-band limits and click to type.
+- [Lattice Loader / 点阵加载状态](http://127.0.0.1:3000/ai/components/react-bits-lattice-loader.md): Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch.
+- [Dodge Field / 躲避区域](http://127.0.0.1:3000/ai/components/react-bits-dodge-field.md): Wrapper that makes any child dodge the pointer until it relents and glides home.
+- [Code Slots / 验证码输入](http://127.0.0.1:3000/ai/components/react-bits-code-slots.md): One-time code input whose digits spring into their slots, with paste and SMS autofill.
+- [Wake Slider / 尾迹滑块](http://127.0.0.1:3000/ai/components/react-bits-wake-slider.md): Thumbless range slider of thin bars where drag speed raises a wake behind the handle.
+- [Comet Dial / 彗星旋钮](http://127.0.0.1:3000/ai/components/react-bits-comet-dial.md): Tick-ring dial you flick by angle, with a comet that streaks behind the lit head.
+- [Jelly Radio / 果冻单选](http://127.0.0.1:3000/ai/components/react-bits-jelly-radio.md): Radio group of chips where the chosen one swells and barges its neighbours outward.
+- [Swipe Row / 滑动列表行](http://127.0.0.1:3000/ai/components/react-bits-swipe-row.md): List row that swipes open to reveal actions and deletes on a full swipe.
+- [Glide Select / 滑动选择器](http://127.0.0.1:3000/ai/components/react-bits-glide-select.md): Select chip whose menu pops from its corner and whose highlight glides between rows.
+- [Status Mark / 任务状态标记](http://127.0.0.1:3000/ai/components/react-bits-status-mark.md): Agent task status glyph that morphs from an idle ring to a progress arc, then a check.
+- [Call Chip / 工具调用标签](http://127.0.0.1:3000/ai/components/react-bits-call-chip.md): Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.
+- [Bell Toggle / 铃铛开关](http://127.0.0.1:3000/ai/components/react-bits-bell-toggle.md): Pill toggle where a press rings the bell, crossfades the label and unfurls the pill.
+- [Sling Button / 弹弓发送按钮](http://127.0.0.1:3000/ai/components/react-bits-sling-button.md): Send button you pull back like a slingshot and release to fire.
+- [Swipe Toast / 滑动关闭通知](http://127.0.0.1:3000/ai/components/react-bits-swipe-toast.md): Toast that swipes down to dismiss and burns a thin fuse for its remaining time.
+- [Prompt Bar / 提示输入栏](http://127.0.0.1:3000/ai/components/react-bits-prompt-bar.md): Chat composer with @ sources, / commands, a model picker, dictation and attachments.
+- [Slosh Gauge / 液位计](http://127.0.0.1:3000/ai/components/react-bits-slosh-gauge.md): A vertical level meter with a calibrated scale and a liquid surface that settles as you drag.
+- [Voice Pill / 语音录制胶囊](http://127.0.0.1:3000/ai/components/react-bits-voice-pill.md): Mic button that swells into a capsule of live equalizer bars and a timer while recording.
+- [Thought Line / 思考过程行](http://127.0.0.1:3000/ai/components/react-bits-thought-line.md): Reasoning trace header with a live clock that folds its steps into one line when done.
+- [Refine Frame / 生成过程画框](http://127.0.0.1:3000/ai/components/react-bits-refine-frame.md): Media frame that steps an image through generation stages without any layout shift.
+- [Folder Float / 漂浮文件夹](http://127.0.0.1:3000/ai/components/react-bits-folder-float.md): Folder whose notes spring out into a floating cloud when it opens on hover or press.
+- [Branched Menu / 分支菜单](http://127.0.0.1:3000/ai/components/react-bits-branched-menu.md): Collapsible menu that branches each section from a trunk and traces a line to your pick.
+- [Flip Card / 翻转卡片](http://127.0.0.1:3000/ai/components/react-bits-flip-card.md): Two-faced card that flips in 3D on a click, drag or flick and settles on a spring.
+- [Tear Ticket / 撕票](http://127.0.0.1:3000/ai/components/react-bits-tear-ticket.md): Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away.
+- [Paper Crumple / 揉纸](http://127.0.0.1:3000/ai/components/react-bits-paper-crumple.md): An image that crumples into a textured 3D sheet while you hold and drag it.
+- [Shredder / 碎纸机](http://127.0.0.1:3000/ai/components/react-bits-shredder.md): A list with a paper shredder at the bottom that cuts dragged rows into curling strips.
+- [Flying Button / 火箭按钮](http://127.0.0.1:3000/ai/components/react-bits-flying-button.md): Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud.
+- [ASCII Object / ASCII 物体](http://127.0.0.1:3000/ai/components/ascii-object.md): Any GLB/glTF model, SVG, or image floating in a studio scene, redrawn as shape-matched ASCII characters.
+- [Asciify / 字符透镜](http://127.0.0.1:3000/ai/components/asciify.md): A soft lens that follows your cursor and redraws the live HTML beneath it as ascii characters.
+- [Frost / 冰霜](http://127.0.0.1:3000/ai/components/frost.md): A frozen pane of ice over your live HTML that melts under the cursor and refreezes.
+- [Glass / 玻璃透镜](http://127.0.0.1:3000/ai/components/glass.md): A cursor-following glass lens that refracts your live HTML and zooms in on targets like a crystal ball.
+- [Glass Object / 玻璃物体](http://127.0.0.1:3000/ai/components/glass-object.md): Turns any 3D model, SVG, or image into floating liquid glass with real refraction, dispersion, and frost.
+- [Glyph Rain / 字符雨](http://127.0.0.1:3000/ai/components/glyph-rain.md): Falling glyph streams that light up your live HTML, with drop heads that surge where your cursor cuts through.
+- [Particle Object / 粒子物体](http://127.0.0.1:3000/ai/components/particle-object.md): Rebuilds any 3D model, SVG, or image as particles that scatter around the cursor and spring back into shape.
+- [Particle Scroll / 粒子滚动](http://127.0.0.1:3000/ai/components/particle-scroll.md): Dissolves your live HTML below a chosen line into fine sand particles that reassemble on scroll.
+- [Liquid Object / 流体物体](http://127.0.0.1:3000/ai/components/liquid-object.md): Drags any 3D model, SVG, or image through invisible liquid that swirls under the cursor and splits the light into color.
+
+## Use with an AI assistant
+
+Read the compact task index, match the user's actual UI task, compare a few candidates, then fetch only their detailPath. Explain relevance and caveats. Use the project's real framework and existing design system. Do not force unrelated decorative effects.
+
+## Provenance and distribution
+
+Preserve source notices and design attribution. Availability from this collection is not a claim that all designs and third-party code were authored by Moses Design Studio.

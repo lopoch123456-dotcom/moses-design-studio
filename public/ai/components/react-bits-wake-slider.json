@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-wake-slider",
+  "name": {
+    "en": "Wake Slider",
+    "zh": "尾迹滑块"
+  },
+  "description": {
+    "en": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+    "zh": "由细条组成、没有滑块头的范围滑块，拖动速度会在手柄后掀起尾迹。"
+  },
+  "keywords": "React Bits David Haz Wake Slider WakeSlider 尾迹滑块 React Bits · 微交互 motion",
+  "docsPath": "/docs/animations/react-bits-wake-slider",
+  "detailPath": "/ai/components/react-bits-wake-slider.json",
+  "markdownPath": "/ai/components/react-bits-wake-slider.md",
+  "previewPath": "/assets/components/react-bits-wake-slider.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "尾迹滑块",
+      "由细条组成、没有滑块头的范围滑块，拖动速度会在手柄后掀起尾迹。",
+      "Thumbless range slider of thin bars where drag speed raises a wake behind the handle."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Wake",
+      "Slider",
+      "WakeSlider",
+      "尾迹滑块",
+      "·",
+      "微交互",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/wake-slider",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/WakeSlider",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-wake-slider/react.json",
+      "component": "WakeSlider",
+      "dependencies": [
+        "motion"
+      ],
+      "usage": "import WakeSlider from './WakeSlider';\n\n<div style={{ width: 320 }}>\n  <WakeSlider\n    defaultValue={50}\n    min={0}\n    max={100}\n    step={1}\n    bars={32}\n    height={56}\n    restHeight={12}\n    gap={4}\n    fillColor=\"#f5f5f5\"\n    trackColor=\"#27272a\"\n    sensitivity={1}\n    reach={6}\n    skew={0.6}\n    glide={0.3}\n    smoothing={100}\n    showValue\n    onChange={value => console.log('value', value)}\n  />\n</div>",
+      "files": [
+        "WakeSlider.jsx",
+        "WakeSlider.css",
+        "typescript/WakeSlider.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

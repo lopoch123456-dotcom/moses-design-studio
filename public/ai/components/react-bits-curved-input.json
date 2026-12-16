@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-curved-input",
+  "name": {
+    "en": "Curved Input",
+    "zh": "弧形输入框"
+  },
+  "description": {
+    "en": "Arc-bent input bar with text, caret and submit button all following the curve.",
+    "zh": "弯成弧形的输入栏，文字、光标和提交按钮都沿曲线排布。"
+  },
+  "keywords": "React Bits David Haz Curved Input CurvedInput 弧形输入框 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-curved-input",
+  "detailPath": "/ai/components/react-bits-curved-input.json",
+  "markdownPath": "/ai/components/react-bits-curved-input.md",
+  "previewPath": "/assets/components/react-bits-curved-input.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "弧形输入框",
+      "弯成弧形的输入栏，文字、光标和提交按钮都沿曲线排布。",
+      "Arc-bent input bar with text, caret and submit button all following the curve."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Curved",
+      "Input",
+      "CurvedInput",
+      "弧形输入框",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/curved-input",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/CurvedInput",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-curved-input/react.json",
+      "component": "CurvedInput",
+      "dependencies": [],
+      "usage": "import CurvedInput from './CurvedInput'\n\n<CurvedInput\n  placeholder=\"david@reactbits.dev\"\n  buttonText=\"Get Started\"\n  theme=\"dark\"\n  bend={28}\n  height={64}\n  width={450}\n  onSubmit={value => console.log(value)}\n/>\n\n// Light preset, flat, no button\n<CurvedInput\n  theme=\"light\"\n  bend={0}\n  showButton={false}\n  showIcon={false}\n  placeholder=\"Search components...\"\n  type=\"text\"\n/>",
+      "files": [
+        "CurvedInput.jsx",
+        "CurvedInput.css",
+        "typescript/CurvedInput.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

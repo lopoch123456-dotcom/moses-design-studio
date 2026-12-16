@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-image-trail",
+  "name": {
+    "en": "Image Trail",
+    "zh": "图片拖尾"
+  },
+  "description": {
+    "en": "Cursor-based image trail with several built-in variants.",
+    "zh": "跟随指针的图片拖尾，内置多种变体。"
+  },
+  "keywords": "React Bits David Haz Image Trail ImageTrail 图片拖尾 React Bits · 动画 gsap",
+  "docsPath": "/docs/animations/react-bits-image-trail",
+  "detailPath": "/ai/components/react-bits-image-trail.json",
+  "markdownPath": "/ai/components/react-bits-image-trail.md",
+  "previewPath": "/assets/components/react-bits-image-trail.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "图片拖尾",
+      "跟随指针的图片拖尾，内置多种变体。",
+      "Cursor-based image trail with several built-in variants."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Image",
+      "Trail",
+      "ImageTrail",
+      "图片拖尾",
+      "·",
+      "动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/image-trail",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/ImageTrail",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-image-trail/react.json",
+      "component": "ImageTrail",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import ImageTrail from './ImageTrail';\n\n<div style={{ height: '500px', position: 'relative', overflow: 'hidden' }}>\n  <ImageTrail\n    items={[\n      'https://picsum.photos/id/287/300/300',\n      'https://picsum.photos/id/1001/300/300',\n      'https://picsum.photos/id/1025/300/300',\n      'https://picsum.photos/id/1026/300/300',\n      'https://picsum.photos/id/1027/300/300',\n      'https://picsum.photos/id/1028/300/300',\n      'https://picsum.photos/id/1029/300/300',\n      'https://picsum.photos/id/1030/300/300'\n    ]}\n    size={190}\n    threshold={80}\n    appearScale={0}\n    zoom={2.4}\n    flash={0.6}\n  />\n</div>",
+      "files": [
+        "ImageTrail.jsx",
+        "ImageTrail.css",
+        "typescript/ImageTrail.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

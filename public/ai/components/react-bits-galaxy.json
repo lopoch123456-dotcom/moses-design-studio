@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-galaxy",
+  "name": {
+    "en": "Galaxy",
+    "zh": "星系"
+  },
+  "description": {
+    "en": "Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes.",
+    "zh": "穿越闪烁星空的无尽飞行，带曲速跳跃、指针排斥和星色调色板。"
+  },
+  "keywords": "React Bits David Haz Galaxy Galaxy 星系 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-galaxy",
+  "detailPath": "/ai/components/react-bits-galaxy.json",
+  "markdownPath": "/ai/components/react-bits-galaxy.md",
+  "previewPath": "/assets/components/react-bits-galaxy.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "星系",
+      "穿越闪烁星空的无尽飞行，带曲速跳跃、指针排斥和星色调色板。",
+      "Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Galaxy",
+      "星系",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/galaxy",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Galaxy",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-galaxy/react.json",
+      "component": "Galaxy",
+      "dependencies": [],
+      "usage": "import Galaxy from './Galaxy';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Galaxy\n    density={1}\n    glowIntensity={0.3}\n    flareIntensity={1}\n    starSpeed={0.5}\n    mouseRepulsion\n    clickWarp\n  />\n</div>",
+      "files": [
+        "Galaxy.jsx",
+        "Galaxy.css",
+        "typescript/Galaxy.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

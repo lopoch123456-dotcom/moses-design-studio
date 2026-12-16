@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-lattice-loader",
+  "name": {
+    "en": "Lattice Loader",
+    "zh": "点阵加载状态"
+  },
+  "description": {
+    "en": "Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch.",
+    "zh": "智能体状态行，点阵单元以波浪亮起，旁边有实时计时。"
+  },
+  "keywords": "React Bits David Haz Lattice Loader LatticeLoader 点阵加载状态 React Bits · 微交互",
+  "docsPath": "/docs/animations/react-bits-lattice-loader",
+  "detailPath": "/ai/components/react-bits-lattice-loader.json",
+  "markdownPath": "/ai/components/react-bits-lattice-loader.md",
+  "previewPath": "/assets/components/react-bits-lattice-loader.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "点阵加载状态",
+      "智能体状态行，点阵单元以波浪亮起，旁边有实时计时。",
+      "Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Lattice",
+      "Loader",
+      "LatticeLoader",
+      "点阵加载状态",
+      "·",
+      "微交互"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/lattice-loader",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/LatticeLoader",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-lattice-loader/react.json",
+      "component": "LatticeLoader",
+      "dependencies": [],
+      "usage": "import LatticeLoader from './LatticeLoader';\n\n<LatticeLoader\n  status={isDone ? 'done' : 'working'}\n  label=\"Thinking\"\n  doneLabel=\"Done in\"\n  errorLabel=\"Failed after\"\n  pattern=\"orbit\"\n  grid={3}\n  shape=\"round\"\n  doneColor=\"#22c55e\"\n  errorColor=\"#ef4444\"\n  cellSize={6}\n  gap={2}\n  fontSize={14}\n  step={90}\n  idleOpacity={0.15}\n  glow={false}\n  glowColor=\"\"\n  showTimer\n/>",
+      "files": [
+        "LatticeLoader.jsx",
+        "LatticeLoader.css",
+        "typescript/LatticeLoader.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

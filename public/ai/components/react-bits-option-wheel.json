@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-option-wheel",
+  "name": {
+    "en": "Option Wheel",
+    "zh": "选项滚轮"
+  },
+  "description": {
+    "en": "Curved option picker that spins with scroll, drag or arrow keys, tilting items away.",
+    "zh": "弧形选项选择器，可滚动、拖动或用方向键旋转，项目向远处倾斜。"
+  },
+  "keywords": "React Bits David Haz Option Wheel OptionWheel 选项滚轮 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-option-wheel",
+  "detailPath": "/ai/components/react-bits-option-wheel.json",
+  "markdownPath": "/ai/components/react-bits-option-wheel.md",
+  "previewPath": "/assets/components/react-bits-option-wheel.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "选项滚轮",
+      "弧形选项选择器，可滚动、拖动或用方向键旋转，项目向远处倾斜。",
+      "Curved option picker that spins with scroll, drag or arrow keys, tilting items away."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Option",
+      "Wheel",
+      "OptionWheel",
+      "选项滚轮",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/option-wheel",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/OptionWheel",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-option-wheel/react.json",
+      "component": "OptionWheel",
+      "dependencies": [],
+      "usage": "import OptionWheel from './OptionWheel';\n\n<OptionWheel\n  items={['Ambient', 'House', 'Techno', 'Jazz', 'Lo-Fi', 'Synthwave']}\n  defaultSelected={2}\n  textColor=\"#a6a6a6\"\n  activeColor=\"#ffffff\"\n  side=\"left\"\n  fontSize={3}\n  spacing={1.4}\n  curve={1}\n  tilt={6}\n  blur={2}\n  fade={0.25}\n  smoothing={200}\n  inset={80}\n  loop={false}\n  draggable\n  soundUrl=\"/sounds/click-soft.mp3\"\n  soundVolume={0.5}\n  onChange={(index, item) => console.log(index, item)}\n/>",
+      "files": [
+        "OptionWheel.jsx",
+        "OptionWheel.css",
+        "typescript/OptionWheel.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

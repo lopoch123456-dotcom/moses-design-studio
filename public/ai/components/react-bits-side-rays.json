@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-side-rays",
+  "name": {
+    "en": "Side Rays",
+    "zh": "侧光"
+  },
+  "description": {
+    "en": "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+    "zh": "光束从角落或侧边扇形射入，缓慢闪烁并倾向指针。"
+  },
+  "keywords": "React Bits David Haz Side Rays SideRays 侧光 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-side-rays",
+  "detailPath": "/ai/components/react-bits-side-rays.json",
+  "markdownPath": "/ai/components/react-bits-side-rays.md",
+  "previewPath": "/assets/components/react-bits-side-rays.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "侧光",
+      "光束从角落或侧边扇形射入，缓慢闪烁并倾向指针。",
+      "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Side",
+      "Rays",
+      "SideRays",
+      "侧光",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/side-rays",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/SideRays",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-side-rays/react.json",
+      "component": "SideRays",
+      "dependencies": [],
+      "usage": "import SideRays from './SideRays';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <SideRays\n    rayColor1=\"#FFC46B\"\n    rayColor2=\"#96c8ff\"\n    origin=\"top-right\"\n    speed={2.5}\n    intensity={2}\n    spread={2}\n    density={5}\n    followMouse={true}\n  />\n</div>",
+      "files": [
+        "SideRays.jsx",
+        "SideRays.css",
+        "typescript/SideRays.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

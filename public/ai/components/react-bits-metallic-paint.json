@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-metallic-paint",
+  "name": {
+    "en": "Metallic Paint",
+    "zh": "液态金属涂层"
+  },
+  "description": {
+    "en": "Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader.",
+    "zh": "液态镀铬在标志或文字上流动，改编自 Paper 的 Liquid Metal 着色器。"
+  },
+  "keywords": "React Bits David Haz Metallic Paint MetallicPaint 液态金属涂层 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-metallic-paint",
+  "detailPath": "/ai/components/react-bits-metallic-paint.json",
+  "markdownPath": "/ai/components/react-bits-metallic-paint.md",
+  "previewPath": "/assets/components/react-bits-metallic-paint.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "液态金属涂层",
+      "液态镀铬在标志或文字上流动，改编自 Paper 的 Liquid Metal 着色器。",
+      "Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Metallic",
+      "Paint",
+      "MetallicPaint",
+      "液态金属涂层",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/metallic-paint",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/MetallicPaint",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-metallic-paint/react.json",
+      "component": "MetallicPaint",
+      "dependencies": [],
+      "usage": "import MetallicPaint from './MetallicPaint';\nimport logo from './logo.svg';\n\n<div style={{ width: '100%', height: 500 }}>\n  <MetallicPaint imageSrc={logo} />\n</div>\n\n<div style={{ width: '100%', height: 300 }}>\n  <MetallicPaint text=\"Liquid\" color=\"#f2c46b\" edgeBend={0.9} />\n</div>",
+      "files": [
+        "MetallicPaint.jsx",
+        "MetallicPaint.css",
+        "typescript/MetallicPaint.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

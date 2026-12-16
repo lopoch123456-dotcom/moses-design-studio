@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-folder-float",
+  "name": {
+    "en": "Folder Float",
+    "zh": "漂浮文件夹"
+  },
+  "description": {
+    "en": "Folder whose notes spring out into a floating cloud when it opens on hover or press.",
+    "zh": "悬停或按下打开时，便签弹出成漂浮云团的文件夹。"
+  },
+  "keywords": "React Bits David Haz Folder Float FolderFloat 漂浮文件夹 React Bits · 微交互 matter-js",
+  "docsPath": "/docs/animations/react-bits-folder-float",
+  "detailPath": "/ai/components/react-bits-folder-float.json",
+  "markdownPath": "/ai/components/react-bits-folder-float.md",
+  "previewPath": "/assets/components/react-bits-folder-float.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "漂浮文件夹",
+      "悬停或按下打开时，便签弹出成漂浮云团的文件夹。",
+      "Folder whose notes spring out into a floating cloud when it opens on hover or press."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Folder",
+      "Float",
+      "FolderFloat",
+      "漂浮文件夹",
+      "·",
+      "微交互",
+      "matter-js"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/folder-float",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/FolderFloat",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-folder-float/react.json",
+      "component": "FolderFloat",
+      "dependencies": [
+        "matter-js"
+      ],
+      "usage": "import FolderFloat from './FolderFloat';\n\n<FolderFloat\n  items={['Try a warmer palette', 'Tighten the spacing', 'Logo feels small', 'Love the new hero']}\n  label=\"Design feedback\"\n  sublabel=\"4 notes\"\n  trigger=\"hover\"\n  closeOnSelect\n  physics\n  drift={0.5}\n  onSelect={(value, index) => console.log(value, index)}\n  folderColor=\"#303034\"\n  frontColor=\"#414145\"\n  paperColor=\"#f5f5f5\"\n  itemColor=\"#f5f5f5\"\n  itemTextColor=\"#18181b\"\n  labelColor=\"#f5f5f5\"\n  width={200}\n  height={148}\n  radius={14}\n  spread={180}\n  lift={26}\n  tilt={8}\n  flapAngle={34}\n  restAngle={16}\n  openDuration={520}\n  stagger={45}\n  bounce={0.3}\n/>",
+      "files": [
+        "FolderFloat.jsx",
+        "FolderFloat.css",
+        "typescript/FolderFloat.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

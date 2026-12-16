@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-circular-carousel",
+  "name": {
+    "en": "Circular Carousel",
+    "zh": "环形轮播"
+  },
+  "description": {
+    "en": "A 3D ring of images with bendable cards, momentum drag, snapping and click to focus.",
+    "zh": "三维图片环，卡片可弯曲，支持惯性拖动、吸附和点击聚焦。"
+  },
+  "keywords": "React Bits David Haz Circular Carousel CircularCarousel 环形轮播 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-circular-carousel",
+  "detailPath": "/ai/components/react-bits-circular-carousel.json",
+  "markdownPath": "/ai/components/react-bits-circular-carousel.md",
+  "previewPath": "/assets/components/react-bits-circular-carousel.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "环形轮播",
+      "三维图片环，卡片可弯曲，支持惯性拖动、吸附和点击聚焦。",
+      "A 3D ring of images with bendable cards, momentum drag, snapping and click to focus."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Circular",
+      "Carousel",
+      "CircularCarousel",
+      "环形轮播",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/circular-carousel",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/CircularCarousel",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-circular-carousel/react.json",
+      "component": "CircularCarousel",
+      "dependencies": [],
+      "usage": "import CircularCarousel from './CircularCarousel';\n\nconst items = [\n  { src: '/images/valley.jpg', alt: 'Mist drifting through a valley', title: 'Valley', subtitle: 'Landscape' },\n  { src: '/images/portrait.jpg', alt: 'A studio portrait', title: 'Portrait', subtitle: 'Studio' },\n  { src: '/images/towers.jpg', alt: 'Glass towers from street level', title: 'Towers', subtitle: 'Architecture' }\n];\n\n<div style={{ width: '100%', height: '560px', position: 'relative' }}>\n  <CircularCarousel\n    items={items}\n    preset=\"cylinder\"\n    intro=\"rise\"\n    cardWidth={220}\n    aspectRatio={1}\n    speed={14}\n    captions\n  />\n</div>",
+      "files": [
+        "CircularCarousel.jsx",
+        "CircularCarousel.css",
+        "typescript/CircularCarousel.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

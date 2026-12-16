@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-fold-text",
+  "name": {
+    "en": "Fold Text",
+    "zh": "折纸文字"
+  },
+  "description": {
+    "en": "Lines unfold into place like creased paper opening flat.",
+    "zh": "文字逐行展开到位，像折痕纸张被摊平。"
+  },
+  "keywords": "React Bits David Haz Fold Text FoldText 折纸文字 React Bits · 文字动画 gsap",
+  "docsPath": "/docs/animations/react-bits-fold-text",
+  "detailPath": "/ai/components/react-bits-fold-text.json",
+  "markdownPath": "/ai/components/react-bits-fold-text.md",
+  "previewPath": "/assets/components/react-bits-fold-text.png",
+  "discovery": {
+    "category": "text",
+    "useCases": [
+      "折纸文字",
+      "文字逐行展开到位，像折痕纸张被摊平。",
+      "Lines unfold into place like creased paper opening flat."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Fold",
+      "Text",
+      "FoldText",
+      "折纸文字",
+      "·",
+      "文字动画",
+      "gsap"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/text-animations/fold-text",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/TextAnimations/FoldText",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-fold-text/react.json",
+      "component": "FoldText",
+      "dependencies": [
+        "gsap"
+      ],
+      "usage": "import FoldText from './FoldText';\n\n<FoldText\n  text=\"Launch with clarity\"\n  foldStyle=\"paper\"\n  splitBy=\"char\"\n  hinge=\"top\"\n  trigger=\"scroll\"\n  foldAngle={92}\n  duration={0.65}\n  stagger={0.045}\n  staggerFrom=\"start\"\n  ease=\"power3.out\"\n  loopDelay={1.4}\n  hoverRefold={true}\n  refoldRadius={140}\n  refoldAngle={45}\n  perspective={700}\n  creaseShading={0.55}\n  fontSize=\"clamp(3rem, 10vw, 7rem)\"\n  fontWeight={800}\n/>",
+      "files": [
+        "FoldText.jsx",
+        "FoldText.css",
+        "typescript/FoldText.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

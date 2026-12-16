@@ -1,0 +1,89 @@
+{
+  "slug": "react-bits-micro-slats",
+  "name": {
+    "en": "Micro Slats",
+    "zh": "微型百叶"
+  },
+  "description": {
+    "en": "A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests.",
+    "zh": "一面微小板条组成的墙，在透视中化为翻滚的海面，浪尖闪光。"
+  },
+  "keywords": "React Bits David Haz Micro Slats MicroSlats 微型百叶 React Bits · 背景 ogl",
+  "docsPath": "/docs/animations/react-bits-micro-slats",
+  "detailPath": "/ai/components/react-bits-micro-slats.json",
+  "markdownPath": "/ai/components/react-bits-micro-slats.md",
+  "previewPath": "/assets/components/react-bits-micro-slats.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "微型百叶",
+      "一面微小板条组成的墙，在透视中化为翻滚的海面，浪尖闪光。",
+      "A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Micro",
+      "Slats",
+      "MicroSlats",
+      "微型百叶",
+      "·",
+      "背景",
+      "ogl"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/micro-slats",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/MicroSlats",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-micro-slats/react.json",
+      "component": "MicroSlats",
+      "dependencies": [
+        "ogl"
+      ],
+      "usage": "import MicroSlats from './MicroSlats';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <MicroSlats\n    preset=\"swell\"\n    color=\"#A855F7\"\n    glintColor=\"#ffffff\"\n    backgroundColor=\"#000000\"\n    slatWidth={10}\n    slatHeight={25}\n    gap={3}\n    roundness={0.75}\n    interactive\n    cursorStrength={1}\n    cursorSize={40}\n    swirl={0}\n    trail={1.4}\n    lean={0}\n    intro\n  />\n</div>",
+      "files": [
+        "MicroSlats.jsx",
+        "MicroSlats.css",
+        "typescript/MicroSlats.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

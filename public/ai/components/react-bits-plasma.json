@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-plasma",
+  "name": {
+    "en": "Plasma",
+    "zh": "等离子"
+  },
+  "description": {
+    "en": "Folds of satin light twisting slowly through the dark, turning to follow the cursor.",
+    "zh": "缎面光褶在黑暗中缓慢扭转，转向跟随指针。"
+  },
+  "keywords": "React Bits David Haz Plasma Plasma 等离子 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-plasma",
+  "detailPath": "/ai/components/react-bits-plasma.json",
+  "markdownPath": "/ai/components/react-bits-plasma.md",
+  "previewPath": "/assets/components/react-bits-plasma.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "等离子",
+      "缎面光褶在黑暗中缓慢扭转，转向跟随指针。",
+      "Folds of satin light twisting slowly through the dark, turning to follow the cursor."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Plasma",
+      "等离子",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/plasma",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/Plasma",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-plasma/react.json",
+      "component": "Plasma",
+      "dependencies": [],
+      "usage": "import Plasma from './Plasma';\n\n<div style={{ width: '100%', height: '600px', position: 'relative' }}>\n  <Plasma\n    color=\"#a6a3b8\"\n    speed={1}\n    direction=\"forward\"\n    scale={1}\n    twist={1}\n    softness={0.5}\n    shine={1}\n    mouseInteractive={true}\n  />\n</div>",
+      "files": [
+        "Plasma.jsx",
+        "Plasma.css",
+        "typescript/Plasma.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

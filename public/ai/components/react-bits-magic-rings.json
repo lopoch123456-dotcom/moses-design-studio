@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-magic-rings",
+  "name": {
+    "en": "Magic Rings",
+    "zh": "魔法光环"
+  },
+  "description": {
+    "en": "Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click.",
+    "zh": "发光圆环以波浪向外脉动，向指针膨胀，点击时闪亮。"
+  },
+  "keywords": "React Bits David Haz Magic Rings MagicRings 魔法光环 React Bits · 背景",
+  "docsPath": "/docs/animations/react-bits-magic-rings",
+  "detailPath": "/ai/components/react-bits-magic-rings.json",
+  "markdownPath": "/ai/components/react-bits-magic-rings.md",
+  "previewPath": "/assets/components/react-bits-magic-rings.png",
+  "discovery": {
+    "category": "background",
+    "useCases": [
+      "魔法光环",
+      "发光圆环以波浪向外脉动，向指针膨胀，点击时闪亮。",
+      "Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Magic",
+      "Rings",
+      "MagicRings",
+      "魔法光环",
+      "·",
+      "背景"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/backgrounds/magic-rings",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/MagicRings",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-magic-rings/react.json",
+      "component": "MagicRings",
+      "dependencies": [],
+      "usage": "import MagicRings from './MagicRings';\n\n<div style={{ width: '100%', height: '500px', position: 'relative' }}>\n  <MagicRings\n    color=\"#A855F7\"\n    colorTwo=\"#6366F1\"\n    motion=\"pulse\"\n    ringCount={6}\n    speed={1}\n    lineThickness={2}\n    glow={1}\n    hoverScale={1.2}\n    clickBurst={true}\n  />\n</div>",
+      "files": [
+        "MagicRings.jsx",
+        "MagicRings.css",
+        "typescript/MagicRings.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

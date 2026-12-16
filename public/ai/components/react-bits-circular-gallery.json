@@ -1,0 +1,86 @@
+{
+  "slug": "react-bits-circular-gallery",
+  "name": {
+    "en": "Circular Gallery",
+    "zh": "弧形图集"
+  },
+  "description": {
+    "en": "A curved image gallery you can drag, scroll or tab through, with cards that open to the full image.",
+    "zh": "弯曲排列的图集，可拖动、滚动或按 Tab 浏览，卡片可打开查看完整图片。"
+  },
+  "keywords": "React Bits David Haz Circular Gallery CircularGallery 弧形图集 React Bits · 组件",
+  "docsPath": "/docs/animations/react-bits-circular-gallery",
+  "detailPath": "/ai/components/react-bits-circular-gallery.json",
+  "markdownPath": "/ai/components/react-bits-circular-gallery.md",
+  "previewPath": "/assets/components/react-bits-circular-gallery.png",
+  "discovery": {
+    "category": "cards",
+    "useCases": [
+      "弧形图集",
+      "弯曲排列的图集，可拖动、滚动或按 Tab 浏览，卡片可打开查看完整图片。",
+      "A curved image gallery you can drag, scroll or tab through, with cards that open to the full image."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Circular",
+      "Gallery",
+      "CircularGallery",
+      "弧形图集",
+      "·",
+      "组件"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/components/circular-gallery",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Components/CircularGallery",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-circular-gallery/react.json",
+      "component": "CircularGallery",
+      "dependencies": [],
+      "usage": "import CircularGallery from './CircularGallery'\n\n<div style={{ height: '600px', position: 'relative' }}>\n  <CircularGallery\n    bend={3}\n    textColor=\"#ffffff\"\n    borderRadius={0.05}\n    scrollEase={0.05}\n    onItemClick={(item, index) => console.log(item.text, index)}\n  />\n</div>",
+      "files": [
+        "CircularGallery.jsx",
+        "CircularGallery.css",
+        "typescript/CircularGallery.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

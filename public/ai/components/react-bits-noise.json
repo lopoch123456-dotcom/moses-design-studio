@@ -1,0 +1,84 @@
+{
+  "slug": "react-bits-noise",
+  "name": {
+    "en": "Noise",
+    "zh": "胶片噪点"
+  },
+  "description": {
+    "en": "Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static.",
+    "zh": "照片和页面的胶片颗粒叠加层，从细腻 35mm 颗粒到灰尘、纸张和电视雪花。"
+  },
+  "keywords": "React Bits David Haz Noise Noise 胶片噪点 React Bits · 动画",
+  "docsPath": "/docs/animations/react-bits-noise",
+  "detailPath": "/ai/components/react-bits-noise.json",
+  "markdownPath": "/ai/components/react-bits-noise.md",
+  "previewPath": "/assets/components/react-bits-noise.png",
+  "discovery": {
+    "category": "cursor",
+    "useCases": [
+      "胶片噪点",
+      "照片和页面的胶片颗粒叠加层，从细腻 35mm 颗粒到灰尘、纸张和电视雪花。",
+      "Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Noise",
+      "胶片噪点",
+      "·",
+      "动画"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/animations/noise",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Animations/Noise",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-noise/react.json",
+      "component": "Noise",
+      "dependencies": [],
+      "usage": "import Noise from './Noise';\n\n<div style={{ position: 'relative', width: '100%', height: 500 }}>\n  <img src=\"/photo.jpg\" alt=\"\" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />\n  <Noise\n    opacity={0.2}\n    size={1}\n    fps={24}\n    blendMode=\"overlay\"\n    contrast={0.6}\n    colored={false}\n    dust={0}\n    scratches={0}\n    scanlines={0}\n    flicker={0}\n  />\n</div>",
+      "files": [
+        "Noise.jsx",
+        "Noise.css",
+        "typescript/Noise.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}

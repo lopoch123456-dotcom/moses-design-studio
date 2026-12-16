@@ -1,0 +1,93 @@
+{
+  "slug": "react-bits-context-meter",
+  "name": {
+    "en": "Context Meter",
+    "zh": "上下文用量表"
+  },
+  "description": {
+    "en": "Explore how a conversation uses its token budget with an interactive context breakdown.",
+    "zh": "交互式上下文明细，查看对话如何占用 token 预算。"
+  },
+  "keywords": "React Bits David Haz Context Meter ContextMeter 上下文用量表 React Bits · 微交互 @hugeicons/core-free-icons @hugeicons/react motion",
+  "docsPath": "/docs/animations/react-bits-context-meter",
+  "detailPath": "/ai/components/react-bits-context-meter.json",
+  "markdownPath": "/ai/components/react-bits-context-meter.md",
+  "previewPath": "/assets/components/react-bits-context-meter.png",
+  "discovery": {
+    "category": "input",
+    "useCases": [
+      "上下文用量表",
+      "交互式上下文明细，查看对话如何占用 token 预算。",
+      "Explore how a conversation uses its token budget with an interactive context breakdown."
+    ],
+    "searchTerms": [
+      "React",
+      "Bits",
+      "David",
+      "Haz",
+      "Context",
+      "Meter",
+      "ContextMeter",
+      "上下文用量表",
+      "·",
+      "微交互",
+      "@hugeicons/core-free-icons",
+      "@hugeicons/react",
+      "motion"
+    ],
+    "visualTags": [
+      "react-bits",
+      "react"
+    ],
+    "interactions": [
+      "hover",
+      "pointer"
+    ],
+    "caveat": "React Bits（David Haz）原版源码，MIT + Commons Clause：可用于自己的项目，不得转售或单独再分发组件；保留随包 LICENSE.md。"
+  },
+  "frameworks": [
+    "react"
+  ],
+  "renderers": [],
+  "source": {
+    "kind": "project-source",
+    "provider": "Moses Design Studio",
+    "implementation": "Original React Bits source, unmodified: JavaScript + CSS, with the TypeScript version alongside.",
+    "designReference": "https://reactbits.dev/micro/context-meter",
+    "designAuthor": "React Bits · David Haz",
+    "upstreamSource": "https://github.com/DavidHDev/react-bits/tree/main/src/content/Micro/ContextMeter",
+    "license": "MIT + Commons Clause · Copyright (c) 2026 David Haz. Use it in your own apps and sites; do not sell, sublicense or redistribute the component itself."
+  },
+  "distribution": {
+    "canRedistributeSource": false,
+    "installFromThisSite": true,
+    "installProvider": "package",
+    "notice": {
+      "en": "Source packages preserve the supplied material. Redistribution rights have not been verified.",
+      "zh": "代码包保留提交的素材，再分发许可尚未核实。"
+    }
+  },
+  "packages": {
+    "react": {
+      "url": "/ai/packages/react-bits-context-meter/react.json",
+      "component": "ContextMeter",
+      "dependencies": [
+        "@hugeicons/core-free-icons",
+        "@hugeicons/react",
+        "motion"
+      ],
+      "usage": "import ContextMeter from './ContextMeter';\n\n<ContextMeter\n  title=\"Context window\"\n  limit={128000}\n  segments={48}\n  defaultOpen={false}\n  showRemaining={true}\n  surfaceColor=\"#19191b\"\n  color=\"#fafafa\"\n  duration={360}\n  width={320}\n  radius={22}\n  items={[\n    { label: 'Conversation', tokens: 43200 },\n    { label: 'Files', tokens: 24800 },\n    { label: 'Tool calls', tokens: 10800 },\n    { label: 'Instructions', tokens: 3120 }\n  ]}\n/>",
+      "files": [
+        "ContextMeter.jsx",
+        "ContextMeter.css",
+        "typescript/ContextMeter.tsx",
+        "README.md",
+        "LICENSE.md"
+      ]
+    }
+  },
+  "instructions": {
+    "en": "Interact with the original React Bits demo.",
+    "zh": "直接操作 React Bits 原版演示"
+  }
+}
