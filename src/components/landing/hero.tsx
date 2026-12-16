@@ -1,7 +1,7 @@
 import { T } from "@/components/common/language-provider";
 import Link from "next/link";
 
-import { HeroReveal } from "@/components/landing/hero-reveal";
+import { HeroOcean } from "@/components/landing/hero-ocean";
 import { HeroText } from "@/components/landing/hero-text";
 import { COMPONENT_CATALOG } from "@/data/component-catalog";
 import { SoftArrow } from "@/components/landing/soft-arrow";
@@ -14,8 +14,14 @@ export function Hero() {
         <h1
           data-hero-title
           style={{ "--enter-index": 0 } as React.CSSProperties}
-          className="hero-enter text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.04] font-medium tracking-tighter text-balance"
-        ><HeroText text="A box of playful components for your pages." /></h1>
+          className="hero-enter text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.04] font-medium tracking-tighter text-balance whitespace-pre-line"
+        ><HeroText text={"Looking for components?\nBetter call Moses."} /></h1>
+
+        <p
+          data-hero-aside
+          style={{ "--enter-index": 1 } as React.CSSProperties}
+          className="hero-enter mt-3 font-mono text-sm tracking-tight text-muted-foreground"
+        ><T>Moses is your best bet.</T></p>
 
         <p
           data-hero-description
@@ -46,9 +52,9 @@ export function Hero() {
       </div>
 
       <div className="hero-panel-enter relative mx-auto mt-16 min-h-72 w-full flex-1 overflow-hidden rounded-2xl bg-muted sm:mt-20 sm:min-h-[27rem]">
-        <HeroReveal backgroundUrl="/landing/agent-demo/alpine-lake.png">
-          <div className="absolute inset-0 flex overflow-y-auto p-5 sm:p-6">
-            <div className="m-auto grid w-full max-w-xl grid-cols-2 gap-4 text-white sm:max-w-2xl">
+        <HeroOcean>
+          <div className="pointer-events-none absolute inset-0 flex overflow-y-auto p-5 sm:p-6">
+            <div className="pointer-events-auto m-auto grid w-full max-w-xl grid-cols-2 gap-4 text-white sm:max-w-2xl">
               <div className="relative isolate overflow-hidden rounded-2xl border border-white/10 bg-black/25 p-5 sm:p-6">
                 <div
                   aria-hidden
@@ -77,7 +83,7 @@ export function Hero() {
               </div>
             </div>
           </div>
-        </HeroReveal>
+        </HeroOcean>
       </div>
     </section>
   );
